@@ -102,7 +102,6 @@ def test_nav_lists_new_articles_sorted_by_title(tmp_path):
     cfg = tomllib.loads(write_config(root).read_text(encoding="utf-8"))
     nav = cfg["project"]["nav"]
     assert cfg["project"]["site_name"] == "X"
-    assert [list(e)[0] for e in nav] == ["О базе", "Статьи", "Глоссарий", "Авторы"]
+    assert [list(e)[0] for e in nav] == ["О базе", "Статьи"]
     arts = nav[1]["Статьи"]
     assert arts == [{"Арбуз": "articles/zz.md"}, {"Яблоко": "articles/a.md"}]
-    assert nav[3]["Авторы"] == [{"Иван Петров": "authors/ivan.md"}]

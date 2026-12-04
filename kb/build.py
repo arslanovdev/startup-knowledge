@@ -25,7 +25,8 @@ def _title(path: Path) -> str:
 
 
 def nav_toml(root: Path) -> str:
-    """Навигация: О базе, Статьи (по заголовку), Глоссарий, Авторы (если есть)."""
+    """Навигация: О базе и Статьи (по заголовку). Глоссарий и авторы в меню не выводятся,
+    но страницы собираются: на них ведут ссылки из статей и сносок."""
     wiki = root / "wiki"
 
     def section(name: str, folder: str) -> str | None:
@@ -41,9 +42,6 @@ def nav_toml(root: Path) -> str:
     if (wiki / "index.md").exists():
         entries.append('{ "О базе" = "index.md" }')
     entries += [e for e in (section("Статьи", "articles"),) if e]
-    if (wiki / "glossary.md").exists():
-        entries.append('{ "Глоссарий" = "glossary.md" }')
-    entries += [e for e in (section("Авторы", "authors"),) if e]
     return "nav = [\n  " + ",\n  ".join(entries) + ",\n]\n"
 
 
