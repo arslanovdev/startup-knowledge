@@ -17,7 +17,7 @@ _SYMBOLS = set("%$€₽")
 _SEPARATORS = set(".,…/")
 
 
-@lru_cache(maxsize=16)
+@lru_cache(maxsize=2)
 def _normalize_map(s: str) -> tuple[str, tuple[int, ...]]:
     """Нормализованная строка и для каждого её символа — индекс в исходной."""
     skip = [False] * len(s)
@@ -61,7 +61,48 @@ def normalize(s: str) -> str:
     return _normalize_map(s)[0]
 
 
-def _locate(raw: str, quote: str) -> tuple[int, int, list[int]] | None:
+_NUMBER_MODIFIERS = set("+~<>≈≤≥‰°₴£¥№#&±") | _SYMBOLS
+
+
+def _raw_neighbor(raw: str, pos: int, step: int) -> str:
+    """Ближайший непробельный символ исходника от pos в сторону step ('' если нет)."""
+    j = pos + step
+    while 0 <= j < len(raw) and raw[j].isspace():
+        j += step
+    return raw[j] if 0 <= j < len(raw) else ""
+
+
+def _modified_number(raw: str, idx: tuple[int, ...], quote: str, nq: str,
+                     start: int, end: int) -> bool:
+    """Число на краю цитаты стоит рядом с модификатором в исходнике («45+», «~45», «500₴»).
+
+    Модификатор, который сама цитата содержит («$500» в цитате «цена $500»), не считается.
+    """
+    def modifier(pos: int, step: int) -> bool:
+        c = _raw_neighbor(raw, pos, step)
+        return c in _NUMBER_MODIFIERS and c not in quote
+
+    n = len(nq)  # нормализованная цитата совпадает с nr[start:end]
+    if nq[0].isdigit():
+        if modifier(idx[start], -1):
+            return True
+        k = 0
+        while k < n and nq[k].isdigit():
+            k += 1
+        if modifier(idx[start + k - 1], 1):
+            return True
+    if nq[-1].isdigit():
+        m = n - 1
+        while m > 0 and nq[m - 1].isdigit():
+            m -= 1
+        if modifier(idx[start + m], -1):
+            return True
+        if modifier(idx[end - 1], 1):
+            return True
+    return False
+
+
+def _locate(raw: str, quote: str) -> tuple[int, int, tuple[int, ...]] | None:
     nq = normalize(quote.replace(FILE_SEP, " "))
     if not nq:
         return None
@@ -74,6 +115,8 @@ def _locate(raw: str, quote: str) -> tuple[int, int, list[int]] | None:
         if ok and nq[-1].isdigit() and end + 1 < len(nr) and nr[end + 1] in _SYMBOLS:
             ok = False
         if ok and nq[0].isdigit() and start >= 2 and nr[start - 2] in _SYMBOLS:
+            ok = False
+        if ok and _modified_number(raw, idx, quote, nq, start, end):
             ok = False
         if ok:
             return start, end, idx

@@ -122,3 +122,15 @@ def test_word_quote_after_percent_is_found():
 def test_word_quote_before_dollar_is_found():
     raw = "платят за это $500 в месяц"
     assert find_quote(raw, "платят за это") is not None
+
+
+def test_number_quote_not_matched_next_to_modifier():
+    assert find_quote("было 45+ человек", "45 человек") is None
+    assert find_quote("было ~45 человек", "45 человек") is None
+    assert find_quote("было <45 человек", "45 человек") is None
+    assert find_quote("было 45‰ человек", "45 человек") is None
+    assert find_quote("в месяц 500₴ в месяц", "500 в месяц") is None
+
+
+def test_number_quote_before_punctuation_is_found():
+    assert find_quote("было 45. Дальше", "было 45") is not None
