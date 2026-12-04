@@ -141,7 +141,11 @@ def cmd_group(a) -> int:
     claims = load_claims(a.root)
     authors = load_authors(a.root / "wiki" / "authors")
     groups = load_groups(a.root / "claims" / "groups.yml")
-    print(group_summary(a.group_id, claims, authors, groups))
+    try:
+        print(group_summary(a.group_id, claims, authors, groups))
+    except LookupError as e:
+        print(f"Ошибка: {e}", file=sys.stderr)
+        return 1
     return 0
 
 

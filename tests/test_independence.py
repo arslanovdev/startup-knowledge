@@ -19,7 +19,7 @@ def make_claim(**kw) -> Claim:
 AUTHORS = {
     "tabunov": Author("tabunov", "Табунов", "tabunov-team", ""),
     "arman": Author("arman", "Арман", "tabunov-team", ""),
-    "walling": Author("walling", "Уолling", "walling", ""),
+    "walling": Author("walling", "Уоллинг", "walling", ""),
 }
 
 
@@ -62,13 +62,36 @@ def test_guest_and_owner_distinct_from_authors():
     assert confirmations(list(claims), claims, AUTHORS) == 3
 
 
-def test_group_summary_lists_claims_and_authors_and_count():
-    claims = claims_by_speaker("tabunov", "arman", "walling")
-    text = group_summary("tabunov-team", claims, AUTHORS, {"tabunov-team": ["c0", "c1"]})
-    assert "c0" in text and "c1" in text
-    assert "c2" not in text
-    assert "Табунов" in text and "Арман" in text
+def test_group_summary_lists_speakers_and_counts_three():
+    claims = {
+        "p1": make_claim(id="p1", speaker="tabunov", statement="Первое."),
+        "p2": make_claim(id="p2", speaker="walling", statement="Второе."),
+        "p3": make_claim(id="p3", speaker="гость:Иван", statement="Третье."),
+        "p4": make_claim(id="p4", speaker="зритель", statement="Четвёртое."),
+        "x1": make_claim(id="x1", speaker="arman", statement="Чужое."),
+    }
+    groups = {"pricing": ["p1", "p2", "p3", "p4"]}
+    text = group_summary("pricing", claims, AUTHORS, groups)
+    assert "Первое." in text and "Четвёртое." in text
+    assert "Чужое." not in text
+    assert "Табунов (tabunov-team)" in text
+    assert "Уоллинг (walling)" in text
+    assert "Иван (гость)" in text
+    assert "зритель — не считается" in text
+    assert "Подтверждают: 3" in text
+
+
+def test_group_summary_owner_shown_as_owner():
+    claims = {"o1": make_claim(id="o1", speaker="owner")}
+    text = group_summary("pricing", claims, AUTHORS, {"pricing": ["o1"]})
+    assert "владелец" in text
     assert "Подтверждают: 1" in text
+
+
+def test_group_summary_unknown_group_raises():
+    import pytest
+    with pytest.raises(LookupError, match="pricing"):
+        group_summary("pricing", {}, AUTHORS, {})
 
 
 def test_is_verified_false_after_edit(tmp_path: Path):
@@ -92,3 +115,17 @@ def test_mark_verified_writes_date_and_hash_preserving_fields(tmp_path: Path):
     assert claim.verified == "2026-12-04"
     assert claim.verified_hash == claim_hash(claim)
     assert replace(claim, verified=None, verified_hash=None) == original
+
+
+def test_cli_group_unknown_id_is_russian_error(tmp_path: Path, capsys):
+    from kb.cli import main
+    assert main(["--root", str(tmp_path), "group", "nope"]) == 1
+    assert "nope" in capsys.readouterr().err
+
+
+def test_cli_group_prints_summary(tmp_path: Path, capsys):
+    from kb.cli import main
+    write_claim(make_claim(id="p1", speaker="tabunov"), tmp_path)
+    (tmp_path / "claims" / "groups.yml").write_text("pricing: {claims: [p1]}\n", encoding="utf-8")
+    assert main(["--root", str(tmp_path), "group", "pricing"]) == 0
+    assert "Подтверждают: 0" in capsys.readouterr().out
