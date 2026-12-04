@@ -101,6 +101,38 @@ def cmd_transcribe(a) -> int:
     return 0
 
 
+@command("verify-quotes", "Проверить, что каждая цитата есть в исходнике")
+def cmd_verify_quotes(a) -> int:
+    from kb.text import quote_problems
+    problems = quote_problems(a.root)
+    for line in problems:
+        print(line)
+    if not problems:
+        print("Все цитаты найдены в исходниках.")
+    return 1 if problems else 0
+
+
+@command("context", "Показать утверждение и фрагмент исходника вокруг цитаты",
+         lambda p: p.add_argument("claim_id"))
+def cmd_context(a) -> int:
+    from kb.model import load_claims, load_sources
+    from kb.text import context_around, read_raw
+    claim = load_claims(a.root).get(a.claim_id)
+    if claim is None:
+        print(f"Утверждение {a.claim_id} не найдено.")
+        return 1
+    src = load_sources(a.root / "sources.yml").get(claim.source)
+    path = a.root / src.raw_path if src else None
+    ctx = context_around(read_raw(path), claim.quote) if path and path.exists() else None
+    print(f"Утверждение: {claim.statement}\nГоворящий: {claim.speaker}\nСсылка: {claim.ref}\n"
+          f"Цитата: {claim.quote}\n")
+    if ctx is None:
+        print(f"Цитата не найдена в исходнике ({src.raw_path if src else claim.source}).")
+        return 1
+    print(ctx)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="kb", description="База знаний")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="корень базы (по умолчанию текущая папка)")
