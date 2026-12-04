@@ -664,3 +664,9 @@ body, input, .md-typeset {
   .md-typeset h1 + p { font-size: 16px; margin-bottom: 16px; padding-bottom: 14px; }
   .md-typeset h2 { font-size: 20px; margin-top: 28px; }
 }
+
+/* Плавная прокрутка: переходы по оглавлению, сноскам и «наверх» */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .md-sidebar__scrollwrap, .md-typeset .md-typeset__scrollwrap { scroll-behavior: smooth; }
+}
