@@ -24,24 +24,41 @@ def _title(path: Path) -> str:
     return m[1] if m else str(meta.get("name") or path.stem)
 
 
+def _qnum(meta: dict) -> int:
+    m = re.fullmatch(r"q(\d+)", str(meta.get("question") or ""))
+    return int(m[1]) if m else 10**6
+
+
 def nav_toml(root: Path) -> str:
-    """Навигация: О базе и Статьи (по заголовку). Глоссарий и авторы в меню не выводятся,
+    """Навигация: «О базе», затем статьи по категориям (frontmatter `category`).
+
+    Категории идут по наименьшему номеру вопроса их статей, статьи внутри — по номеру
+    вопроса, затем по заголовку. В меню — `nav_title`, если он есть, иначе H1. Статьи
+    без категории — в разделе «Статьи» в конце. Глоссарий и авторы в меню не выводятся,
     но страницы собираются: на них ведут ссылки из статей и сносок."""
     wiki = root / "wiki"
+    groups: dict[str, list[tuple[int, str, str, str]]] = {}
+    for p in (wiki / "articles").glob("*.md"):
+        if _junk(p):
+            continue
+        meta, _ = split_frontmatter(p.read_text(encoding="utf-8"))
+        title = _title(p)
+        label = str(meta.get("nav_title") or title)
+        cat = str(meta.get("category") or "").strip()
+        groups.setdefault(cat, []).append((_qnum(meta), title.casefold(), label, f"articles/{p.name}"))
 
-    def section(name: str, folder: str) -> str | None:
-        pages = sorted((p for p in (wiki / folder).glob("*.md") if not _junk(p)),
-                       key=lambda p: _title(p).casefold())
-        if not pages:
-            return None
-        items = ", ".join(f"{{ {json.dumps(_title(p), ensure_ascii=False)} = {json.dumps(f'{folder}/{p.name}')} }}"
-                          for p in pages)
+    def entry(name: str, pages: list) -> str:
+        items = ", ".join(f"{{ {json.dumps(label, ensure_ascii=False)} = {json.dumps(path)} }}"
+                          for _, _, label, path in sorted(pages))
         return f"{{ {json.dumps(name, ensure_ascii=False)} = [{items}] }}"
 
     entries = []
     if (wiki / "index.md").exists():
         entries.append('{ "О базе" = "index.md" }')
-    entries += [e for e in (section("Статьи", "articles"),) if e]
+    named = sorted((c for c in groups if c), key=lambda c: (min(q for q, *_ in groups[c]), c.casefold()))
+    entries += [entry(c, groups[c]) for c in named]
+    if "" in groups:
+        entries.append(entry("Статьи", groups[""]))
     return "nav = [\n  " + ",\n  ".join(entries) + ",\n]\n"
 
 

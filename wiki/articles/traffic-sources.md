@@ -1,6 +1,8 @@
 ---
 question: q3
 updated: 2026-12-04
+category: Клиенты и трафик
+nav_title: Где брать трафик
 claims: [book-saas-playbook-241, book-saas-playbook-242, book-saas-playbook-243, book-saas-playbook-052, book-saas-playbook-226, book-saas-playbook-228, book-saas-playbook-229, book-saas-playbook-012, book-saas-playbook-239, book-saas-playbook-244, book-saas-playbook-254, book-saas-playbook-252, book-saas-playbook-246, book-saas-playbook-446, tg-your_pet_project-236, tg-your_pet_project-237, tg-your_pet_project-241, tg-your_pet_project-238, tg-your_pet_project-232, tg-your_pet_project-223, tg-your_pet_project-239, tg-your_pet_project-024, tg-your_pet_project-001, tg-your_pet_project-004, tg-your_pet_project-008, tg-your_pet_project-009, tg-your_pet_project-267, tg-your_pet_project-268, tg-your_pet_project-053, tg-your_pet_project-065, tg-your_pet_project-205, tg-bossofyourboss-017, book-saas-playbook-251, tg-your_pet_project-023, book-saas-playbook-250, yt-t1ZwHRI9IQs-003, yt-t1ZwHRI9IQs-039, yt-nhy6hOyxSF0-005, book-saas-playbook-431, yt-m-U7mbnDiTM-009, yt-nhy6hOyxSF0-008, yt-nhy6hOyxSF0-003, yt-nhy6hOyxSF0-018, yt-m-U7mbnDiTM-007, yt-m-U7mbnDiTM-008, yt-ATXLcRj0r1o-049, yt-ATXLcRj0r1o-048, yt-nhy6hOyxSF0-045, yt-nhy6hOyxSF0-004, yt-VPCJCSINoMM-004, yt-uFi5HbidQW8-004, yt-nhy6hOyxSF0-037]
 ---
 

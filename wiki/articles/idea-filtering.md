@@ -1,6 +1,8 @@
 ---
 question: q1
 updated: 2026-12-04
+category: Идея и рынок
+nav_title: Как отсеять идею
 claims: [tg-your_pet_project-218, tg-your_pet_project-222, book-saas-playbook-032, tg-your_pet_project-217, tg-your_pet_project-219, tg-your_pet_project-220, tg-your_pet_project-034, tg-your_pet_project-266, tg-your_pet_project-025, book-saas-playbook-051, tg-your_pet_project-026, tg-your_pet_project-224, tg-your_pet_project-223, tg-your_pet_project-042, tg-bossofyourboss-028, tg-your_pet_project-043, tg-your_pet_project-225, book-saas-playbook-014, book-saas-playbook-015, tg-your_pet_project-035, tg-your_pet_project-247, tg-your_pet_project-021, tg-your_pet_project-255, tg-your_pet_project-236, tg-your_pet_project-246, tg-your_pet_project-227, tg-your_pet_project-226, yt-6dXKKdeSsx0-033, yt-6dXKKdeSsx0-034, yt-ATXLcRj0r1o-003, yt-ATXLcRj0r1o-038, yt-ATXLcRj0r1o-039, yt-ATXLcRj0r1o-058, yt-VPCJCSINoMM-001, yt-VPCJCSINoMM-002, yt-VPCJCSINoMM-006, yt-VPCJCSINoMM-007, yt-VPCJCSINoMM-020, yt-VPCJCSINoMM-023, yt-nhy6hOyxSF0-017, yt-t1ZwHRI9IQs-039, yt-ATXLcRj0r1o-029]
 ---
 

@@ -105,3 +105,21 @@ def test_nav_lists_new_articles_sorted_by_title(tmp_path):
     assert [list(e)[0] for e in nav] == ["О базе", "Статьи"]
     arts = nav[1]["Статьи"]
     assert arts == [{"Арбуз": "articles/zz.md"}, {"Яблоко": "articles/a.md"}]
+
+
+def test_nav_groups_articles_by_category_with_short_titles(tmp_path):
+    import tomllib
+    root = make_root(tmp_path)
+    arts = root / "wiki" / "articles"
+    (arts / "t.md").write_text("---\nquestion: q3\ncategory: Трафик\nnav_title: Где брать трафик\n---\n# Длинный заголовок про трафик\n", encoding="utf-8")
+    (arts / "i.md").write_text("---\nquestion: q1\ncategory: Идея и рынок\nnav_title: Как отсеять идею\n---\n# Длинный заголовок про идеи\n", encoding="utf-8")
+    (arts / "m.md").write_text("---\nquestion: q2\ncategory: Идея и рынок\n---\n# Рынок\n", encoding="utf-8")
+    (arts / "x.md").write_text("# Без категории\n", encoding="utf-8")
+    (root / "site").mkdir(exist_ok=True)
+    (root / "site" / "zensical.toml").write_text('[project]\nsite_name = "X"\n', encoding="utf-8")
+    nav = tomllib.loads(write_config(root).read_text(encoding="utf-8"))["project"]["nav"]
+    # категории по наименьшему номеру вопроса, статьи внутри — по номеру вопроса; без категории — в конце
+    assert [list(e)[0] for e in nav] == ["О базе", "Идея и рынок", "Трафик", "Статьи"]
+    assert nav[1]["Идея и рынок"] == [{"Как отсеять идею": "articles/i.md"}, {"Рынок": "articles/m.md"}]
+    assert nav[2]["Трафик"] == [{"Где брать трафик": "articles/t.md"}]
+    assert {"Без категории": "articles/x.md"} in nav[3]["Статьи"]

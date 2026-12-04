@@ -12,12 +12,15 @@ features = [
   "content.footnote.tooltips",
   "content.tooltips",
   "navigation.instant",
+  "navigation.sections",
+  "navigation.expand",
+  "navigation.indexes",
   "navigation.top",
   "search.highlight",
 ]
 
 [project.theme.font]
-text = "Literata"
+text = "Inter"
 code = "JetBrains Mono"
 
 [[project.theme.palette]]
