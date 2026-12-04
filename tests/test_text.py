@@ -149,3 +149,10 @@ def test_dash_attached_to_number_is_modifier():
     assert find_quote("минус −45 градусов", "45 градусов") is None
     assert find_quote("Табунов — 45 человек", "45 человек") is not None
     assert find_quote("в месяца 3-4 раза", "месяца 3-4") is not None
+
+
+def test_number_quote_modifier_missing_in_raw_is_rejected():
+    assert find_quote("45 человек", "+45 человек") is None
+    assert find_quote("45 градусов", "−45 градусов") is None
+    assert find_quote("45 градусов", "-45 градусов") is None
+    assert find_quote("45 человек", "~45 человек") is None

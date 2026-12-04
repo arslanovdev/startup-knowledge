@@ -112,7 +112,7 @@ def _modified_number(raw: str, idx: tuple[int, ...], quote: str, nq: str,
         ms = _digit_run(nq, len(nq) - 1, -1)
         checks.append((_num_mod(raw, idx[start + ms], -1), _num_mod(quote, qs, -1)))
         checks.append((_num_mod(raw, idx[end - 1], 1), _num_mod(quote, ql, 1)))
-    return any(r and r != q for r, q in checks)
+    return any(r != q for r, q in checks)
 
 
 def _locate(raw: str, quote: str) -> tuple[int, int, tuple[int, ...]] | None:
