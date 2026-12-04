@@ -21,7 +21,6 @@ wiki/                 то, что публикуется
 prompts/              инструкции субагентам: extract, link, write, critic, verify
 kb/ tests/            Python-пакет и CLI `uv run kb …`
 site/                 конфиг сайта; site/build/ собирается локально
-spike/                черновик прошлой версии, только для справки, в git нет
 ```
 
 **`raw/` и `claims/` никогда не публикуются.** Публикуется только собранный из `wiki/` сайт.
