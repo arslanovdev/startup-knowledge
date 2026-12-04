@@ -4,9 +4,9 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from kb.footnotes import UnknownClaim, _REF, _mask_code
+from kb.footnotes import REF_RE, UnknownClaim, mask_code
 from kb.independence import GUEST_PREFIX, OWNER, is_verified
-from kb.model import load_authors, load_claims, load_groups, split_frontmatter
+from kb.model import load_authors, load_claims, load_groups, load_sources, split_frontmatter
 
 ERR, WARN, INFO = "ошибка: ", "предупреждение: ", "к сведению: "
 
@@ -18,20 +18,20 @@ BANNED = [
     r"\bследует учитывать\b", r"\bнельзя не отметить\b", r"\bявля(ется|ются|лся|лась|лось|лись)\b",
     r"\bпредставля(ет|ют|л|ла|ли) собой\b", r"\bвыступа(ет|ют) в роли\b", r"\bне просто\b",
     r"\bне только\b", r"\bэто не [^.!?\n]*— это\b", r"\bуникальн\w*", r"\bкомплексн\w*",
-    r"\bширокий спектр\b", r"\bцелый ряд\b", r"\bнеотъемлем\w*", r"\bключев\w*", r"\bкраеугольн\w*",
+    r"\bширокий спектр\b", r"\bцелый ряд\b", r"\bнеотъемлем\w*", r"\bключев(ой|ая|ое|ые|ую|ым|ых) (фактор|роль|момент|элемент|значение|аспект|задач|преимуществ|особенност)\w*", r"\bкраеугольн\w*",
     r"\bновые горизонты\b", r"\bпогрузимся\b", r"\bдавайте разбер\w*", r"\bтаким образом\b",
     r"\bв заключение\b", r"\bподводя итог\b", r"\bв целом можно сказать\b",
     r"\bэксперты считают\b", r"\bисследования показывают\b", r"\bкак известно\b",
     r"\bосуществл\w*", r"\bв рамках\b", r"\bв целях\b", r"\bна основе\b",
     # «данные» как существительное допустимо, поэтому только прилагательное
-    r"\bданн(ый|ая|ое|ого|ому|ым|ой|ую)\b",
+    r"\bданн(ый|ая|ое|ого|ому|ом|ой|ую)\b",
     r"\bсекрет успеха\b", r"\bлайфхак\w*", r"\bgame-changer\b", r"\bпозволя(ет|ют)\b",
 ]
 _BANNED_RE = [re.compile(p, re.I) for p in BANNED]
 
 MIN_WORDS, MAX_WORDS = 800, 1500
 EXEMPT_H2 = ("мой опыт", "источники", "см. также")
-_ABBR = re.compile(r"\b(?:т\. ?[едп]\.|гл\.|стр\.|тыс\.|руб\.|млн\.?)", re.I)
+_ABBR = re.compile(r"\b(?:т\. ?[едп]\.|гл\.|стр\.|тыс\.|руб\.|млн\.)(?-i:(?=\s*[a-zа-яё0-9]))", re.I)
 _SENT_SPLIT = re.compile(r"(?<=[.!?…])\s+(?=[А-ЯЁA-Z«\"0-9])")
 _LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 _BOLD_LABEL = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s+\*\*[^*\n]+:\*\*", re.M)
@@ -59,7 +59,7 @@ def _kind(block: str) -> str:
 
 
 def _sentences(par: str) -> list[str]:
-    t = _REF.sub("", par)
+    t = REF_RE.sub("", par)
     t = _ABBR.sub(lambda m: m.group(0).replace(".", "\x00"), t)
     t = " ".join(t.split())
     return [s for s in _SENT_SPLIT.split(t) if s.strip()]
@@ -68,13 +68,13 @@ def _sentences(par: str) -> list[str]:
 def _word_count(masked: str) -> int:
     t = re.sub(r"\]\([^)]*\)", "]", masked)
     t = re.sub(r"https?://\S+", " ", t)
-    t = _REF.sub(" ", t)
+    t = REF_RE.sub(" ", t)
     return len(re.findall(r"\w+(?:-\w+)*", t))
 
 
 def style_problems(article_md: str) -> list[str]:
     _, body = split_frontmatter(article_md)
-    masked = _mask_code(body)
+    masked = mask_code(body)
     out: list[str] = []
     for rx in _BANNED_RE:
         for m in rx.finditer(masked):
@@ -110,7 +110,7 @@ def style_problems(article_md: str) -> list[str]:
         n_sent = len(_sentences(b))
         if n_sent > 6:
             out.append(f"{ERR}в абзаце {n_sent} предложений (не больше 6): «{short}…»")
-        n_refs = len(_REF.findall(b))
+        n_refs = len(REF_RE.findall(b))
         if n_refs > 2:
             out.append(f"{ERR}{n_refs} сносок в абзаце (не больше 2): «{short}…»")
         if n_refs == 0 and not is_answer and not section.startswith(EXEMPT_H2):
@@ -134,7 +134,7 @@ def _valid_speaker(speaker: str, authors: dict) -> bool:
 
 def _wiki_links(path: Path) -> list[tuple[str, Path | None]]:
     """(исходная ссылка, разрешённый путь) для относительных ссылок страницы."""
-    text = _mask_code(split_frontmatter(path.read_text(encoding="utf-8"))[1])
+    text = mask_code(split_frontmatter(path.read_text(encoding="utf-8"))[1])
     res = []
     for m in _LINK.finditer(text):
         href = m.group(1)
@@ -148,7 +148,6 @@ def _wiki_links(path: Path) -> list[tuple[str, Path | None]]:
 
 
 def structure_problems(root: Path) -> list[str]:
-    from kb.model import load_sources
     out: list[str] = []
     claims = load_claims(root)
     sources = load_sources(root / "sources.yml")
@@ -197,9 +196,9 @@ def publish_problems(root: Path) -> list[str]:
     claims = load_claims(root)
     for art in _articles(root):
         rel = str(art.relative_to(root))
-        body = _mask_code(split_frontmatter(art.read_text(encoding="utf-8"))[1])
+        body = mask_code(split_frontmatter(art.read_text(encoding="utf-8"))[1])
         ids: list[str] = []
-        for m in _REF.finditer(body):
+        for m in REF_RE.finditer(body):
             if m[1] not in ids:
                 ids.append(m[1])
         for cid in ids:

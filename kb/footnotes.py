@@ -79,22 +79,22 @@ def footnote_text(claim: Claim, source: Source, author: Author | None) -> str:
 
 _FENCE = re.compile(r"^(```|~~~).*?^\1[^\n]*$", re.S | re.M)
 _INLINE = re.compile(r"(`+)(?:(?!\1).)+?\1", re.S)
-_REF = re.compile(r"\[\^([\w-]+)\](?!:)")
+REF_RE = re.compile(r"\[\^([\w-]+)\](?!:)")
 _DEF = re.compile(r"^\s{0,3}\[\^[\w-]+\]:", re.M)
 
 
-def _mask_code(text: str) -> str:
+def mask_code(text: str) -> str:
     blank = lambda m: re.sub(r"[^\n]", " ", m.group(0))
     return _INLINE.sub(blank, _FENCE.sub(blank, text))
 
 
 def render_footnotes(article_md: str, article_path: str, claims: dict[str, Claim],
                      sources: dict[str, Source], authors: dict[str, Author]) -> str:
-    masked = _mask_code(article_md)
+    masked = mask_code(article_md)
     if _DEF.search(masked):
         raise ValueError(f"статья {article_path}: определения сносок задавать нельзя — их генерирует сборка")
     ids: list[str] = []
-    for m in _REF.finditer(masked):
+    for m in REF_RE.finditer(masked):
         if m[1] not in ids:
             ids.append(m[1])
     if not ids:

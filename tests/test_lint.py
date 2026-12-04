@@ -65,10 +65,28 @@ def test_long_paragraph():
 
 
 def test_abbreviations_do_not_split():
-    # 4 предложения; без защиты сокращений было бы больше 6
-    p = "Один, т. е. два, т. д. Три. Четыре, гл. 5, стр. 6, 3 млн людей, 5 тыс. руб. Пять. Шесть. Семь. [^c1]"
+    # сокращение перед строчной буквой или цифрой не граница предложения
+    p = "Один, т. е. два, т. д. и т. п. Три. Четыре, гл. 5, стр. 6, 3 млн людей, 5 тыс. руб. в год. Пять. Шесть. [^c1]"
     assert "предложений" not in msgs(article(p))
-    assert "предложений" in msgs(article(p + " Восемь. Девять. Десять."))
+    assert "предложений" in msgs(article(p + " Семь. Восемь."))
+
+
+def test_abbreviation_before_capital_is_boundary():
+    from kb.lint import _sentences
+    p = "5 млн. Потом рост. Цена 100 руб. Далее вывод. Ещё т. д. Конец."
+    assert len(_sentences(p)) == 6
+
+
+def test_banned_dannyi_only_adjective():
+    for ok in ("По данным опроса", "Согласно данным отчёта", "Заданный срок"):
+        assert "стоп-слово" not in msgs(article(f"{ok} всё ясно. [^c1]"))
+    for bad in ("Данный подход", "В данном случае"):
+        assert "стоп-слово" in msgs(article(f"{bad} всё ясно. [^c1]"))
+
+
+def test_banned_klyuchevoy_only_evaluative():
+    assert "стоп-слово" not in msgs(article("Ключевые слова и ключевой клиент. [^c1]"))
+    assert "стоп-слово" in msgs(article("Ключевой фактор успеха. [^c1]"))
 
 
 def test_too_many_footnotes():
