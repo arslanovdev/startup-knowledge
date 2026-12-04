@@ -112,3 +112,13 @@ def test_context_keeps_original_number_formatting():
     raw = "до. выручка 1 500,5 ₽ в месяц, сказал. после"
     ctx = context_around(raw, "выручка 1 500.5 ₽ в месяц", chars=3)
     assert "выручка 1 500,5 ₽ в месяц" in ctx
+
+
+def test_word_quote_after_percent_is_found():
+    raw = "вайбкодится на 80%\nГлавный минус: это долго"
+    assert find_quote(raw, "Главный минус: это долго") is not None
+
+
+def test_word_quote_before_dollar_is_found():
+    raw = "платят за это $500 в месяц"
+    assert find_quote(raw, "платят за это") is not None

@@ -71,9 +71,9 @@ def _locate(raw: str, quote: str) -> tuple[int, int, list[int]] | None:
         end = start + len(nq)
         ok = (start == 0 or nr[start - 1] == " ") and (end == len(nr) or nr[end] == " ")
         # «10» не должно совпасть с «10 %», а «500» — с «$ 500»
-        if ok and end + 1 < len(nr) and nr[end + 1] in _SYMBOLS and nq[-1] not in _SYMBOLS:
+        if ok and nq[-1].isdigit() and end + 1 < len(nr) and nr[end + 1] in _SYMBOLS:
             ok = False
-        if ok and start >= 2 and nr[start - 2] in _SYMBOLS and nq[0] not in _SYMBOLS:
+        if ok and nq[0].isdigit() and start >= 2 and nr[start - 2] in _SYMBOLS:
             ok = False
         if ok:
             return start, end, idx
