@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from functools import lru_cache
 from pathlib import Path
 
 from kb.model import load_claims, load_sources
@@ -16,7 +17,8 @@ _SYMBOLS = set("%$€₽")
 _SEPARATORS = set(".,…/")
 
 
-def _normalize_map(s: str) -> tuple[str, list[int]]:
+@lru_cache(maxsize=16)
+def _normalize_map(s: str) -> tuple[str, tuple[int, ...]]:
     """Нормализованная строка и для каждого её символа — индекс в исходной."""
     skip = [False] * len(s)
     for m in _TIME_LINK.finditer(s):
@@ -52,7 +54,7 @@ def _normalize_map(s: str) -> tuple[str, list[int]]:
                     put(ch, i)
     if out and out[-1] == " ":
         out.pop(); idx.pop()
-    return "".join(out), idx
+    return "".join(out), tuple(idx)
 
 
 def normalize(s: str) -> str:

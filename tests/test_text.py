@@ -1,6 +1,6 @@
 from kb import cli
 from kb.model import Claim, Source, write_claim
-from kb.text import context_around, find_quote, normalize, quote_problems
+from kb.text import _normalize_map, context_around, find_quote, normalize, quote_problems
 
 import yaml
 
@@ -26,6 +26,14 @@ def test_find_quote_ignores_youtube_time_links():
     raw = "мы запускали посевы и [12:30](https://youtu.be/ABC?t=750) они сработали хорошо"
     assert find_quote(raw, "запускали посевы и они сработали") is not None
     assert "youtu" not in normalize(raw)
+
+
+def test_normalize_map_is_cached():
+    _normalize_map.cache_clear()
+    raw = "посевы это дешево и быстро, а ещё много других слов для проверки кэша"
+    assert find_quote(raw, "посевы это дешево") is not None
+    assert find_quote(raw, "быстро а ещё") is not None
+    assert _normalize_map.cache_info().hits >= 1
 
 
 def test_context_around_returns_original_text():
