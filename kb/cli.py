@@ -1,8 +1,123 @@
+"""CLI `kb`: тонкий диспетчер подкоманд.
+
+Новая подкоманда — функция-обработчик с декоратором `@command(...)`.
+"""
+from __future__ import annotations
+
 import argparse
+import re
+import sys
+from pathlib import Path
+from typing import Callable
+
+from kb.ingest.tools import ToolMissing
+
+# имя -> (описание, функция настройки аргументов, обработчик)
+COMMANDS: dict[str, tuple[str, Callable[[argparse.ArgumentParser], None], Callable]] = {}
+
+
+def command(name: str, help: str, args: Callable[[argparse.ArgumentParser], None] = lambda p: None):
+    def deco(fn: Callable[[argparse.Namespace], int]):
+        COMMANDS[name] = (help, args, fn)
+        return fn
+    return deco
+
+
+def _fetch_youtube_args(p):
+    p.add_argument("url")
+    p.add_argument("--cookies-from-browser", metavar="BROWSER", help="например, chrome")
+
+
+@command("fetch-youtube", "Скачать автосубтитры видео/канала/плейлиста", _fetch_youtube_args)
+def cmd_fetch_youtube(a) -> int:
+    from kb.ingest.youtube import fetch_youtube
+    rep = fetch_youtube(a.url, a.root / "raw" / "youtube", a.cookies_from_browser)
+    print(f"Готово: {len(rep.ok)}; не удалось: {len(rep.failed)}")
+    for vid, why in rep.failed:
+        print(f"  {vid}: {why}")
+    return 0 if not rep.failed else 1
+
+
+def _fetch_tg_args(p):
+    p.add_argument("channel")
+    p.add_argument("--limit", type=int, default=None, help="сколько последних постов")
+
+
+@command("fetch-telegram", "Забрать посты открытого Telegram-канала", _fetch_tg_args)
+def cmd_fetch_telegram(a) -> int:
+    from kb.ingest.telegram_public import fetch_channel, write_posts
+    posts = fetch_channel(a.channel, limit=a.limit)
+    paths = write_posts(posts, a.channel, a.root / "raw" / "telegram")
+    with_text = sum(1 for p in posts if p.text.strip())
+    print(f"{a.channel}: постов {len(posts)}, с текстом {with_text}, файлов {len(paths)}")
+    return 0
+
+
+def _split_book_args(p):
+    p.add_argument("file", type=Path, help="pdf или txt")
+    p.add_argument("--headings-file", type=Path, required=True,
+                   help="файл с заголовками глав, по одному в строке")
+
+
+def _slug(s: str) -> str:
+    return re.sub(r"[^\w]+", "-", s.lower(), flags=re.UNICODE).strip("-")[:50] or "glava"
+
+
+@command("split-book", "Разрезать книгу на главы по заголовкам", _split_book_args)
+def cmd_split_book(a) -> int:
+    from kb.ingest.book import looks_scanned, read_book, split_by_headings
+    text = read_book(a.file)
+    if a.file.suffix.lower() == ".pdf" and looks_scanned(text):
+        print("Текста почти нет: похоже на скан, нужен docling.", file=sys.stderr)
+        return 1
+    headings = [l.strip() for l in a.headings_file.read_text(encoding="utf-8").splitlines() if l.strip()]
+    parts = split_by_headings(text, headings)
+    out = a.root / "raw" / "books" / a.file.stem
+    out.mkdir(parents=True, exist_ok=True)
+    for n, (h, body) in enumerate(parts, 1):
+        (out / f"{n:02d}_{_slug(h)}.md").write_text(f"# {h}\n\n{body}\n", encoding="utf-8")
+    print(f"Глав записано: {len(parts)} из {len(headings)} → {out}")
+    found = {h for h, _ in parts}
+    for h in headings:
+        if h not in found:
+            print(f"  не найден заголовок: {h}", file=sys.stderr)
+    return 0 if len(parts) == len(headings) else 1
+
+
+@command("fetch-web", "Сохранить веб-страницу в raw/web/", lambda p: p.add_argument("url"))
+def cmd_fetch_web(a) -> int:
+    from kb.ingest.web import fetch_web
+    path = fetch_web(a.url, a.root / "raw" / "web")
+    print(f"Сохранено: {path}")
+    return 0
+
+
+@command("transcribe", "Расшифровать аудио-файл или видео YouTube (mlx-whisper)",
+         lambda p: p.add_argument("target", help="аудио-файл или id видео YouTube"))
+def cmd_transcribe(a) -> int:
+    from kb.ingest.transcribe import transcribe
+    path = transcribe(a.target, a.root / "raw")
+    print(f"Расшифровка сохранена: {path}")
+    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="kb", description="База знаний")
-    parser.parse_args(argv)
-    parser.print_help()
-    return 0
+    parser.add_argument("--root", type=Path, default=Path.cwd(), help="корень базы (по умолчанию текущая папка)")
+    sub = parser.add_subparsers(dest="cmd")
+    for name, (help, setup, fn) in COMMANDS.items():
+        sp = sub.add_parser(name, help=help)
+        setup(sp)
+        sp.set_defaults(fn=fn)
+    a = parser.parse_args(argv)
+    if not getattr(a, "fn", None):
+        parser.print_help()
+        return 0
+    try:
+        return a.fn(a)
+    except ToolMissing as e:
+        print(f"Ошибка: {e}", file=sys.stderr)
+        return 2
+    except (RuntimeError, OSError) as e:
+        print(f"Ошибка: {e}", file=sys.stderr)
+        return 1
