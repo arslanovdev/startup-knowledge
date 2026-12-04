@@ -12,6 +12,90 @@ tg-bossofyourboss:
   raw_path: raw/telegram/bossofyourboss
 book-saas-playbook:
   type: book
-  title: "Rob Walling, The SaaS Playbook (2023)"
+  title: Rob Walling, The SaaS Playbook (2023)
   date: null
   raw_path: raw/books/saas-playbook
+yt-YBynzASJjNo:
+  type: youtube
+  url: https://youtu.be/YBynzASJjNo
+  title: «Свой мини-бизнес параллельно с работой»
+  date: '2024-01-29'
+  raw_path: raw/youtube/Твой_пет_проект/20240129_YBynzASJjNo.md
+yt-m-U7mbnDiTM:
+  type: youtube
+  url: https://youtu.be/m-U7mbnDiTM
+  title: «Твой Пет Проект – ответы на вопросы – 22 октября 2024»
+  date: '2024-10-25'
+  raw_path: raw/youtube/Твой_пет_проект/20241025_m-U7mbnDiTM.md
+yt-6dXKKdeSsx0:
+  type: youtube
+  url: https://youtu.be/6dXKKdeSsx0
+  title: «Твой Пет Проект – Go To Market стрим – 18 декабря 2024»
+  date: '2024-12-24'
+  raw_path: raw/youtube/Твой_пет_проект/20241224_6dXKKdeSsx0.md
+yt-uFi5HbidQW8:
+  type: youtube
+  url: https://youtu.be/uFi5HbidQW8
+  title: «Твой Пет Проект – Ответы на вопросы– 25 декабря 2024»
+  date: '2024-12-28'
+  raw_path: raw/youtube/Твой_пет_проект/20241228_uFi5HbidQW8.md
+yt-bkSMfRhG2MM:
+  type: youtube
+  url: https://youtu.be/bkSMfRhG2MM
+  title: «Твой пет проект — Прожарка идей — стрим 9 января 2025»
+  date: '2025-01-14'
+  raw_path: raw/youtube/Твой_пет_проект/20250114_bkSMfRhG2MM.md
+yt-Ig1KGo0HkvY:
+  type: youtube
+  url: https://youtu.be/Ig1KGo0HkvY
+  title: «Твой пет проект — Прожарка идей — стрим 5 марта 2025»
+  date: '2025-03-07'
+  raw_path: raw/youtube/Твой_пет_проект/20250307_Ig1KGo0HkvY.md
+yt-nhy6hOyxSF0:
+  type: youtube
+  url: https://youtu.be/nhy6hOyxSF0
+  title: «Твой пет проект — Разбор запусков — стрим 12 марта 2025»
+  date: '2025-03-13'
+  raw_path: raw/youtube/Твой_пет_проект/20250313_nhy6hOyxSF0.md
+yt-VPCJCSINoMM:
+  type: youtube
+  url: https://youtu.be/VPCJCSINoMM
+  title: «Твой пет проект — Прожарка идей — стрим 19 марта 2025»
+  date: '2025-03-21'
+  raw_path: raw/youtube/Твой_пет_проект/20250321_VPCJCSINoMM.md
+yt-wU7gD2pyA0U:
+  type: youtube
+  url: https://youtu.be/wU7gD2pyA0U
+  title: «Твой Пет Проект – Ответы на вопросы – 28 мая 2025»
+  date: '2025-06-02'
+  raw_path: raw/youtube/Твой_пет_проект/20250602_wU7gD2pyA0U.md
+yt-_74fkrDaSo4:
+  type: youtube
+  url: https://youtu.be/_74fkrDaSo4
+  title: «Твой Пет Проект – Прожарка идей – 3 июня»
+  date: '2025-06-05'
+  raw_path: raw/youtube/Твой_пет_проект/20250605__74fkrDaSo4.md
+yt-t1ZwHRI9IQs:
+  type: youtube
+  url: https://youtu.be/t1ZwHRI9IQs
+  title: «Твой Пет Проект – прожарка идей 13 июня»
+  date: '2025-06-13'
+  raw_path: raw/youtube/Твой_пет_проект/20250613_t1ZwHRI9IQs.md
+yt-ATXLcRj0r1o:
+  type: youtube
+  url: https://youtu.be/ATXLcRj0r1o
+  title: «Твой Пет Проект – ответы на вопросы 25 июня»
+  date: '2025-06-26'
+  raw_path: raw/youtube/Твой_пет_проект/20250626_ATXLcRj0r1o.md
+yt-DekFVlhcMHk:
+  type: youtube
+  url: https://youtu.be/DekFVlhcMHk
+  title: '«Свой SaaS в эпоху ИИ: стоит ли делать сейчас?»'
+  date: '2026-11-26'
+  raw_path: raw/youtube/Твой_пет_проект/20261126_DekFVlhcMHk.md
+yt-mXuDMIxALO0:
+  type: youtube
+  url: https://youtu.be/mXuDMIxALO0
+  title: «Как найти идею для cвоего SaaS, за которую готовы платить»
+  date: '2026-12-03'
+  raw_path: raw/youtube/Твой_пет_проект/20261203_mXuDMIxALO0.md
