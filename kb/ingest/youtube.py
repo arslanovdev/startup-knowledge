@@ -4,6 +4,7 @@ from __future__ import annotations
 import html
 import re
 import tempfile
+import time
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -92,29 +93,37 @@ def _pick_vtt(tmp: Path, vid: str) -> Path | None:
     return next(iter(files.values()), None)
 
 
-def fetch_youtube(url: str, out_dir: Path, cookies_from_browser: str | None = None) -> FetchReport:
-    """Скачивает автосубтитры по видео в отдельности → out_dir/<канал>/<YYYYMMDD>_<id>.md."""
+def fetch_youtube(url: str, out_dir: Path, cookies_from_browser: str | None = None,
+                  sleep_between: float = 20.0) -> FetchReport:
+    """Скачивает автосубтитры по видео в отдельности → out_dir/<канал>/<YYYYMMDD>_<id>.md.
+
+    Между видео ждём sleep_between секунд (только если видео несколько), чтобы не получить 429.
+    Успех определяется наличием .vtt-файла, а не кодом возврата yt-dlp: при запросе нескольких
+    языков yt-dlp может выйти с ошибкой из-за второго языка, когда основной уже скачан.
+    """
     rep = FetchReport()
     base = ["--cookies-from-browser", cookies_from_browser] if cookies_from_browser else []
-    lst = run_tool("yt-dlp", [*base, "--flat-playlist", "--print", "%(id)s", url])
+    lst = run_tool("yt-dlp", [*base, "--ignore-no-formats-error", "--flat-playlist", "--print", "%(id)s", url])
     ids = [x.strip() for x in lst.stdout.splitlines() if x.strip()]
     if lst.returncode != 0 and not ids:
         rep.failed.append((url, _classify(lst.stderr)))
         return rep
-    for vid in ids:
+    for i, vid in enumerate(ids):
+        if i > 0 and len(ids) > 1 and sleep_between > 0:
+            time.sleep(sleep_between)
         with tempfile.TemporaryDirectory() as td:
             tmp = Path(td)
             args = [*base, "--skip-download", "--write-auto-subs", "--sub-langs", ",".join(_LANGS),
-                    "--sub-format", "vtt", "--no-simulate",
+                    "--sub-format", "vtt", "--no-simulate", "--ignore-no-formats-error",
                     "--print", "%(id)s\t%(title)s\t%(upload_date)s\t%(channel)s",
                     "-o", str(tmp / "%(id)s"), f"https://www.youtube.com/watch?v={vid}"]
             r = run_tool("yt-dlp", args)
-            if r.returncode != 0:
-                rep.failed.append((vid, _classify(r.stderr)))
-                continue
             vtt = _pick_vtt(tmp, vid)
             if vtt is None:
-                rep.failed.append((vid, "нет субтитров → нужна расшифровка mlx-whisper"))
+                if r.returncode != 0:
+                    rep.failed.append((vid, _classify(r.stderr)))
+                else:
+                    rep.failed.append((vid, "нет субтитров → нужна расшифровка mlx-whisper"))
                 continue
             line = next((l for l in r.stdout.splitlines() if l.startswith(vid)), vid)
             f = (line.split("\t") + ["", "", "", ""])[:4]
