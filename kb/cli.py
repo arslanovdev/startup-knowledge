@@ -133,6 +133,40 @@ def cmd_context(a) -> int:
     return 0
 
 
+@command("group", "Показать утверждения группы, её авторов и число подтверждений",
+         lambda p: p.add_argument("group_id"))
+def cmd_group(a) -> int:
+    from kb.independence import group_summary
+    from kb.model import load_authors, load_claims, load_groups
+    claims = load_claims(a.root)
+    authors = load_authors(a.root / "wiki" / "authors")
+    groups = load_groups(a.root / "claims" / "groups.yml")
+    print(group_summary(a.group_id, claims, authors, groups))
+    return 0
+
+
+def _mark_verified_args(p):
+    p.add_argument("claim_ids", nargs="+", metavar="claim-id")
+
+
+@command("mark-verified", "Отметить утверждения проверенными (сегодняшней датой)", _mark_verified_args)
+def cmd_mark_verified(a) -> int:
+    from datetime import date
+    from kb.independence import mark_verified
+    from kb.model import load_claims
+    known = load_claims(a.root)
+    missing = [cid for cid in a.claim_ids if cid not in known]
+    if missing:
+        for cid in missing:
+            print(f"Утверждение {cid} не найдено.", file=sys.stderr)
+        return 1
+    today = date.today().isoformat()
+    for cid in a.claim_ids:
+        mark_verified(cid, a.root, today)
+    print(f"Отмечено проверенными ({today}): {len(a.claim_ids)}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="kb", description="База знаний")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="корень базы (по умолчанию текущая папка)")
