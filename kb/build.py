@@ -8,6 +8,7 @@ import subprocess
 from pathlib import Path
 
 from kb.footnotes import render_footnotes
+from kb.glossary import load_terms, render_terms
 from kb.ingest.tools import ToolMissing, find_tool
 from kb.model import load_authors, load_claims, load_sources, split_frontmatter
 
@@ -87,6 +88,8 @@ def build_site(root: Path, out: Path | None = None) -> list[Path]:
     claims = load_claims(root)
     sources = load_sources(root / "sources.yml")
     authors = load_authors(wiki / "authors")
+    gfile = wiki / "glossary.md"
+    terms = load_terms(gfile.read_text(encoding="utf-8")) if gfile.exists() else {}
     files: list[tuple[Path, str | bytes]] = []
     for src in sorted(wiki.rglob("*")):
         if not src.is_file() or _junk(src):
@@ -94,7 +97,10 @@ def build_site(root: Path, out: Path | None = None) -> list[Path]:
         rel = src.relative_to(wiki)
         if src.suffix == ".md":
             text = src.read_text(encoding="utf-8")
-            files.append((rel, render_footnotes(text, rel.as_posix(), claims, sources, authors)))
+            text = render_footnotes(text, rel.as_posix(), claims, sources, authors)
+            if src != gfile:
+                text = render_terms(text, terms)
+            files.append((rel, text))
         else:
             files.append((rel, src.read_bytes()))
     if out.exists():

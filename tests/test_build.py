@@ -123,3 +123,14 @@ def test_nav_groups_articles_by_category_with_short_titles(tmp_path):
     assert nav[1]["Идея и рынок"] == [{"Как отсеять идею": "articles/i.md"}, {"Рынок": "articles/m.md"}]
     assert nav[2]["Трафик"] == [{"Где брать трафик": "articles/t.md"}]
     assert {"Без категории": "articles/x.md"} in nav[3]["Статьи"]
+
+
+def test_build_turns_glossary_links_into_tooltips(tmp_path):
+    root = make_root(tmp_path)
+    (root / "wiki" / "glossary.md").write_text("# Глоссарий\n\n**Лид** — человек, оставивший контакт.\n", encoding="utf-8")
+    (root / "wiki" / "articles" / "t.md").write_text("# Т\n\nСобрать [лидов](../glossary.md).\n", encoding="utf-8")
+    out = root / "site" / "docs"
+    build_site(root, out)
+    page = (out / "articles" / "t.md").read_text(encoding="utf-8")
+    assert '<abbr title="Человек, оставивший контакт.">лидов</abbr>' in page
+    assert "**Лид**" in (out / "glossary.md").read_text(encoding="utf-8")
