@@ -171,6 +171,45 @@ def cmd_mark_verified(a) -> int:
     return 0
 
 
+def _lint_args(p):
+    p.add_argument("--publish", action="store_true", help="заодно проверить, что все утверждения статей проверены")
+    p.add_argument("paths", nargs="*", type=Path, help="статьи для проверки стиля (по умолчанию все)")
+
+
+@command("lint", "Проверить стиль статей и структуру базы", _lint_args)
+def cmd_lint(a) -> int:
+    import shutil
+    import subprocess
+    from kb.lint import ERR, INFO, WARN, publish_problems, structure_problems, style_problems
+    root = a.root
+    problems = structure_problems(root)
+    paths = a.paths or sorted((root / "wiki" / "articles").glob("*.md"))
+    for path in paths:
+        for line in style_problems(path.read_text(encoding="utf-8")):
+            sev, rest = line.split(": ", 1)
+            problems.append(f"{sev}: {path}: {rest}")
+    if a.publish:
+        problems += publish_problems(root)
+    wiki = root / "wiki"
+    if shutil.which("lychee") and wiki.exists():
+        r = subprocess.run(["lychee", "--offline", "--no-progress", str(wiki)], capture_output=True, text=True)
+        if r.returncode != 0:
+            problems.append(f"{ERR}lychee: {(r.stdout + r.stderr).strip()}")
+    else:
+        problems.append(f"{INFO}lychee не установлен, проверка ссылок lychee пропущена")
+    groups = [("Ошибки", ERR), ("Предупреждения", WARN), ("К сведению", INFO)]
+    for title, prefix in groups:
+        items = [p[len(prefix):] for p in problems if p.startswith(prefix)]
+        if items:
+            print(f"{title} ({len(items)}):")
+            for i in items:
+                print(f"  - {i}")
+    errors = sum(p.startswith(ERR) for p in problems)
+    if not problems:
+        print("Нарушений не найдено.")
+    return 1 if errors else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="kb", description="База знаний")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="корень базы (по умолчанию текущая папка)")
