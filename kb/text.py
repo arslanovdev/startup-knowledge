@@ -14,20 +14,6 @@ _QUOTES = set("«»„“”‟\"'`´‘’‚‹›′″")
 _DASHES = set("-‐‑‒–—―−")
 _SYMBOLS = set("%$€₽")
 _SEPARATORS = set(".,…/")
-_SPACES = set(" \u00a0\u2009\u202f")
-
-
-def _inside_number(s: str, i: int) -> bool:
-    """Пробел между разрядами: `1 000`, но не `2020 300`."""
-    if not (i > 0 and s[i - 1].isdigit()):
-        return False
-    j = i
-    while j > 0 and s[j - 1].isdigit():
-        j -= 1
-    if i - j > 3 or (j > 0 and s[j - 1] in ".,"):
-        return False
-    tail = s[i + 1:i + 5]
-    return len(tail) >= 3 and tail[:3].isdigit() and not tail[3:4].isdigit()
 
 
 def _normalize_map(s: str) -> tuple[str, list[int]]:
@@ -58,8 +44,6 @@ def _normalize_map(s: str) -> tuple[str, list[int]]:
                 put(".", i)  # 1,5 == 1.5
             else:
                 put(" ", i)
-        elif c in _SPACES and _inside_number(s, i):
-            continue  # 1 000 == 1000
         elif c in _DASHES or c.isspace():
             put(" ", i)
         else:

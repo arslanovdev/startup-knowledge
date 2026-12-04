@@ -93,14 +93,14 @@ def test_numbers_keep_meaning():
 
 
 def test_number_groups_and_separators():
-    assert find_quote("это 1 000 клиентов", "это 1000 клиентов") is not None
-    assert find_quote("это 1 000 клиентов", "это 1000 клиентов") is not None
-    assert find_quote("в 2020 300 клиентов", "в 2020300 клиентов") is None
+    assert find_quote("это 1 000 клиентов", "это 1000 клиентов") is None
+    assert find_quote("от 100 200 человек", "100200 человек") is None
+    assert find_quote("это 1\u00a0000 клиентов", "это 1 000 клиентов") is not None
     assert find_quote("он сказал нет.Да", "сказал нет да") is not None
     assert find_quote("а/б тест", "а б тест") is not None
 
 
 def test_context_keeps_original_number_formatting():
     raw = "до. выручка 1 500,5 ₽ в месяц, сказал. после"
-    ctx = context_around(raw, "выручка 1500.5 ₽ в месяц", chars=3)
+    ctx = context_around(raw, "выручка 1 500.5 ₽ в месяц", chars=3)
     assert "выручка 1 500,5 ₽ в месяц" in ctx
