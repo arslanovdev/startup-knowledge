@@ -184,7 +184,23 @@ def structure_problems(root: Path) -> list[str]:
             if m[1] not in covered:
                 out.append(f"{INFO}вопрос {m[1]} без статьи: {m[2].strip()}")
 
-    grouped = {cid for ids in groups.values() for cid in ids}
+    member_of: dict[str, list[str]] = {}
+    for gid, ids in groups.items():
+        for cid in ids:
+            member_of.setdefault(cid, []).append(gid)
+    for c in claims.values():
+        listed = member_of.get(c.id, [])
+        if c.group and c.group not in listed:
+            if listed:
+                out.append(f"{ERR}утверждение {c.id}: поле group «{c.group}», а в groups.yml оно в «{', '.join(listed)}»")
+            else:
+                out.append(f"{ERR}утверждение {c.id}: поле group «{c.group}», но в groups.yml оно не перечислено")
+        elif not c.group and listed:
+            out.append(f"{ERR}утверждение {c.id}: в groups.yml оно в «{', '.join(listed)}», а поле group пусто")
+        elif len(listed) > 1:
+            out.append(f"{ERR}утверждение {c.id}: в groups.yml сразу в нескольких группах: {', '.join(listed)}")
+
+    grouped = set(member_of)
     for c in claims.values():
         if not c.group and c.id not in grouped:
             out.append(f"{INFO}утверждение {c.id} без группы")

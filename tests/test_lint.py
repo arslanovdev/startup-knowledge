@@ -244,3 +244,27 @@ def test_cli_lint_exit_codes(tmp_path, capsys):
     assert rc == 1 and "Ошибки" in out  # статья короткая и т. п.
     assert main(["--root", str(root), "lint", "--publish", str(root / "wiki/articles/a.md")]) == 1
     assert "не проверено" in capsys.readouterr().out
+
+
+def test_group_field_disagrees_with_groups_yml(tmp_path):
+    root = setup_kb(tmp_path)
+    write_claim(mk(id="c1", group="g2"), root)  # в groups.yml состоит в g1
+    with_group(root, ("c1",))
+    out = structure_problems(root)
+    assert any(p.startswith("ошибка: ") and "c1" in p and "g1" in p and "g2" in p for p in out)
+
+
+def test_group_field_set_but_not_listed(tmp_path):
+    root = setup_kb(tmp_path)
+    write_claim(mk(id="c1", group="g1"), root)
+    (root / "claims" / "groups.yml").write_text("{}\n", encoding="utf-8")
+    out = structure_problems(root)
+    assert any(p.startswith("ошибка: ") and "c1" in p and "не перечислено" in p for p in out)
+
+
+def test_claim_listed_in_group_but_field_empty(tmp_path):
+    root = setup_kb(tmp_path)
+    write_claim(mk(id="c1", group=None), root)
+    with_group(root, ("c1",))
+    out = structure_problems(root)
+    assert any(p.startswith("ошибка: ") and "c1" in p and "g1" in p for p in out)
