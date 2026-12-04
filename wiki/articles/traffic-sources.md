@@ -96,11 +96,6 @@ claims: [book-saas-playbook-241, book-saas-playbook-242, book-saas-playbook-243,
 
 ## Источники
 
-- [Роб Уоллинг](../authors/walling.md) — основатель MicroConf и TinySeed, автор The SaaS Playbook.
-  - Rob Walling, The SaaS Playbook (2023); гость книги — Аарон Кассовер (AgentMethods)
-- [Михаил Табунов](../authors/tabunov.md) — ведёт канал «Твой пет проект», разбирает идеи и запуски зрителей, сам запускал приложения с чеком $5–50.
-  - Telegram-канал «Твой пет проект»
-- [Ведущие «Твой пет проект»](../authors/pet-project-hosts.md) — Табунов или Арман; когда по записи не понять, кто говорит, мысль приписана ведущим вместе.
-  - YouTube-стримы «Твой пет проект»
-- [Автор канала bossofyourboss](../authors/bossofyourboss.md) — Telegram-канал о мобильных приложениях и подписочных продуктах, одна команда с Табуновым.
-  - Telegram-канал «bossofyourboss»
+- [Роб Уоллинг](../authors/walling.md), книга «The SaaS Playbook» (2023), с гостем книги Аароном Кассовером (AgentMethods). Уоллинг — основатель конференции MicroConf и фонда TinySeed.
+- «Твой пет проект» — [Telegram-канал](https://t.me/your_pet_project) и [YouTube-стримы](https://www.youtube.com/@your_pet_project). Ведут [Михаил Табунов](../authors/tabunov.md), который разбирает идеи и запуски зрителей и сам запускал приложения с ценой покупки $5–50, и [Арман](../authors/arman.md), его партнёр. Когда по записи не понять, кто из них говорит, мысль приписана [ведущим вместе](../authors/pet-project-hosts.md).
+- [bossofyourboss](https://t.me/bossofyourboss) — Telegram-канал о мобильных приложениях и подписочных продуктах, одна команда с Табуновым.
