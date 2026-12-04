@@ -177,6 +177,16 @@ def structure_problems(root: Path) -> list[str]:
         if page.resolve() != (wiki / "index.md").resolve() and page.resolve() not in incoming:
             out.append(f"{WARN}{page.relative_to(root)}: на страницу никто не ссылается")
 
+    for art in _articles(root):
+        meta, body = split_frontmatter(art.read_text(encoding="utf-8"))
+        in_text = {m[1] for m in REF_RE.finditer(mask_code(body))}
+        declared = {str(x) for x in (meta.get("claims") or [])}
+        rel = art.relative_to(root)
+        if in_text - declared:
+            out.append(f"{ERR}{rel}: сноски есть в тексте, но нет в frontmatter claims: {', '.join(sorted(in_text - declared))}")
+        if declared - in_text:
+            out.append(f"{ERR}{rel}: в frontmatter claims есть id без сноски в тексте: {', '.join(sorted(declared - in_text))}")
+
     qfile = root / "questions.md"
     if qfile.exists():
         covered = {split_frontmatter(p.read_text(encoding="utf-8"))[0].get("question") for p in _articles(root)}

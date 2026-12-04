@@ -276,3 +276,28 @@ def test_claim_listed_in_two_groups(tmp_path):
     (root / "claims" / "groups.yml").write_text("g1: {claims: [c1]}\ng2: {claims: [c1]}\n", encoding="utf-8")
     out = structure_problems(root)
     assert any(p.startswith("ошибка: ") and "c1" in p and "нескольких группах" in p for p in out)
+
+
+def _put_article(root, claims_line, body):
+    (root / "wiki" / "articles" / "a.md").write_text(
+        f"---\nquestion: q1\n{claims_line}\n---\n\n# А\n\n{body}\n\n[Иван](../authors/ivan.md)\n", encoding="utf-8")
+
+
+def test_article_claims_match_footnotes(tmp_path):
+    root = setup_kb(tmp_path)
+    _put_article(root, "claims: [c1, c2]", "Факт. [^c1] Ещё. [^c2]")
+    assert not any("claims" in p for p in structure_problems(root))
+
+
+def test_article_footnote_missing_in_frontmatter(tmp_path):
+    root = setup_kb(tmp_path)
+    _put_article(root, "claims: [c1]", "Факт. [^c1] Ещё. [^c2]")
+    out = structure_problems(root)
+    assert any(p.startswith("ошибка: ") and "нет в frontmatter" in p and "c2" in p for p in out)
+
+
+def test_article_frontmatter_id_without_footnote(tmp_path):
+    root = setup_kb(tmp_path)
+    _put_article(root, "claims: [c1, c3]", "Факт. [^c1]")
+    out = structure_problems(root)
+    assert any(p.startswith("ошибка: ") and "без сноски" in p and "c3" in p for p in out)
