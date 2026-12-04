@@ -26,6 +26,9 @@
   --kb-line: rgba(55, 53, 47, .11);
   --kb-accent: #4a55c9;
   --kb-accent-soft: rgba(74, 85, 201, .1);
+  --kb-elev: #ffffff;
+  --kb-elev-line: rgba(15, 15, 15, .1);
+  --kb-shadow: 0 0 0 1px rgba(15, 15, 15, .04), 0 4px 12px -2px rgba(15, 15, 15, .12), 0 12px 32px -8px rgba(15, 15, 15, .12);
 
   --md-default-bg-color: var(--kb-bg);
   --md-default-fg-color: var(--kb-ink);
@@ -52,6 +55,9 @@
   --kb-line: rgba(255, 255, 255, .09);
   --kb-accent: #9aa2ff;
   --kb-accent-soft: rgba(154, 162, 255, .14);
+  --kb-elev: #262626;
+  --kb-elev-line: rgba(255, 255, 255, .12);
+  --kb-shadow: 0 0 0 1px rgba(0, 0, 0, .3), 0 4px 12px -2px rgba(0, 0, 0, .45), 0 16px 40px -8px rgba(0, 0, 0, .5);
 
   --md-hue: 0;
   --md-default-bg-color: var(--kb-bg);
@@ -227,7 +233,7 @@ body, input, .md-typeset {
 }
 
 .md-typeset {
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.7;
   max-width: 680px;
   margin-inline: auto;
@@ -247,10 +253,10 @@ body, input, .md-typeset {
 
 .md-typeset h1 {
   margin: 1.25rem 0 1.25rem;
-  font-size: 34px;
-  font-weight: 650;
-  line-height: 1.18;
-  letter-spacing: -.024em;
+  font-size: 30px;
+  font-weight: 680;
+  line-height: 1.2;
+  letter-spacing: -.022em;
 }
 
 /* Первый абзац — короткий ответ, чуть крупнее и тише */
@@ -259,14 +265,14 @@ body, input, .md-typeset {
   padding-bottom: 1.75rem;
   border-bottom: 1px solid var(--kb-line);
   color: var(--kb-muted);
-  font-size: 19px;
-  line-height: 1.6;
+  font-size: 18px;
+  line-height: 1.55;
   letter-spacing: -.006em;
 }
 
 .md-typeset h2 {
-  margin: 2.75rem 0 .75rem;
-  font-size: 22px;
+  margin: 44px 0 10px;
+  font-size: 20px;
   font-weight: 620;
   line-height: 1.3;
   letter-spacing: -.016em;
@@ -364,9 +370,9 @@ body, input, .md-typeset {
   min-width: 1.35em;
   margin-left: .12em;
   padding: 0 .3em;
-  border-radius: 999px;
-  background: var(--kb-bg-hover);
-  color: var(--kb-muted);
+  border-radius: 4px;
+  background: none;
+  color: var(--kb-faint);
   font-size: 11px;
   font-weight: 500;
   line-height: 1.45;
@@ -399,22 +405,35 @@ body, input, .md-typeset {
 
 .md-typeset .footnote a { color: var(--kb-muted); }
 
-/* Подсказка у сноски */
+/* Подсказки (сноски и термины): компактная приподнятая карточка, как поповер в Linear */
 .md-tooltip2 {
-  --md-tooltip-width: 22rem;
+  --md-tooltip-width: 320px;
+  --md-tooltip-tail: 0px;
 }
 
-.md-tooltip2__inner,
+.md-tooltip2 .md-tooltip2__inner,
 .md-tooltip__inner {
-  border: 1px solid var(--kb-line);
-  border-radius: 10px;
-  background: var(--kb-bg);
+  max-width: 320px;
+  margin: 0;
+  padding: 8px 12px !important;
+  border: 1px solid var(--kb-elev-line);
+  border-radius: 8px;
+  background: var(--kb-elev);
   color: var(--kb-ink);
   font-family: var(--kb-font);
-  font-size: 13px;
-  line-height: 1.5;
-  box-shadow: 0 8px 24px -6px rgba(15, 15, 15, .16), 0 2px 6px -2px rgba(15, 15, 15, .08);
+  font-size: 13px !important;
+  line-height: 1.45;
+  box-shadow: var(--kb-shadow);
 }
+
+.md-tooltip2 .md-tooltip2__inner > :first-child { margin-top: 0; }
+.md-tooltip2 .md-tooltip2__inner > :last-child { margin-bottom: 0; }
+.md-tooltip2 .md-tooltip2__inner p { margin: 0; }
+.md-tooltip2 .md-tooltip2__inner a { color: var(--kb-accent); text-decoration-color: currentColor; }
+.md-tooltip2::before,
+.md-tooltip2 .md-tooltip2__inner::before,
+.md-tooltip2 .md-tooltip2__inner::after,
+.md-tooltip2 .footnote-backref { display: none; }
 
 /* ---------- Низ страницы ---------- */
 
@@ -478,17 +497,170 @@ body, input, .md-typeset {
   text-decoration-color: var(--kb-accent);
 }
 
-.md-tooltip2 .md-tooltip2__inner.md-typeset {
-  max-width: 22rem;
-  margin: 0;
-  padding: .55rem .75rem;
-  font-size: 13px;
-  line-height: 1.5;
-}
 
 /* ---------- Список сносок внизу скрыт: источник виден в подсказке на номере,
    а сводка — в разделе «Источники» ---------- */
 
 .md-typeset .footnote {
   display: none;
+}
+
+/* =====================================================================
+   Обновление по разбору дизайн-критика: плотнее ритм, контраст, поповер.
+   Отступы в px: rem здесь = 20px и раздувал всё на четверть.
+   ===================================================================== */
+
+[data-md-color-scheme="default"] {
+  --kb-faint: #757470;
+  --kb-elev-line: rgba(15, 15, 15, .14);
+  --kb-shadow: 0 0 0 1px rgba(15, 15, 15, .05), 0 8px 24px -6px rgba(15, 15, 15, .18), 0 2px 6px rgba(15, 15, 15, .06);
+}
+
+[data-md-color-scheme="slate"] {
+  --kb-faint: #8f8e8a;
+  --kb-bg-active: rgba(255, 255, 255, .1);
+  --kb-elev: #2c2c2c;
+  --kb-elev-line: rgba(255, 255, 255, .16);
+  --kb-shadow: 0 0 0 1px rgba(255, 255, 255, .04), 0 8px 24px -4px rgba(0, 0, 0, .6), 0 24px 48px -12px rgba(0, 0, 0, .6);
+}
+
+/* Шапка */
+.md-header__inner { height: 48px; }
+.md-search__button { height: 30px; }
+
+/* Каркас и ритм текста */
+.md-content__inner { padding-top: 8px; }
+
+.md-typeset {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 660px;
+}
+
+.md-typeset p,
+.md-typeset ul,
+.md-typeset ol { margin-block: 0 .85em; }
+
+.md-typeset ul li,
+.md-typeset ol li { margin-bottom: .25em; }
+
+.md-typeset h1 {
+  margin: 12px 0 14px;
+  font-size: 32px;
+}
+
+.md-typeset h1 + p {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.md-typeset h2 {
+  margin: 36px 0 8px;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.md-typeset h3 {
+  margin: 24px 0 6px;
+  font-size: 18px;
+}
+
+.md-typeset hr { margin-block: 28px; }
+
+/* Левое меню */
+.md-nav { font-size: 13.5px; }
+.md-nav__link { padding: 4px 10px; }
+.md-nav--primary > .md-nav__list > .md-nav__item--section { margin-top: 12px; }
+.md-sidebar--primary .md-sidebar__scrollwrap { padding: 12px 0 0 8px; }
+
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link {
+  color: var(--kb-muted);
+  font-weight: 600;
+}
+
+/* Оглавление справа */
+.md-sidebar--secondary .md-nav { font-size: 12.5px; line-height: 1.35; }
+
+.md-sidebar--secondary .md-nav__link {
+  margin: 0;
+  padding: 3px 0 3px 12px;
+  color: var(--kb-muted);
+}
+
+.md-sidebar--secondary .md-nav__link--active,
+.md-sidebar--secondary .md-nav__link--passed.md-nav__link--active {
+  margin-left: -1px;
+  border-left: 2px solid var(--kb-accent);
+  color: var(--kb-ink-strong);
+}
+
+/* Сноски: цифра у слова, читаемая */
+.md-typeset .footnote-ref {
+  min-width: 0;
+  margin-left: .05em;
+  padding: 0 .25em;
+  color: var(--kb-muted);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  top: -.5em;
+}
+
+/* Поповер: светлее фона, отделён тенью, с зазором */
+.md-tooltip2 .md-tooltip2__inner {
+  padding: 10px 14px !important;
+  line-height: 1.5;
+  transform: translateY(4px);
+}
+
+.md-tooltip2--top .md-tooltip2__inner { transform: translateY(-4px); }
+
+/* Термины */
+.md-typeset abbr {
+  text-decoration-color: color-mix(in srgb, var(--kb-ink) 60%, transparent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: .25em;
+  border-radius: 3px;
+}
+
+.md-typeset abbr:hover { background: var(--kb-accent-soft); }
+
+/* Таблица */
+.md-typeset .md-typeset__scrollwrap { margin: 16px 0 24px; }
+
+.md-typeset table:not([class]) th {
+  background: var(--kb-bg-hover);
+  font-weight: 600;
+  padding: 8px 14px;
+}
+
+.md-typeset table:not([class]) td { padding: 10px 14px; line-height: 1.55; }
+.md-typeset table:not([class]) td:first-child { width: 32%; }
+.md-typeset table:not([class]) tbody tr:hover { background: var(--kb-bg-hover); }
+
+/* Кнопка «К началу» */
+.md-top {
+  padding: 4px 12px;
+  border: 1px solid var(--kb-elev-line);
+  border-radius: 999px;
+  background: var(--kb-elev);
+  color: var(--kb-muted);
+  font-size: 12px;
+  box-shadow: var(--kb-shadow);
+}
+
+.md-top:hover { background: var(--kb-elev); color: var(--kb-ink); }
+
+/* Главная: подпись вопроса тише ссылки на статью */
+.md-typeset ul li > strong:first-child { font-weight: 500; color: var(--kb-muted); }
+
+/* Мобильные */
+@media screen and (max-width: 44.984375em) {
+  .md-content__inner { padding-inline: 16px; }
+  .md-typeset h1 { font-size: 24px; line-height: 1.2; margin: 8px 0 10px; }
+  .md-typeset h1 + p { font-size: 16px; margin-bottom: 16px; padding-bottom: 14px; }
+  .md-typeset h2 { font-size: 20px; margin-top: 28px; }
 }
