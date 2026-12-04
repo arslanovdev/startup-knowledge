@@ -268,3 +268,11 @@ def test_claim_listed_in_group_but_field_empty(tmp_path):
     with_group(root, ("c1",))
     out = structure_problems(root)
     assert any(p.startswith("ошибка: ") and "c1" in p and "g1" in p for p in out)
+
+
+def test_claim_listed_in_two_groups(tmp_path):
+    root = setup_kb(tmp_path)
+    write_claim(mk(id="c1", group="g1"), root)
+    (root / "claims" / "groups.yml").write_text("g1: {claims: [c1]}\ng2: {claims: [c1]}\n", encoding="utf-8")
+    out = structure_problems(root)
+    assert any(p.startswith("ошибка: ") and "c1" in p and "нескольких группах" in p for p in out)
