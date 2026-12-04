@@ -210,6 +210,21 @@ def cmd_lint(a) -> int:
     return 1 if errors else 0
 
 
+@command("build", "Собрать сайт: wiki/ → site/docs/ → site/build/")
+def cmd_build(a) -> int:
+    from kb.build import build_site, run_zensical
+    n = len(build_site(a.root))
+    print(f"Страниц и файлов скопировано: {n}")
+    return run_zensical(a.root, "build")
+
+
+@command("serve", "Собрать сайт и запустить локальный сервер Zensical")
+def cmd_serve(a) -> int:
+    from kb.build import build_site, run_zensical
+    build_site(a.root)
+    return run_zensical(a.root, "serve")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="kb", description="База знаний")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="корень базы (по умолчанию текущая папка)")

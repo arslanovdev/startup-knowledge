@@ -9,7 +9,10 @@ dependencies = ["pyyaml", "beautifulsoup4"]
 kb = "kb.cli:main"
 
 [dependency-groups]
-dev = ["pytest"]
+dev = [
+    "pytest",
+    "zensical==0.1.5",
+]
 
 [build-system]
 requires = ["hatchling"]
