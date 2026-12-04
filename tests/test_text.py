@@ -80,3 +80,27 @@ def test_cli_verify_quotes_and_context(tmp_path, capsys):
     assert cli.main(["--root", str(tmp_path), "verify-quotes"]) == 1
     assert cli.main(["--root", str(tmp_path), "context", "c1"]) == 1
     assert "не найдена" in capsys.readouterr().out
+
+
+def test_numbers_keep_meaning():
+    assert find_quote("цена 1,5 млн", "цена 15 млн") is None
+    assert find_quote("цена 1,5 млн", "цена 1.5 млн") is not None
+    assert find_quote("рост 10% в год", "рост 10 в год") is None
+    assert find_quote("рост 10% в год", "рост 10") is None
+    assert find_quote("цена $500", "цена 500") is None
+    assert find_quote("цена $500", "цена $500") is not None
+    assert find_quote("рост 10 % в год", "рост 10% в год") is not None
+
+
+def test_number_groups_and_separators():
+    assert find_quote("это 1 000 клиентов", "это 1000 клиентов") is not None
+    assert find_quote("это 1 000 клиентов", "это 1000 клиентов") is not None
+    assert find_quote("в 2020 300 клиентов", "в 2020300 клиентов") is None
+    assert find_quote("он сказал нет.Да", "сказал нет да") is not None
+    assert find_quote("а/б тест", "а б тест") is not None
+
+
+def test_context_keeps_original_number_formatting():
+    raw = "до. выручка 1 500,5 ₽ в месяц, сказал. после"
+    ctx = context_around(raw, "выручка 1500.5 ₽ в месяц", chars=3)
+    assert "выручка 1 500,5 ₽ в месяц" in ctx

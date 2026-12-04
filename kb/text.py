@@ -12,6 +12,22 @@ FILE_SEP = ""
 _TIME_LINK = re.compile(r"\[\d{1,2}(?::\d{2}){1,2}\]\(https?://[^)\s]*\)")
 _QUOTES = set("«»„“”‟\"'`´‘’‚‹›′″")
 _DASHES = set("-‐‑‒–—―−")
+_SYMBOLS = set("%$€₽")
+_SEPARATORS = set(".,…/")
+_SPACES = set(" \u00a0\u2009\u202f")
+
+
+def _inside_number(s: str, i: int) -> bool:
+    """Пробел между разрядами: `1 000`, но не `2020 300`."""
+    if not (i > 0 and s[i - 1].isdigit()):
+        return False
+    j = i
+    while j > 0 and s[j - 1].isdigit():
+        j -= 1
+    if i - j > 3 or (j > 0 and s[j - 1] in ".,"):
+        return False
+    tail = s[i + 1:i + 5]
+    return len(tail) >= 3 and tail[:3].isdigit() and not tail[3:4].isdigit()
 
 
 def _normalize_map(s: str) -> tuple[str, list[int]]:
@@ -34,6 +50,16 @@ def _normalize_map(s: str) -> tuple[str, list[int]]:
             continue
         if c == FILE_SEP:
             put(" ", i); put(c, i); put(" ", i)
+        elif c in _SYMBOLS:
+            put(" ", i); put(c, i); put(" ", i)
+        elif c in _SEPARATORS:
+            between_digits = 0 < i < len(s) - 1 and s[i - 1].isdigit() and s[i + 1].isdigit()
+            if between_digits and c in ".,":
+                put(".", i)  # 1,5 == 1.5
+            else:
+                put(" ", i)
+        elif c in _SPACES and _inside_number(s, i):
+            continue  # 1 000 == 1000
         elif c in _DASHES or c.isspace():
             put(" ", i)
         else:
@@ -57,7 +83,13 @@ def _locate(raw: str, quote: str) -> tuple[int, int, list[int]] | None:
     start = nr.find(nq)
     while start != -1:
         end = start + len(nq)
-        if (start == 0 or nr[start - 1] == " ") and (end == len(nr) or nr[end] == " "):
+        ok = (start == 0 or nr[start - 1] == " ") and (end == len(nr) or nr[end] == " ")
+        # «10» не должно совпасть с «10 %», а «500» — с «$ 500»
+        if ok and end + 1 < len(nr) and nr[end + 1] in _SYMBOLS and nq[-1] not in _SYMBOLS:
+            ok = False
+        if ok and start >= 2 and nr[start - 2] in _SYMBOLS and nq[0] not in _SYMBOLS:
+            ok = False
+        if ok:
             return start, end, idx
         start = nr.find(nq, start + 1)
     return None
