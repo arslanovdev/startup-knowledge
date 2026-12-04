@@ -68,7 +68,7 @@ def vtt_to_md(vtt: str, video_id: str, title: str, interval_s: int = 30) -> str:
     return render_marked(items, video_id, title, interval_s, " (автосубтитры)")
 
 
-def _classify(stderr: str) -> str:
+def _known_reason(stderr: str) -> str | None:
     s = stderr.lower()
     if "429" in s or "too many requests" in s:
         return "429 → повторить позже"
@@ -76,6 +76,13 @@ def _classify(stderr: str) -> str:
         return "возрастное ограничение → нужны cookies браузера"
     if "sign in to confirm" in s:
         return "требуется вход → нужны cookies браузера"
+    return None
+
+
+def _classify(stderr: str) -> str:
+    known = _known_reason(stderr)
+    if known:
+        return known
     first = stderr.strip().splitlines()[-1] if stderr.strip() else "неизвестная ошибка"
     return f"ошибка yt-dlp: {first[:200]}"
 
@@ -90,7 +97,7 @@ def _pick_vtt(tmp: Path, vid: str) -> Path | None:
     for lang in _LANGS:
         if lang in files:
             return files[lang]
-    return next(iter(files.values()), None)
+    return None
 
 
 def fetch_youtube(url: str, out_dir: Path, cookies_from_browser: str | None = None,
@@ -120,12 +127,14 @@ def fetch_youtube(url: str, out_dir: Path, cookies_from_browser: str | None = No
             r = run_tool("yt-dlp", args)
             vtt = _pick_vtt(tmp, vid)
             if vtt is None:
-                if r.returncode != 0:
+                if _known_reason(r.stderr):
+                    rep.failed.append((vid, _known_reason(r.stderr)))
+                elif r.returncode != 0:
                     rep.failed.append((vid, _classify(r.stderr)))
                 else:
                     rep.failed.append((vid, "нет субтитров → нужна расшифровка mlx-whisper"))
                 continue
-            line = next((l for l in r.stdout.splitlines() if l.startswith(vid)), vid)
+            line = next((l for l in r.stdout.splitlines() if l.split("\t", 1)[0] == vid), vid)
             f = (line.split("\t") + ["", "", "", ""])[:4]
             title, date, channel = f[1] or vid, f[2] or "00000000", f[3] or "unknown"
             md = vtt_to_md(vtt.read_text(encoding="utf-8"), vid, title)

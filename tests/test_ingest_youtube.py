@@ -135,3 +135,44 @@ def test_pause_between_videos_only_when_several(tmp_path, monkeypatch):
     monkeypatch.setattr(youtube, "run_tool", fake_for(["solo"]))
     fetch_youtube("u", tmp_path / "one", sleep_between=5)
     assert sleeps == []
+
+
+def test_exit_zero_429_on_stderr_without_vtt_is_429(tmp_path, monkeypatch):
+    def fake(name, args, **kw):
+        if "--flat-playlist" in args:
+            return _cp(args, out="v1\n")
+        return _cp(args, 0, out="v1\tT\t20260102\tK\n",
+                   err="WARNING: Unable to download video subtitles for 'ru': HTTP Error 429")
+
+    monkeypatch.setattr(youtube, "run_tool", fake)
+    rep = fetch_youtube("u", tmp_path, sleep_between=0)
+    assert rep.ok == []
+    assert rep.failed == [("v1", "429 → повторить позже")]
+
+
+def test_unknown_language_vtt_is_not_picked(tmp_path, monkeypatch):
+    def fake(name, args, **kw):
+        if "--flat-playlist" in args:
+            return _cp(args, out="v1\n")
+        _write_vtt(args, args[-1].rsplit("=", 1)[-1], "fr")
+        return _cp(args, out="v1\tT\t20260102\tK\n")
+
+    monkeypatch.setattr(youtube, "run_tool", fake)
+    rep = fetch_youtube("u", tmp_path, sleep_between=0)
+    assert rep.ok == []
+    assert rep.failed == [("v1", "нет субтитров → нужна расшифровка mlx-whisper")]
+
+
+def test_metadata_line_matched_by_exact_id(tmp_path, monkeypatch):
+    def fake(name, args, **kw):
+        if "--flat-playlist" in args:
+            return _cp(args, out="ab\n")
+        _write_vtt(args, "ab")
+        return _cp(args, out="abc\tWRONG\t20250101\tX\nab\tRight\t20260102\tK\n")
+
+    monkeypatch.setattr(youtube, "run_tool", fake)
+    rep = fetch_youtube("u", tmp_path, sleep_between=0)
+    assert rep.ok == ["ab"]
+    files = list(tmp_path.rglob("*.md"))
+    assert [f.name for f in files] == ["20260102_ab.md"]
+    assert "# Right" in files[0].read_text(encoding="utf-8")
