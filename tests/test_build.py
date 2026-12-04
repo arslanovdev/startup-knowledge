@@ -1,6 +1,6 @@
 import pytest
 
-from kb.build import build_site
+from kb.build import build_site, write_config
 from kb.footnotes import UnknownClaim
 
 CLAIM = """---
@@ -56,6 +56,12 @@ def test_build_excludes_raw_and_claims(tmp_path):
     build_site(root, out)
     names = {p.name for p in out.rglob("*") if p.is_file()}
     assert "secret.md" not in names and "A-1.md" not in names and "groups.yml" not in names
+    (root / "wiki" / ".hidden.md").write_text("x", encoding="utf-8")
+    (root / "wiki" / "articles" / "a.md~").write_text("x", encoding="utf-8")
+    (root / "wiki" / "articles" / ".a.md.swp").write_text("x", encoding="utf-8")
+    build_site(root, out)
+    names = {p.name for p in out.rglob("*") if p.is_file()}
+    assert not {".hidden.md", "a.md~", ".a.md.swp"} & names
     assert not (out / "raw").exists() and not (out / "claims").exists()
 
 
@@ -83,3 +89,20 @@ def test_build_copies_extra_css(tmp_path):
     out = root / "site" / "docs"
     build_site(root, out)
     assert (out / "stylesheets" / "extra.css").read_text() == "a{}"
+
+
+def test_nav_lists_new_articles_sorted_by_title(tmp_path):
+    import tomllib
+    root = make_root(tmp_path)
+    (root / "wiki" / "glossary.md").write_text("# Глоссарий\n", encoding="utf-8")
+    (root / "wiki" / "articles" / "zz.md").write_text("# Арбуз\n\nт\n", encoding="utf-8")
+    (root / "wiki" / "articles" / "a.md").write_text("# Яблоко\n\nт\n", encoding="utf-8")
+    (root / "site").mkdir(exist_ok=True)
+    (root / "site" / "zensical.toml").write_text('[project]\nsite_name = "X"\n', encoding="utf-8")
+    cfg = tomllib.loads(write_config(root).read_text(encoding="utf-8"))
+    nav = cfg["project"]["nav"]
+    assert cfg["project"]["site_name"] == "X"
+    assert [list(e)[0] for e in nav] == ["О базе", "Статьи", "Глоссарий", "Авторы"]
+    arts = nav[1]["Статьи"]
+    assert arts == [{"Арбуз": "articles/zz.md"}, {"Яблоко": "articles/a.md"}]
+    assert nav[3]["Авторы"] == [{"Иван Петров": "authors/ivan.md"}]

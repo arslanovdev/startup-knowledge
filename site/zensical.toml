@@ -5,10 +5,6 @@ docs_dir = "docs"
 site_dir = "build"
 use_directory_urls = true
 extra_css = ["stylesheets/extra.css"]
-nav = [
-  { "О базе" = "index.md" },
-  { "Глоссарий" = "glossary.md" },
-]
 
 [project.theme]
 language = "ru"

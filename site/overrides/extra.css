@@ -20,12 +20,10 @@
 }
 
 /* Текст: узкая колонка для длинного чтения */
+/* .md-content__inner и .md-typeset — один элемент <article>: 65ch считается от шрифта 1.125rem */
 .md-typeset {
   font-size: 1.125rem;
   line-height: 1.6;
-}
-
-.md-content__inner {
   max-width: 65ch;
   margin-inline: auto;
 }
@@ -41,17 +39,21 @@
   font-size: .9rem;
 }
 
-/* Сноски: маленькие серые номера */
-.md-typeset .footnote-ref,
-.md-typeset sup[id^="fnref"] a {
+/* Сноски: серый номер ровно .75em от основного текста (один раз) */
+.md-typeset sup:has(> .footnote-ref) {
+  font-size: 1em; /* убираем уменьшение самого <sup> */
+  line-height: 0;
+}
+
+.md-typeset .footnote-ref {
   color: #8a8a8a;
   font-size: .75em;
+  font-weight: 400;
   font-family: var(--kb-ui-font);
   text-decoration: none;
 }
 
-.md-typeset .footnote-ref:hover,
-.md-typeset sup[id^="fnref"] a:hover {
+.md-typeset .footnote-ref:hover {
   color: var(--md-accent-fg-color);
 }
 
