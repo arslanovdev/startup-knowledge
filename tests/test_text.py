@@ -134,3 +134,18 @@ def test_number_quote_not_matched_next_to_modifier():
 
 def test_number_quote_before_punctuation_is_found():
     assert find_quote("было 45. Дальше", "было 45") is not None
+
+
+def test_number_quote_modifier_exemption_is_edge_only():
+    assert find_quote("45+ человек + 2", "45 человек + 2") is None
+    assert find_quote("цена $500", "цена $500") is not None
+    assert find_quote("рост 10%", "рост 10%") is not None
+    assert find_quote("45 человек + 2", "45 человек + 2") is not None
+
+
+def test_dash_attached_to_number_is_modifier():
+    assert find_quote("минус −45 градусов", "45 градусов") is None
+    assert find_quote("диапазон 45–50 человек", "45") is None
+    assert find_quote("минус −45 градусов", "45 градусов") is None
+    assert find_quote("Табунов — 45 человек", "45 человек") is not None
+    assert find_quote("в месяца 3-4 раза", "месяца 3-4") is not None

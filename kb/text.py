@@ -61,7 +61,8 @@ def normalize(s: str) -> str:
     return _normalize_map(s)[0]
 
 
-_NUMBER_MODIFIERS = set("+~<>≈≤≥‰°₴£¥№#&±") | _SYMBOLS
+_DASH_MODIFIERS = set("−–-‐‑‒—―")
+_NUMBER_MODIFIERS = set("+~<>≈≤≥‰°₴£¥№#&±") | _SYMBOLS | _DASH_MODIFIERS
 
 
 def _raw_neighbor(raw: str, pos: int, step: int) -> str:
@@ -72,34 +73,46 @@ def _raw_neighbor(raw: str, pos: int, step: int) -> str:
     return raw[j] if 0 <= j < len(raw) else ""
 
 
+def _num_mod(s: str, pos: int, step: int) -> str:
+    """Модификатор числа у позиции pos в s ('' если нет).
+
+    Тире считается только вплотную к цифре («−45», «45–50»), а не через пробел.
+    """
+    j = pos + step
+    if 0 <= j < len(s) and s[j] in _DASH_MODIFIERS:
+        return s[j]
+    c = _raw_neighbor(s, pos, step)
+    return c if c in _NUMBER_MODIFIERS and c not in _DASH_MODIFIERS else ""
+
+
+def _digit_run(s: str, i: int, step: int) -> int:
+    """Последняя цифра серии цифр, начатой в i и идущей в сторону step."""
+    while 0 <= i + step < len(s) and s[i + step].isdigit():
+        i += step
+    return i
+
+
 def _modified_number(raw: str, idx: tuple[int, ...], quote: str, nq: str,
                      start: int, end: int) -> bool:
-    """Число на краю цитаты стоит рядом с модификатором в исходнике («45+», «~45», «500₴»).
+    """Число на краю цитаты стоит рядом с модификатором, которого нет у цитаты.
 
-    Модификатор, который сама цитата содержит («$500» в цитате «цена $500»), не считается.
+    «45» не совпадает с «45+ человек» или «−45», но «$500» совпадает с «цена $500»:
+    сравнивается модификатор в исходнике и модификатор у того же края самой цитаты.
     """
-    def modifier(pos: int, step: int) -> bool:
-        c = _raw_neighbor(raw, pos, step)
-        return c in _NUMBER_MODIFIERS and c not in quote
-
-    n = len(nq)  # нормализованная цитата совпадает с nr[start:end]
-    if nq[0].isdigit():
-        if modifier(idx[start], -1):
-            return True
-        k = 0
-        while k < n and nq[k].isdigit():
-            k += 1
-        if modifier(idx[start + k - 1], 1):
-            return True
-    if nq[-1].isdigit():
-        m = n - 1
-        while m > 0 and nq[m - 1].isdigit():
-            m -= 1
-        if modifier(idx[start + m], -1):
-            return True
-        if modifier(idx[end - 1], 1):
-            return True
-    return False
+    checks: list[tuple[str, str]] = []
+    if nq[0].isdigit():  # начало цитаты — число
+        qf = next(i for i, ch in enumerate(quote) if ch.isdigit())
+        qe = _digit_run(quote, qf, 1)
+        ke = _digit_run(nq, 0, 1)
+        checks.append((_num_mod(raw, idx[start], -1), _num_mod(quote, qf, -1)))
+        checks.append((_num_mod(raw, idx[start + ke], 1), _num_mod(quote, qe, 1)))
+    if nq[-1].isdigit():  # конец цитаты — число
+        ql = max(i for i, ch in enumerate(quote) if ch.isdigit())
+        qs = _digit_run(quote, ql, -1)
+        ms = _digit_run(nq, len(nq) - 1, -1)
+        checks.append((_num_mod(raw, idx[start + ms], -1), _num_mod(quote, qs, -1)))
+        checks.append((_num_mod(raw, idx[end - 1], 1), _num_mod(quote, ql, 1)))
+    return any(r and r != q for r, q in checks)
 
 
 def _locate(raw: str, quote: str) -> tuple[int, int, tuple[int, ...]] | None:
