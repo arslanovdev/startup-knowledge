@@ -301,3 +301,11 @@ def test_article_frontmatter_id_without_footnote(tmp_path):
     _put_article(root, "claims: [c1, c3]", "Факт. [^c1]")
     out = structure_problems(root)
     assert any(p.startswith("ошибка: ") and "без сноски" in p and "c3" in p for p in out)
+
+
+def test_style_flags_person_intros_outside_sources():
+    from kb.lint import style_problems
+    md = ("# Т\n\nОтвет.\n\nРоб Уоллинг, основатель конференции MicroConf, пишет так.[^a-1]\n\n"
+          "## Источники\n\n- Роб Уоллинг, автор книги «The SaaS Playbook».\n")
+    probs = [p for p in style_problems(md) if "представлен" in p]
+    assert len(probs) == 1 and "основатель конференции" in probs[0]

@@ -72,6 +72,10 @@ def _word_count(masked: str) -> int:
     return len(re.findall(r"\w+(?:-\w+)*", t))
 
 
+# Представления людей в тексте статьи («Роб Уоллинг, основатель конференции…»): кто есть кто — в «Источниках».
+_INTRO_RE = re.compile(r"(основател[а-яё]*\s+(конференции|компании|сервиса|фонда)|автор[а-яё]*\s+(книги|канала)|ведущ[а-яё]*\s+(канала|стрима)|соведущ[а-яё]*)", re.I)
+
+
 def style_problems(article_md: str) -> list[str]:
     _, body = split_frontmatter(article_md)
     masked = mask_code(body)
@@ -99,6 +103,9 @@ def style_problems(article_md: str) -> list[str]:
             if n >= 3:
                 out.append(f"{ERR}{n} пунктов списка с «**Подпись:**»: «{short}…»")
             continue
+        if kind in ("prose", "list", "table") and not section.startswith("источник"):
+            for m in _INTRO_RE.finditer(b):
+                out.append(f"{ERR}представление человека в тексте «{m.group(0)}»: кто есть кто — в «Источниках»: «{short}…»")
         if kind != "prose":
             continue
         is_answer = seen_h1 and not first_answer_done
