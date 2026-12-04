@@ -1,0 +1,17 @@
+tg-your_pet_project:
+  type: telegram
+  url: https://t.me/your_pet_project
+  title: «Твой пет проект»
+  date: null
+  raw_path: raw/telegram/your_pet_project
+tg-bossofyourboss:
+  type: telegram
+  url: https://t.me/bossofyourboss
+  title: «bossofyourboss»
+  date: null
+  raw_path: raw/telegram/bossofyourboss
+book-saas-playbook:
+  type: book
+  title: "Rob Walling, The SaaS Playbook (2023)"
+  date: null
+  raw_path: raw/books/saas-playbook
