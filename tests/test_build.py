@@ -1,3 +1,5 @@
+import shutil
+
 import pytest
 
 from kb.build import build_site, write_config
@@ -134,3 +136,17 @@ def test_build_turns_glossary_links_into_tooltips(tmp_path):
     page = (out / "articles" / "t.md").read_text(encoding="utf-8")
     assert '<abbr title="Человек, оставивший контакт.">лидов</abbr>' in page
     assert "**Лид**" in (out / "glossary.md").read_text(encoding="utf-8")
+
+
+def test_build_works_without_claims_dir(tmp_path):
+    root = make_root(tmp_path)
+    out = root / "site" / "docs"
+    build_site(root, out)
+    expected = (out / "articles" / "a.md").read_text(encoding="utf-8")
+    citations = (root / "citations.yml").read_text(encoding="utf-8")
+    assert "A-1" in citations
+    assert "дословная цитата" not in citations and "Утверждение." not in citations
+    shutil.rmtree(root / "claims")
+    build_site(root, out)
+    assert (out / "articles" / "a.md").read_text(encoding="utf-8") == expected
+    assert (root / "citations.yml").read_text(encoding="utf-8") == citations

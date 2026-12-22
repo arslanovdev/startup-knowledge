@@ -7,10 +7,11 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from kb.footnotes import render_footnotes
+from kb.footnotes import REF_RE, mask_code, render_footnotes
 from kb.glossary import load_terms, render_terms
 from kb.ingest.tools import ToolMissing, find_tool
-from kb.model import load_authors, load_claims, load_sources, split_frontmatter
+from kb.model import (load_authors, load_citations, load_claims, load_sources, split_frontmatter,
+                      write_citations)
 
 
 def _junk(path: Path) -> bool:
@@ -82,10 +83,15 @@ def build_site(root: Path, out: Path | None = None) -> list[Path]:
 
     Публикуется только wiki/. Сначала рендерятся все страницы: ошибка сноски
     прерывает сборку, не трогая прежний `out`.
+
+    `claims/` не публикуется, поэтому данные сносок сохраняются в citations.yml:
+    по нему сайт собирается и там, где папки claims/ нет.
     """
     wiki = root / "wiki"
     out = out if out is not None else root / "site" / "docs"
-    claims = load_claims(root)
+    own_claims = load_claims(root)
+    claims = {**load_citations(root / "citations.yml"), **own_claims}
+    cited: set[str] = set()
     sources = load_sources(root / "sources.yml")
     authors = load_authors(wiki / "authors")
     gfile = wiki / "glossary.md"
@@ -97,12 +103,15 @@ def build_site(root: Path, out: Path | None = None) -> list[Path]:
         rel = src.relative_to(wiki)
         if src.suffix == ".md":
             text = src.read_text(encoding="utf-8")
+            cited |= {m[1] for m in REF_RE.finditer(mask_code(text))}
             text = render_footnotes(text, rel.as_posix(), claims, sources, authors)
             if src != gfile:
                 text = render_terms(text, terms)
             files.append((rel, text))
         else:
             files.append((rel, src.read_bytes()))
+    if own_claims:
+        write_citations([claims[cid] for cid in cited], root / "citations.yml")
     if out.exists():
         shutil.rmtree(out)
     written: list[Path] = []

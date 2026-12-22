@@ -1,7 +1,7 @@
 ---
 question: q3
 updated: 2026-12-04
-category: Клиенты и трафик
+category: Трафик
 nav_title: Где брать трафик
 claims: [book-saas-playbook-241, book-saas-playbook-242, book-saas-playbook-243, book-saas-playbook-052, book-saas-playbook-226, book-saas-playbook-228, book-saas-playbook-229, book-saas-playbook-012, book-saas-playbook-239, book-saas-playbook-244, book-saas-playbook-254, book-saas-playbook-252, book-saas-playbook-246, yt-BCxTrwav1rU-003, yt-BCxTrwav1rU-005, yt-BCxTrwav1rU-007, yt-t1ZwHRI9IQs-003, yt-t1ZwHRI9IQs-039, yt-nhy6hOyxSF0-005, book-saas-playbook-431, tg-your_pet_project-236, tg-your_pet_project-237, tg-your_pet_project-241, tg-your_pet_project-238, tg-your_pet_project-232, tg-your_pet_project-223, yt-BCxTrwav1rU-019, yt-nhy6hOyxSF0-045, yt-nhy6hOyxSF0-004, yt-uFi5HbidQW8-004, tg-your_pet_project-053, web-20261204-pg-ds-001, web-20261204-pg-startupmistakes-022, book-saas-playbook-251, book-saas-playbook-250, yt-nhy6hOyxSF0-037, tg-your_pet_project-009, tg-bossofyourboss-017]
 ---

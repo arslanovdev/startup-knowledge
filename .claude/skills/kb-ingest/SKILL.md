@@ -71,4 +71,4 @@ group: group-slug
 
 ## 8. Коммит
 
-`git add raw sources.yml claims wiki/authors log.md` (в коммит не должно попасть `.env` и `.claude/data/`; проверь `git status`), `git commit -m "ingest: <source-id>"`. Каталог `raw/` версионируется в приватном репозитории.
+`git add sources.yml wiki/authors` (`raw/`, `claims/` и `log.md` в `.gitignore`: через `git add -f` их не добавляй; проверь `git status`), `git commit -m "ingest: <source-id>"`.

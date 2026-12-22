@@ -1,7 +1,7 @@
 ---
 question: q10
 updated: 2026-12-04
-category: Клиенты и трафик
+category: Продажи
 nav_title: Первые продажи
 claims: [yt-ATXLcRj0r1o-038, yt-YBynzASJjNo-020, tg-your_pet_project-010, book-saas-playbook-225, book-saas-playbook-034, book-saas-playbook-228, book-saas-playbook-227, tg-your_pet_project-206, book-saas-playbook-257, book-saas-playbook-256, book-saas-playbook-261, book-saas-playbook-263, book-saas-playbook-262, book-saas-playbook-258, book-saas-playbook-259, book-saas-playbook-260, book-saas-playbook-039, book-saas-playbook-432,tg-bossofyourboss-043, web-20261204-pg-ds-001, web-20261204-pg-ds-002, web-20261204-pg-ds-003, web-20261204-pg-ds-018, web-20261204-pg-really-014, web-20261204-pg-startupmistakes-022, web-20261204-pg-superlinear-009, yt-GY3lB9mGFPQ-003, yt-MWMmTpT6tMY-016, yt-MWMmTpT6tMY-019, yt-MWMmTpT6tMY-031, yt-MWMmTpT6tMY-032, yt-RO5-fZpm-vU-017, yt-RO5-fZpm-vU-023, yt-RO5-fZpm-vU-025, yt-YBynzASJjNo-008, yt-xZ6tSpA5jEs-010, yt-xZ6tSpA5jEs-076, yt-NKnqb4aGkSo-003, yt-NKnqb4aGkSo-008, yt-NKnqb4aGkSo-009]
 ---
@@ -68,7 +68,7 @@ claims: [yt-ATXLcRj0r1o-038, yt-YBynzASJjNo-020, tg-your_pet_project-010, book-s
 
 У сложных продуктов для крупных компаний сделка не закрывается быстрее, чем за 7–9 месяцев. Нужно 10–15 созвонов, согласования и пробный запуск у клиента.[^yt-MWMmTpT6tMY-031]
 
-Раз в квартал стоит пройти путь нового пользователя от рекламного объявления (креатива) до оплаты на реальном устройстве и своей картой.[^tg-bossofyourboss-043] Команда внутри продукта не видит проблем: в примере bossofyourboss нашлись несоответствие креатива и [лендинга](../glossary.md), кнопка оплаты вне экрана и [онбординг](../glossary.md) с семью полями, из которых используется одно.
+Раз в квартал стоит пройти путь нового пользователя от рекламного объявления (креатива) до оплаты как новый пользователь, своей картой.[^tg-bossofyourboss-043] Команда внутри продукта не видит проблем: в примере bossofyourboss нашлись несоответствие креатива и [лендинга](../glossary.md), кнопка оплаты вне экрана и [онбординг](../glossary.md) с семью полями, из которых используется одно.
 
 ## Что делать, если…
 
@@ -86,7 +86,7 @@ claims: [yt-ATXLcRj0r1o-038, yt-YBynzASJjNo-020, tg-your_pet_project-010, book-s
 | Клиент не отвечает | Хорошие продавцы продолжают писать, пока он прямо не скажет, что неинтересно.[^book-saas-playbook-259] |
 | Продажа закрывается за один звонок | Завести аккаунт прямо на звонке и взять платёжные данные.[^book-saas-playbook-260] |
 | Проигрываете сделки конкуренту | Выяснить причину и решить, как закрыть возражения.[^book-saas-playbook-039] |
-| Не уверены, что путь до оплаты работает | Раз в квартал пройти его своей картой на реальном устройстве.[^tg-bossofyourboss-043] |
+| Не уверены, что путь до оплаты работает | Раз в квартал пройти его как новый пользователь, своей картой.[^tg-bossofyourboss-043] |
 
 ## Источники
 

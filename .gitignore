@@ -9,3 +9,12 @@ __pycache__/
 .pytest_cache/
 site/docs/
 site/zensical.build.toml
+site/.cache/
+.claude/settings.local.json
+
+# Личное и чужие тексты: остаются только на диске
+/raw/
+/claims/
+/log.md
+/docs/ideas/
+/docs/superpowers/

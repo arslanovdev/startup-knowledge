@@ -87,6 +87,22 @@ def load_claims(root: Path) -> dict[str, Claim]:
     return out
 
 
+_CITATION_FIELDS = ("source", "speaker", "ref")
+
+
+def load_citations(path: Path) -> dict[str, Claim]:
+    """citations.yml: данные для сносок без цитат и текста утверждений."""
+    data = _load_yaml(path) or {}
+    return {cid: Claim(id=cid, quote="", type="", **{k: str(d.get(k) or "") for k in _CITATION_FIELDS})
+            for cid, d in data.items()}
+
+
+def write_citations(claims: list[Claim], path: Path) -> None:
+    data = {c.id: {k: getattr(c, k) for k in _CITATION_FIELDS} for c in sorted(claims, key=lambda c: c.id)}
+    head = "# Генерирует `kb build`: источник, говорящий и место для сносок. Руками не править.\n"
+    path.write_text(head + yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
 def _load_yaml(path: Path) -> Any:
     if not path.exists():
         return None

@@ -30,4 +30,4 @@ description: Заметки и личный опыт владельца. Сра�
 
 ## 6. Коммит
 
-`git add raw sources.yml claims wiki/authors log.md` (не добавляй `.env` и `.claude/data/`; проверь `git status`), `git commit -m "notes: <YYYY-MM-DD>"`.
+`git add sources.yml wiki/authors` (сами заметки, `claims/` и `log.md` в `.gitignore`: через `git add -f` их не добавляй; проверь `git status`), `git commit -m "notes: <YYYY-MM-DD>"`.

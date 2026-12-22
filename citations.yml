@@ -1,0 +1,2884 @@
+# Генерирует `kb build`: источник, говорящий и место для сносок. Руками не править.
+book-saas-playbook-001:
+  source: book-saas-playbook
+  speaker: гость:Jason Cohen
+  ref: глава Foreword
+book-saas-playbook-003:
+  source: book-saas-playbook
+  speaker: гость:Jason Cohen
+  ref: глава Foreword
+book-saas-playbook-006:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Introduction, Why You Should Read This Book
+book-saas-playbook-007:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Introduction, Why You Should Read This Book
+book-saas-playbook-008:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Introduction, Why You Should Read This Book
+book-saas-playbook-010:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Introduction, Who Shouldn’t Read This Book
+book-saas-playbook-012:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава The Playbook for Building a Multimillion-Dollar SaaS
+book-saas-playbook-013:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава The Playbook for Building a Multimillion-Dollar SaaS
+book-saas-playbook-014:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава The Playbook for Building a Multimillion-Dollar SaaS
+book-saas-playbook-019:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава The Playbook for Building a Multimillion-Dollar SaaS, Why Is SaaS the
+    Best Business Model?
+book-saas-playbook-022:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Strengthening Product-Market Fit
+book-saas-playbook-023:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Strengthening Product-Market Fit
+book-saas-playbook-031:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Compete in a Competitive Market?
+book-saas-playbook-032:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Compete in a Competitive Market?
+book-saas-playbook-033:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Compete in a Competitive Market?
+book-saas-playbook-034:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Compete in a Competitive Market?
+book-saas-playbook-036:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Compete in a Competitive Market?
+book-saas-playbook-038:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Much Should I Worry about Competition?
+book-saas-playbook-039:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Much Should I Worry about Competition?
+book-saas-playbook-041:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Much Should I Worry about Competition?
+book-saas-playbook-044:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Build a Moat?
+book-saas-playbook-045:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Build a Moat?
+book-saas-playbook-046:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, How Can I Build a Moat?
+book-saas-playbook-051:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Should I Translate My Product into Other Languages? (And Other
+    Common Mistakes)
+book-saas-playbook-052:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Should I Translate My Product into Other Languages? (And Other
+    Common Mistakes)
+book-saas-playbook-201:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, How Should I Structure My Pricing?
+book-saas-playbook-202:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, How Should I Structure My Pricing?
+book-saas-playbook-203:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, How Should I Structure My Pricing?
+book-saas-playbook-204:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, How Should I Structure My Pricing?
+book-saas-playbook-205:
+  source: book-saas-playbook
+  speaker: walling
+  ref: 'глава Pricing, SaaS Cheat Code: Expansion Revenue'
+book-saas-playbook-206:
+  source: book-saas-playbook
+  speaker: walling
+  ref: 'глава Pricing, SaaS Cheat Code: Expansion Revenue'
+book-saas-playbook-207:
+  source: book-saas-playbook
+  speaker: walling
+  ref: 'глава Pricing, SaaS Cheat Code: Expansion Revenue'
+book-saas-playbook-208:
+  source: book-saas-playbook
+  speaker: walling
+  ref: 'глава Pricing, SaaS Cheat Code: Expansion Revenue'
+book-saas-playbook-209:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Enterprise Pricing
+book-saas-playbook-210:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Enterprise Pricing
+book-saas-playbook-211:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Should I Offer Freemium?
+book-saas-playbook-212:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Should I Offer Freemium?
+book-saas-playbook-213:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Should I Offer Freemium?
+book-saas-playbook-214:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Should I Offer Freemium?
+book-saas-playbook-215:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Competitors and Freemium
+book-saas-playbook-217:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Should I Ask for a Credit Card Up Front?
+book-saas-playbook-218:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Should I Ask for a Credit Card Up Front?
+book-saas-playbook-219:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, Should I Ask for a Credit Card Up Front?
+book-saas-playbook-220:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, When You Should—and Shouldn’t—Ask for a Credit Card
+book-saas-playbook-221:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Pricing, When You Should—and Shouldn’t—Ask for a Credit Card
+book-saas-playbook-224:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Can’t I Just Hire Someone for That?
+book-saas-playbook-225:
+  source: book-saas-playbook
+  speaker: гость:Aaron Kassover
+  ref: глава Marketing, Marketing Funnels
+book-saas-playbook-226:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, High-Touch Funnel
+book-saas-playbook-227:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, High-Touch Funnel
+book-saas-playbook-228:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Low-Touch Funnel
+book-saas-playbook-229:
+  source: book-saas-playbook
+  speaker: walling
+  ref: 'глава Marketing, SaaS Cheat Code: Dual Funnels'
+book-saas-playbook-232:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, The “Big 5” SaaS Marketing Approaches
+book-saas-playbook-233:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, The “Big 5” SaaS Marketing Approaches
+book-saas-playbook-239:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, The Three Factor Framework
+book-saas-playbook-241:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Which Approach Works Best at Your Price Point?
+book-saas-playbook-242:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Which Approach Works Best at Your Price Point?
+book-saas-playbook-243:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Which Approach Works Best at Your Price Point?
+book-saas-playbook-244:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Prioritizing Marketing Approaches
+book-saas-playbook-246:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Tips for Running Marketing Experiments
+book-saas-playbook-250:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Scaling Marketing the Smart Way
+book-saas-playbook-251:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Scaling Marketing the Smart Way
+book-saas-playbook-252:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, What about Word Of Mouth Marketing?
+book-saas-playbook-254:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, What about Word Of Mouth Marketing?
+book-saas-playbook-256:
+  source: book-saas-playbook
+  speaker: гость:Einar Vollset
+  ref: глава Marketing, How Should I Structure Sales Demos?
+book-saas-playbook-257:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Qualify before You Demo
+book-saas-playbook-258:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Say No to People Who Aren’t a Fit
+book-saas-playbook-259:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Follow Up
+book-saas-playbook-260:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, If Possible, Take Payment over the Phone
+book-saas-playbook-261:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, Ask the Right Questions
+book-saas-playbook-262:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, High-Touch Funnel
+book-saas-playbook-263:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, How Are You Solving That Problem Today?
+book-saas-playbook-401:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, How Should I Structure My Team?
+book-saas-playbook-402:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, What Role Should I Fill Next?
+book-saas-playbook-403:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, What Role Should I Fill Next?
+book-saas-playbook-408:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, A Note for Technical Founders
+book-saas-playbook-409:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, A Note for Technical Founders
+book-saas-playbook-410:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, A Note for Nontechnical Founding Teams
+book-saas-playbook-411:
+  source: book-saas-playbook
+  speaker: гость:Craig Hewitt
+  ref: глава Team, A Note for Nontechnical Founding Teams
+book-saas-playbook-412:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, What If I Don’t Plan to Hire?
+book-saas-playbook-416:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, Hiring Managers
+book-saas-playbook-417:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, When Should I Hire Managers?
+book-saas-playbook-419:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, How Can I Hire Great People?
+book-saas-playbook-421:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, How Can I Hire Great People?
+book-saas-playbook-423:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, Should I Offer Equity, Stock Options, or Profit Sharing?
+book-saas-playbook-424:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, Should I Offer Equity, Stock Options, or Profit Sharing?
+book-saas-playbook-425:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, Do I Need a Cofounder?
+book-saas-playbook-426:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, Do I Need a Cofounder?
+book-saas-playbook-427:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, Do I Need a Cofounder?
+book-saas-playbook-428:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Team, Too Many Founders
+book-saas-playbook-430:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, 3 High/3 Low Metrics Framework
+book-saas-playbook-431:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, 3 High/3 Low Metrics Framework
+book-saas-playbook-432:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, 3 High/3 Low Metrics Framework
+book-saas-playbook-433:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, 3 High/3 Low Metrics Framework
+book-saas-playbook-434:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, 3 High/3 Low Metrics Framework
+book-saas-playbook-436:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, 3 High/3 Low Metrics Framework
+book-saas-playbook-443:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, How Much Should I Worry about Churn?
+book-saas-playbook-444:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, How Much Should I Worry about Churn?
+book-saas-playbook-445:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, Segmenting by Pricing Tier
+book-saas-playbook-446:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, Segmenting by Marketing Channel
+book-saas-playbook-447:
+  source: book-saas-playbook
+  speaker: гость:Aaron Kassover
+  ref: глава 80/20 SaaS Metrics, Segmenting by Marketing Channel
+book-saas-playbook-448:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, Segmenting by Cohort
+book-saas-playbook-449:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, Segmenting by Cohort
+book-saas-playbook-451:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, Segmenting by Cohort
+book-saas-playbook-452:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, Segmenting by Cohort
+book-saas-playbook-453:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава 80/20 SaaS Metrics, Segmenting by Cohort
+book-saas-playbook-454:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, How Do I Achieve Success?
+book-saas-playbook-458:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, How Do I Achieve Success?
+book-saas-playbook-460:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Efficiency vs. Effectiveness
+book-saas-playbook-462:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Should I Raise Funding?
+book-saas-playbook-463:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Should I Raise Funding?
+book-saas-playbook-464:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Have a Plan
+book-saas-playbook-465:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Don’t Torch Your Cap Table
+book-saas-playbook-466:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Don’t Torch Your Cap Table
+book-saas-playbook-467:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Funding Is a Tool
+book-saas-playbook-468:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Drawbacks
+book-saas-playbook-469:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Am I Turning Speed Bumps into Roadblocks?
+book-saas-playbook-470:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Am I Turning Speed Bumps into Roadblocks?
+book-saas-playbook-471:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Am I Turning Speed Bumps into Roadblocks?
+book-saas-playbook-472:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Where Can I Find Community?
+book-saas-playbook-477:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, How Can I Avoid Burnout?
+book-saas-playbook-478:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Mindset, Getting through Burnout
+tg-bossofyourboss-003:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1149'
+tg-bossofyourboss-004:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1144'
+tg-bossofyourboss-007:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1165'
+tg-bossofyourboss-008:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1163'
+tg-bossofyourboss-009:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1163'
+tg-bossofyourboss-011:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1154'
+tg-bossofyourboss-016:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1176'
+tg-bossofyourboss-017:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1176'
+tg-bossofyourboss-025:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1185'
+tg-bossofyourboss-026:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1185'
+tg-bossofyourboss-027:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1185'
+tg-bossofyourboss-028:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1185'
+tg-bossofyourboss-029:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1185'
+tg-bossofyourboss-035:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1213'
+tg-bossofyourboss-036:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1226'
+tg-bossofyourboss-040:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1233'
+tg-bossofyourboss-043:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1237'
+tg-bossofyourboss-051:
+  source: tg-bossofyourboss
+  speaker: bossofyourboss
+  ref: '1260'
+tg-your_pet_project-001:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '759'
+tg-your_pet_project-003:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '759'
+tg-your_pet_project-004:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '758'
+tg-your_pet_project-005:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '758'
+tg-your_pet_project-006:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '756'
+tg-your_pet_project-008:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '756'
+tg-your_pet_project-009:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '756'
+tg-your_pet_project-010:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '754'
+tg-your_pet_project-012:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '753'
+tg-your_pet_project-013:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '751'
+tg-your_pet_project-014:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '751'
+tg-your_pet_project-015:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '751'
+tg-your_pet_project-024:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '745'
+tg-your_pet_project-025:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '738'
+tg-your_pet_project-026:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '738'
+tg-your_pet_project-027:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '738'
+tg-your_pet_project-033:
+  source: tg-your_pet_project
+  speaker: зритель
+  ref: '733'
+tg-your_pet_project-034:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '732'
+tg-your_pet_project-035:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '732'
+tg-your_pet_project-038:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '721'
+tg-your_pet_project-040:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '721'
+tg-your_pet_project-042:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '718'
+tg-your_pet_project-043:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '718'
+tg-your_pet_project-044:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '788'
+tg-your_pet_project-051:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '785'
+tg-your_pet_project-053:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '784'
+tg-your_pet_project-060:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '775'
+tg-your_pet_project-063:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '774'
+tg-your_pet_project-066:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '770'
+tg-your_pet_project-067:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '770'
+tg-your_pet_project-068:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '770'
+tg-your_pet_project-071:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '768'
+tg-your_pet_project-085:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '722'
+tg-your_pet_project-086:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '722'
+tg-your_pet_project-088:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '727'
+tg-your_pet_project-205:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '852'
+tg-your_pet_project-206:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '852'
+tg-your_pet_project-207:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '849'
+tg-your_pet_project-208:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '849'
+tg-your_pet_project-209:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '845'
+tg-your_pet_project-210:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '845'
+tg-your_pet_project-211:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '848'
+tg-your_pet_project-212:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '848'
+tg-your_pet_project-217:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '833'
+tg-your_pet_project-218:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '833'
+tg-your_pet_project-223:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '813'
+tg-your_pet_project-224:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '813'
+tg-your_pet_project-225:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '813'
+tg-your_pet_project-226:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '830'
+tg-your_pet_project-232:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '816'
+tg-your_pet_project-234:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '816'
+tg-your_pet_project-236:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '800'
+tg-your_pet_project-237:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '800'
+tg-your_pet_project-238:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '800'
+tg-your_pet_project-239:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '800'
+tg-your_pet_project-241:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '800'
+tg-your_pet_project-242:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '802'
+tg-your_pet_project-245:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '819'
+tg-your_pet_project-246:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '819'
+tg-your_pet_project-247:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '819'
+tg-your_pet_project-252:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '840'
+tg-your_pet_project-256:
+  source: tg-your_pet_project
+  speaker: зритель
+  ref: '798'
+tg-your_pet_project-260:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '798'
+tg-your_pet_project-265:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '814'
+tg-your_pet_project-271:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '831'
+web-20261204-pg-13sentences-010:
+  source: web-20261204-pg-13sentences
+  speaker: paul-graham
+  ref: 10. Avoid distractions.
+web-20261204-pg-5founders-001:
+  source: web-20261204-pg-5founders
+  speaker: paul-graham
+  ref: абзац 14
+web-20261204-pg-aord-001:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-002:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-003:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-004:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-005:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-006:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-009:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-010:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-012:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-aord-014:
+  source: web-20261204-pg-aord
+  speaker: гость:Paul Buchheit
+  ref: Notes [4]
+web-20261204-pg-badeconomy-003:
+  source: web-20261204-pg-badeconomy
+  speaker: paul-graham
+  ref: абзац 14
+web-20261204-pg-before-011:
+  source: web-20261204-pg-before
+  speaker: paul-graham
+  ref: All-Consuming
+web-20261204-pg-before-014:
+  source: web-20261204-pg-before
+  speaker: paul-graham
+  ref: Ideas
+web-20261204-pg-before-015:
+  source: web-20261204-pg-before
+  speaker: paul-graham
+  ref: Ideas
+web-20261204-pg-boss-005:
+  source: web-20261204-pg-boss
+  speaker: paul-graham
+  ref: примечания
+web-20261204-pg-determination-001:
+  source: web-20261204-pg-determination
+  speaker: paul-graham
+  ref: абз. 5
+web-20261204-pg-die-002:
+  source: web-20261204-pg-die
+  speaker: paul-graham
+  ref: абз. 17
+web-20261204-pg-die-003:
+  source: web-20261204-pg-die
+  speaker: paul-graham
+  ref: абз. 21
+web-20261204-pg-die-004:
+  source: web-20261204-pg-die
+  speaker: paul-graham
+  ref: абз. 21
+web-20261204-pg-die-005:
+  source: web-20261204-pg-die
+  speaker: paul-graham
+  ref: абз. 22
+web-20261204-pg-die-008:
+  source: web-20261204-pg-die
+  speaker: paul-graham
+  ref: абз. 24
+web-20261204-pg-ds-001:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Recruit
+web-20261204-pg-ds-002:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Recruit
+web-20261204-pg-ds-003:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Notes [2]
+web-20261204-pg-ds-008:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Delight
+web-20261204-pg-ds-014:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Fire
+web-20261204-pg-ds-018:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Consult
+web-20261204-pg-ds-020:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Manual
+web-20261204-pg-ds-024:
+  source: web-20261204-pg-ds
+  speaker: paul-graham
+  ref: Notes [12]
+web-20261204-pg-equity-001:
+  source: web-20261204-pg-equity
+  speaker: paul-graham
+  ref: абзац 4
+web-20261204-pg-founders-004:
+  source: web-20261204-pg-founders
+  speaker: paul-graham
+  ref: абзац 15
+web-20261204-pg-getideas-001:
+  source: web-20261204-pg-getideas
+  speaker: paul-graham
+  ref: абзац 4
+web-20261204-pg-getideas-002:
+  source: web-20261204-pg-getideas
+  speaker: paul-graham
+  ref: абзац 4
+web-20261204-pg-greatwork-023:
+  source: web-20261204-pg-greatwork
+  speaker: paul-graham
+  ref: Staying on course
+web-20261204-pg-greatwork-024:
+  source: web-20261204-pg-greatwork
+  speaker: paul-graham
+  ref: Staying on course
+web-20261204-pg-growth-003:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Redwoods
+web-20261204-pg-growth-005:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Rate
+web-20261204-pg-growth-006:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Rate
+web-20261204-pg-growth-007:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Rate
+web-20261204-pg-growth-008:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Compass
+web-20261204-pg-growth-011:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Value
+web-20261204-pg-growth-012:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Notes [8]
+web-20261204-pg-growth-013:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Notes [7]
+web-20261204-pg-growth-014:
+  source: web-20261204-pg-growth
+  speaker: paul-graham
+  ref: Deals
+web-20261204-pg-ideas-001:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 14
+web-20261204-pg-ideas-002:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 18
+web-20261204-pg-ideas-003:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 19
+web-20261204-pg-ideas-006:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 50
+web-20261204-pg-ideas-008:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 56
+web-20261204-pg-ideas-009:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 59
+web-20261204-pg-ideas-014:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 29
+web-20261204-pg-ideas-017:
+  source: web-20261204-pg-ideas
+  speaker: paul-graham
+  ref: абзац 34
+web-20261204-pg-love-001:
+  source: web-20261204-pg-love
+  speaker: paul-graham
+  ref: Bounds
+web-20261204-pg-love-005:
+  source: web-20261204-pg-love
+  speaker: paul-graham
+  ref: Two Routes
+web-20261204-pg-makersschedule-001:
+  source: web-20261204-pg-makersschedule
+  speaker: paul-graham
+  ref: абзац 6
+web-20261204-pg-makersschedule-002:
+  source: web-20261204-pg-makersschedule
+  speaker: paul-graham
+  ref: абзац 9
+web-20261204-pg-makersschedule-004:
+  source: web-20261204-pg-makersschedule
+  speaker: paul-graham
+  ref: абзац 13
+web-20261204-pg-makersschedule-005:
+  source: web-20261204-pg-makersschedule
+  speaker: paul-graham
+  ref: абзац 14
+web-20261204-pg-mit-002:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Plus
+web-20261204-pg-mit-006:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Plus
+web-20261204-pg-mit-007:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Plus
+web-20261204-pg-mit-008:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Plus
+web-20261204-pg-mit-011:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Now
+web-20261204-pg-mit-013:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Plus
+web-20261204-pg-mit-014:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Notes [3]
+web-20261204-pg-mit-021:
+  source: web-20261204-pg-mit
+  speaker: paul-graham
+  ref: Plus
+web-20261204-pg-notnot-010:
+  source: web-20261204-pg-notnot
+  speaker: paul-graham
+  ref: 7. No idea
+web-20261204-pg-notnot-011:
+  source: web-20261204-pg-notnot
+  speaker: paul-graham
+  ref: 7. No idea
+web-20261204-pg-notnot-012:
+  source: web-20261204-pg-notnot
+  speaker: paul-graham
+  ref: 7. No idea
+web-20261204-pg-organic-002:
+  source: web-20261204-pg-organic
+  speaker: paul-graham
+  ref: абз. 7
+web-20261204-pg-organic-003:
+  source: web-20261204-pg-organic
+  speaker: paul-graham
+  ref: абз. 8
+web-20261204-pg-organic-004:
+  source: web-20261204-pg-organic
+  speaker: paul-graham
+  ref: абз. 12
+web-20261204-pg-organic-007:
+  source: web-20261204-pg-organic
+  speaker: paul-graham
+  ref: абз. 15
+web-20261204-pg-own-004:
+  source: web-20261204-pg-own
+  speaker: paul-graham
+  ref: абзац 23
+web-20261204-pg-persistence-001:
+  source: web-20261204-pg-persistence
+  speaker: paul-graham
+  ref: абз. 12
+web-20261204-pg-pinch-003:
+  source: web-20261204-pg-pinch
+  speaker: paul-graham
+  ref: абз. 13
+web-20261204-pg-pinch-004:
+  source: web-20261204-pg-pinch
+  speaker: paul-graham
+  ref: абз. 22
+web-20261204-pg-pinch-005:
+  source: web-20261204-pg-pinch
+  speaker: paul-graham
+  ref: абз. 23
+web-20261204-pg-pinch-006:
+  source: web-20261204-pg-pinch
+  speaker: paul-graham
+  ref: абз. 24
+web-20261204-pg-pinch-007:
+  source: web-20261204-pg-pinch
+  speaker: paul-graham
+  ref: абз. 26
+web-20261204-pg-pinch-008:
+  source: web-20261204-pg-pinch
+  speaker: paul-graham
+  ref: абз. 21
+web-20261204-pg-procrastination-001:
+  source: web-20261204-pg-procrastination
+  speaker: paul-graham
+  ref: абзац 4
+web-20261204-pg-procrastination-002:
+  source: web-20261204-pg-procrastination
+  speaker: paul-graham
+  ref: абзац 9
+web-20261204-pg-procrastination-004:
+  source: web-20261204-pg-procrastination
+  speaker: paul-graham
+  ref: абзац 14
+web-20261204-pg-procrastination-007:
+  source: web-20261204-pg-procrastination
+  speaker: paul-graham
+  ref: абзац 20
+web-20261204-pg-procrastination-011:
+  source: web-20261204-pg-procrastination
+  speaker: paul-graham
+  ref: абзац 36
+web-20261204-pg-ramenprofitable-001:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-ramenprofitable-002:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-ramenprofitable-003:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-ramenprofitable-007:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Advantages
+web-20261204-pg-ramenprofitable-008:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Advantages
+web-20261204-pg-ramenprofitable-009:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Not
+web-20261204-pg-ramenprofitable-012:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Downside
+web-20261204-pg-really-001:
+  source: web-20261204-pg-really
+  speaker: paul-graham
+  ref: 1. Be Careful with Cofounders
+web-20261204-pg-really-004:
+  source: web-20261204-pg-really
+  speaker: paul-graham
+  ref: 3. It's an Emotional Roller-coaster
+web-20261204-pg-really-008:
+  source: web-20261204-pg-really
+  speaker: paul-graham
+  ref: 6. Think Long-Term
+web-20261204-pg-really-014:
+  source: web-20261204-pg-really
+  speaker: paul-graham
+  ref: 9. Engage Users
+web-20261204-pg-really-025:
+  source: web-20261204-pg-really
+  speaker: paul-graham
+  ref: 16. Luck Is a Big Factor
+web-20261204-pg-schlep-002:
+  source: web-20261204-pg-schlep
+  speaker: paul-graham
+  ref: абз. 7
+web-20261204-pg-schlep-003:
+  source: web-20261204-pg-schlep
+  speaker: paul-graham
+  ref: абз. 9
+web-20261204-pg-schlep-005:
+  source: web-20261204-pg-schlep
+  speaker: paul-graham
+  ref: абз. 14
+web-20261204-pg-start-002:
+  source: web-20261204-pg-start
+  speaker: paul-graham
+  ref: 'раздел: The Idea'
+web-20261204-pg-start-011:
+  source: web-20261204-pg-start
+  speaker: paul-graham
+  ref: 'раздел: What Customers Want'
+web-20261204-pg-start-014:
+  source: web-20261204-pg-start
+  speaker: paul-graham
+  ref: 'раздел: People'
+web-20261204-pg-start-031:
+  source: web-20261204-pg-start
+  speaker: paul-graham
+  ref: 'раздел: Not Spending It'
+web-20261204-pg-startupideas-001:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Intro
+web-20261204-pg-startupideas-002:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Problems
+web-20261204-pg-startupideas-003:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Problems
+web-20261204-pg-startupideas-004:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Well
+web-20261204-pg-startupideas-005:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Well
+web-20261204-pg-startupideas-006:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Well
+web-20261204-pg-startupideas-008:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Self
+web-20261204-pg-startupideas-010:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Noticing
+web-20261204-pg-startupideas-011:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Noticing
+web-20261204-pg-startupideas-012:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Noticing
+web-20261204-pg-startupideas-014:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Competition
+web-20261204-pg-startupideas-015:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Competition
+web-20261204-pg-startupideas-016:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Competition
+web-20261204-pg-startupideas-017:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Filters
+web-20261204-pg-startupideas-021:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Recipes
+web-20261204-pg-startupideas-022:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Recipes
+web-20261204-pg-startupideas-023:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Recipes
+web-20261204-pg-startupideas-024:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Recipes
+web-20261204-pg-startupideas-025:
+  source: web-20261204-pg-startupideas
+  speaker: paul-graham
+  ref: Recipes
+web-20261204-pg-startuplessons-006:
+  source: web-20261204-pg-startuplessons
+  speaker: paul-graham
+  ref: 2. Keep Pumping Out Features
+web-20261204-pg-startuplessons-007:
+  source: web-20261204-pg-startuplessons
+  speaker: paul-graham
+  ref: 2. Keep Pumping Out Features
+web-20261204-pg-startuplessons-017:
+  source: web-20261204-pg-startuplessons
+  speaker: paul-graham
+  ref: 5. Commitment Is a Self-Fulfilling Prophecy.
+web-20261204-pg-startupmistakes-008:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 48
+web-20261204-pg-startupmistakes-012:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 54
+web-20261204-pg-startupmistakes-015:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 67
+web-20261204-pg-startupmistakes-016:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 33
+web-20261204-pg-startupmistakes-020:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 83
+web-20261204-pg-startupmistakes-022:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 90
+web-20261204-pg-startupmistakes-024:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 93
+web-20261204-pg-startupmistakes-025:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 98
+web-20261204-pg-superlinear-002:
+  source: web-20261204-pg-superlinear
+  speaker: paul-graham
+  ref: Superlinear Returns
+web-20261204-pg-superlinear-009:
+  source: web-20261204-pg-superlinear
+  speaker: paul-graham
+  ref: Superlinear Returns
+web-20261204-pg-wealth-003:
+  source: web-20261204-pg-wealth
+  speaker: paul-graham
+  ref: 'раздел: Millions, not Billions'
+yt--2l4lLszWL0-008:
+  source: yt--2l4lLszWL0
+  speaker: anton-gladkov
+  ref: t=1954
+yt--2l4lLszWL0-012:
+  source: yt--2l4lLszWL0
+  speaker: anton-gladkov
+  ref: t=3128
+yt--2l4lLszWL0-029:
+  source: yt--2l4lLszWL0
+  speaker: anton-gladkov
+  ref: t=5387
+yt--2l4lLszWL0-030:
+  source: yt--2l4lLszWL0
+  speaker: anton-gladkov
+  ref: t=5847
+yt--2l4lLszWL0-036:
+  source: yt--2l4lLszWL0
+  speaker: anton-gladkov
+  ref: t=6343
+yt-4t7Cq69p9Uc-001:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=152
+yt-4t7Cq69p9Uc-002:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=426
+yt-4t7Cq69p9Uc-003:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=579
+yt-4t7Cq69p9Uc-004:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=762
+yt-4t7Cq69p9Uc-005:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=793
+yt-4t7Cq69p9Uc-006:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=824
+yt-4t7Cq69p9Uc-007:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=886
+yt-4t7Cq69p9Uc-008:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1040
+yt-4t7Cq69p9Uc-009:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1133
+yt-4t7Cq69p9Uc-010:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1164
+yt-4t7Cq69p9Uc-011:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1225
+yt-4t7Cq69p9Uc-012:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1319
+yt-4t7Cq69p9Uc-013:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1257
+yt-4t7Cq69p9Uc-014:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1474
+yt-4t7Cq69p9Uc-015:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1536
+yt-4t7Cq69p9Uc-016:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1598
+yt-4t7Cq69p9Uc-017:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1629
+yt-4t7Cq69p9Uc-018:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1660
+yt-4t7Cq69p9Uc-019:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1660
+yt-4t7Cq69p9Uc-020:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1752
+yt-4t7Cq69p9Uc-021:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1784
+yt-4t7Cq69p9Uc-022:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1845
+yt-4t7Cq69p9Uc-023:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=1997
+yt-4t7Cq69p9Uc-024:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=2028
+yt-4t7Cq69p9Uc-025:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=2059
+yt-4t7Cq69p9Uc-026:
+  source: yt-4t7Cq69p9Uc
+  speaker: almas-abulkhairov
+  ref: t=2090
+yt-6dXKKdeSsx0-008:
+  source: yt-6dXKKdeSsx0
+  speaker: неизвестно
+  ref: t=647
+yt-6dXKKdeSsx0-030:
+  source: yt-6dXKKdeSsx0
+  speaker: зритель
+  ref: t=2805
+yt-ATXLcRj0r1o-003:
+  source: yt-ATXLcRj0r1o
+  speaker: pet-project-hosts
+  ref: t=157
+yt-ATXLcRj0r1o-005:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=251
+yt-ATXLcRj0r1o-012:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=653
+yt-ATXLcRj0r1o-023:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=1275
+yt-ATXLcRj0r1o-025:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=1369
+yt-ATXLcRj0r1o-029:
+  source: yt-ATXLcRj0r1o
+  speaker: pet-project-hosts
+  ref: t=1985
+yt-ATXLcRj0r1o-032:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=2079
+yt-ATXLcRj0r1o-033:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=2112
+yt-ATXLcRj0r1o-038:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=2450
+yt-ATXLcRj0r1o-039:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=2511
+yt-ATXLcRj0r1o-045:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=2882
+yt-ATXLcRj0r1o-046:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=2914
+yt-ATXLcRj0r1o-052:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=3221
+yt-ATXLcRj0r1o-058:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=3624
+yt-BCxTrwav1rU-001:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=63
+yt-BCxTrwav1rU-002:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=63
+yt-BCxTrwav1rU-003:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=126
+yt-BCxTrwav1rU-004:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=157
+yt-BCxTrwav1rU-005:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=187
+yt-BCxTrwav1rU-006:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=249
+yt-BCxTrwav1rU-007:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=279
+yt-BCxTrwav1rU-008:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=312
+yt-BCxTrwav1rU-009:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=372
+yt-BCxTrwav1rU-010:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=435
+yt-BCxTrwav1rU-011:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=435
+yt-BCxTrwav1rU-012:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=526
+yt-BCxTrwav1rU-013:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=556
+yt-BCxTrwav1rU-014:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=556
+yt-BCxTrwav1rU-015:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=586
+yt-BCxTrwav1rU-016:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=617
+yt-BCxTrwav1rU-017:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=710
+yt-BCxTrwav1rU-018:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=771
+yt-BCxTrwav1rU-019:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=862
+yt-BCxTrwav1rU-020:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=922
+yt-BCxTrwav1rU-021:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1110
+yt-BCxTrwav1rU-022:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1234
+yt-BCxTrwav1rU-023:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1264
+yt-BCxTrwav1rU-024:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1326
+yt-BCxTrwav1rU-025:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1418
+yt-BCxTrwav1rU-026:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1418
+yt-BCxTrwav1rU-027:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1512
+yt-BCxTrwav1rU-028:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1603
+yt-BCxTrwav1rU-029:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1664
+yt-BCxTrwav1rU-030:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1725
+yt-BCxTrwav1rU-031:
+  source: yt-BCxTrwav1rU
+  speaker: almas-abulkhairov
+  ref: t=1755
+yt-DPg3vfCKTXg-001:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=0
+yt-DPg3vfCKTXg-002:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=92
+yt-DPg3vfCKTXg-004:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=496
+yt-DPg3vfCKTXg-006:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=558
+yt-DPg3vfCKTXg-007:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=620
+yt-DPg3vfCKTXg-008:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=650
+yt-DPg3vfCKTXg-009:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=774
+yt-DPg3vfCKTXg-010:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=804
+yt-DPg3vfCKTXg-011:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=713
+yt-DPg3vfCKTXg-012:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=864
+yt-DPg3vfCKTXg-013:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=864
+yt-DPg3vfCKTXg-014:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=990
+yt-DPg3vfCKTXg-015:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=894
+yt-DPg3vfCKTXg-016:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=956
+yt-DPg3vfCKTXg-017:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=1051
+yt-DPg3vfCKTXg-019:
+  source: yt-DPg3vfCKTXg
+  speaker: almas-abulkhairov
+  ref: t=1142
+yt-DekFVlhcMHk-005:
+  source: yt-DekFVlhcMHk
+  speaker: tabunov
+  ref: t=280
+yt-DekFVlhcMHk-006:
+  source: yt-DekFVlhcMHk
+  speaker: tabunov
+  ref: t=280
+yt-DekFVlhcMHk-025:
+  source: yt-DekFVlhcMHk
+  speaker: неизвестно
+  ref: t=1197
+yt-GY3lB9mGFPQ-003:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=558
+yt-GY3lB9mGFPQ-012:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=3951
+yt-GY3lB9mGFPQ-018:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=9388
+yt-GY3lB9mGFPQ-024:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=6270
+yt-GY3lB9mGFPQ-030:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=7359
+yt-GY3lB9mGFPQ-031:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=7514
+yt-GY3lB9mGFPQ-035:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=10104
+yt-GY3lB9mGFPQ-036:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=10073
+yt-GY3lB9mGFPQ-039:
+  source: yt-GY3lB9mGFPQ
+  speaker: anton-gladkov
+  ref: t=8863
+yt-HGn965lVvMk-001:
+  source: yt-HGn965lVvMk
+  speaker: almas-abulkhairov
+  ref: t=222
+yt-HGn965lVvMk-002:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=689
+yt-HGn965lVvMk-003:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=781
+yt-HGn965lVvMk-004:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=811
+yt-HGn965lVvMk-006:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=1183
+yt-HGn965lVvMk-007:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=1460
+yt-HGn965lVvMk-008:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=903
+yt-HGn965lVvMk-009:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=965
+yt-HGn965lVvMk-010:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=996
+yt-HGn965lVvMk-011:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=1026
+yt-HGn965lVvMk-012:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=1780
+yt-HGn965lVvMk-013:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=1624
+yt-HGn965lVvMk-014:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=1780
+yt-HGn965lVvMk-016:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=1716
+yt-HGn965lVvMk-019:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=2470
+yt-HGn965lVvMk-020:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=2656
+yt-HGn965lVvMk-021:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=2656
+yt-HGn965lVvMk-023:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=2717
+yt-HGn965lVvMk-026:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=3180
+yt-HGn965lVvMk-027:
+  source: yt-HGn965lVvMk
+  speaker: гость:Игорь
+  ref: t=3241
+yt-Ig1KGo0HkvY-001:
+  source: yt-Ig1KGo0HkvY
+  speaker: tabunov
+  ref: t=60
+yt-Ig1KGo0HkvY-006:
+  source: yt-Ig1KGo0HkvY
+  speaker: arman
+  ref: t=339
+yt-MWMmTpT6tMY-001:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=2363
+yt-MWMmTpT6tMY-002:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=2607
+yt-MWMmTpT6tMY-003:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=1404
+yt-MWMmTpT6tMY-006:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=670
+yt-MWMmTpT6tMY-014:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=3807
+yt-MWMmTpT6tMY-016:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=4024
+yt-MWMmTpT6tMY-017:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=4429
+yt-MWMmTpT6tMY-019:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=5425
+yt-MWMmTpT6tMY-023:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=6595
+yt-MWMmTpT6tMY-024:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=6658
+yt-MWMmTpT6tMY-031:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=9805
+yt-MWMmTpT6tMY-032:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=10116
+yt-MWMmTpT6tMY-036:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=11223
+yt-MWMmTpT6tMY-041:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=13267
+yt-MWMmTpT6tMY-045:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=13609
+yt-MWMmTpT6tMY-046:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=14194
+yt-MWMmTpT6tMY-050:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=14777
+yt-MWMmTpT6tMY-051:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=14990
+yt-MWMmTpT6tMY-055:
+  source: yt-MWMmTpT6tMY
+  speaker: anton-gladkov
+  ref: t=16991
+yt-NKY9hsqHCTI-001:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=62
+yt-NKY9hsqHCTI-002:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=93
+yt-NKY9hsqHCTI-003:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=126
+yt-NKY9hsqHCTI-004:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=158
+yt-NKY9hsqHCTI-005:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=189
+yt-NKY9hsqHCTI-006:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=402
+yt-NKY9hsqHCTI-007:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=402
+yt-NKY9hsqHCTI-008:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=464
+yt-NKY9hsqHCTI-009:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=495
+yt-NKY9hsqHCTI-010:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=526
+yt-NKY9hsqHCTI-012:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=556
+yt-NKY9hsqHCTI-013:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=587
+yt-NKY9hsqHCTI-014:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=617
+yt-NKY9hsqHCTI-015:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=802
+yt-NKY9hsqHCTI-016:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=834
+yt-NKY9hsqHCTI-017:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=896
+yt-NKY9hsqHCTI-018:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=956
+yt-NKY9hsqHCTI-019:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=1019
+yt-NKY9hsqHCTI-020:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=1050
+yt-NKY9hsqHCTI-021:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=1141
+yt-NKY9hsqHCTI-022:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=1171
+yt-NKY9hsqHCTI-023:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=710
+yt-NKY9hsqHCTI-024:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=1232
+yt-NKY9hsqHCTI-025:
+  source: yt-NKY9hsqHCTI
+  speaker: almas-abulkhairov
+  ref: t=1448
+yt-NKnqb4aGkSo-001:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=0
+yt-NKnqb4aGkSo-002:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=335
+yt-NKnqb4aGkSo-003:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=367
+yt-NKnqb4aGkSo-004:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=430
+yt-NKnqb4aGkSo-005:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=461
+yt-NKnqb4aGkSo-006:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=892
+yt-NKnqb4aGkSo-007:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=923
+yt-NKnqb4aGkSo-008:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=461
+yt-NKnqb4aGkSo-009:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=553
+yt-NKnqb4aGkSo-010:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=615
+yt-NKnqb4aGkSo-011:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=615
+yt-NKnqb4aGkSo-012:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=646
+yt-NKnqb4aGkSo-013:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=708
+yt-NKnqb4aGkSo-014:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=740
+yt-NKnqb4aGkSo-016:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=861
+yt-NKnqb4aGkSo-017:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=553
+yt-NKnqb4aGkSo-018:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1014
+yt-NKnqb4aGkSo-019:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1045
+yt-NKnqb4aGkSo-020:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=983
+yt-NKnqb4aGkSo-021:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1045
+yt-NKnqb4aGkSo-022:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1076
+yt-NKnqb4aGkSo-023:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1076
+yt-NKnqb4aGkSo-024:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1170
+yt-NKnqb4aGkSo-025:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1323
+yt-NKnqb4aGkSo-026:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1201
+yt-NKnqb4aGkSo-027:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1263
+yt-NKnqb4aGkSo-028:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1599
+yt-NKnqb4aGkSo-029:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1569
+yt-NKnqb4aGkSo-030:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1446
+yt-NKnqb4aGkSo-031:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1416
+yt-NKnqb4aGkSo-032:
+  source: yt-NKnqb4aGkSo
+  speaker: almas-abulkhairov
+  ref: t=1384
+yt-Q-abeY7gJ4Q-001:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=1477
+yt-Q-abeY7gJ4Q-002:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=1568
+yt-Q-abeY7gJ4Q-003:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=1723
+yt-Q-abeY7gJ4Q-004:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=1976
+yt-Q-abeY7gJ4Q-006:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=2695
+yt-Q-abeY7gJ4Q-007:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=2756
+yt-Q-abeY7gJ4Q-008:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=2817
+yt-Q-abeY7gJ4Q-009:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=2968
+yt-Q-abeY7gJ4Q-010:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=2998
+yt-Q-abeY7gJ4Q-018:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=5104
+yt-Q-abeY7gJ4Q-019:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=5135
+yt-Q-abeY7gJ4Q-021:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=5043
+yt-Q-abeY7gJ4Q-022:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=3964
+yt-Q-abeY7gJ4Q-023:
+  source: yt-Q-abeY7gJ4Q
+  speaker: almas-abulkhairov
+  ref: t=3521
+yt-RO5-fZpm-vU-014:
+  source: yt-RO5-fZpm-vU
+  speaker: anton-gladkov
+  ref: t=4342
+yt-RO5-fZpm-vU-017:
+  source: yt-RO5-fZpm-vU
+  speaker: anton-gladkov
+  ref: t=4956
+yt-RO5-fZpm-vU-023:
+  source: yt-RO5-fZpm-vU
+  speaker: anton-gladkov
+  ref: t=5851
+yt-RO5-fZpm-vU-024:
+  source: yt-RO5-fZpm-vU
+  speaker: anton-gladkov
+  ref: t=6003
+yt-RO5-fZpm-vU-025:
+  source: yt-RO5-fZpm-vU
+  speaker: anton-gladkov
+  ref: t=6003
+yt-VPCJCSINoMM-001:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=64
+yt-VPCJCSINoMM-002:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=64
+yt-VPCJCSINoMM-008:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=528
+yt-VPCJCSINoMM-015:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=2542
+yt-VPCJCSINoMM-020:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=5275
+yt-VPCJCSINoMM-023:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=3133
+yt-VPCJCSINoMM-026:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=3816
+yt-VPCJCSINoMM-027:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=3847
+yt-VPCJCSINoMM-030:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=4564
+yt-VPCJCSINoMM-033:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=2940
+yt-VPCJCSINoMM-034:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=2093
+yt-VPCJCSINoMM-039:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=5400
+yt-VPCJCSINoMM-040:
+  source: yt-VPCJCSINoMM
+  speaker: tabunov
+  ref: t=5431
+yt-YBynzASJjNo-005:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=2646
+yt-YBynzASJjNo-006:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=2677
+yt-YBynzASJjNo-008:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=2772
+yt-YBynzASJjNo-010:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=3907
+yt-YBynzASJjNo-011:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=3877
+yt-YBynzASJjNo-012:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=3847
+yt-YBynzASJjNo-013:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=4344
+yt-YBynzASJjNo-014:
+  source: yt-YBynzASJjNo
+  speaker: гость:Егор Данилов
+  ref: t=4624
+yt-YBynzASJjNo-019:
+  source: yt-YBynzASJjNo
+  speaker: tabunov
+  ref: t=3787
+yt-YBynzASJjNo-020:
+  source: yt-YBynzASJjNo
+  speaker: tabunov
+  ref: t=1051
+yt-YBynzASJjNo-023:
+  source: yt-YBynzASJjNo
+  speaker: tabunov
+  ref: t=1271
+yt-YBynzASJjNo-027:
+  source: yt-YBynzASJjNo
+  speaker: неизвестно
+  ref: t=3078
+yt-bkSMfRhG2MM-002:
+  source: yt-bkSMfRhG2MM
+  speaker: tabunov
+  ref: t=30
+yt-bkSMfRhG2MM-031:
+  source: yt-bkSMfRhG2MM
+  speaker: arman
+  ref: t=4144
+yt-ku3fSR0tSGY-001:
+  source: yt-ku3fSR0tSGY
+  speaker: almas-abulkhairov
+  ref: t=1
+yt-ku3fSR0tSGY-002:
+  source: yt-ku3fSR0tSGY
+  speaker: almas-abulkhairov
+  ref: t=435
+yt-ku3fSR0tSGY-003:
+  source: yt-ku3fSR0tSGY
+  speaker: almas-abulkhairov
+  ref: t=405
+yt-ku3fSR0tSGY-004:
+  source: yt-ku3fSR0tSGY
+  speaker: almas-abulkhairov
+  ref: t=880
+yt-ku3fSR0tSGY-005:
+  source: yt-ku3fSR0tSGY
+  speaker: almas-abulkhairov
+  ref: t=784
+yt-ku3fSR0tSGY-007:
+  source: yt-ku3fSR0tSGY
+  speaker: almas-abulkhairov
+  ref: t=1156
+yt-lTvjC7hd6yE-006:
+  source: yt-lTvjC7hd6yE
+  speaker: anton-gladkov
+  ref: t=1610
+yt-lTvjC7hd6yE-007:
+  source: yt-lTvjC7hd6yE
+  speaker: anton-gladkov
+  ref: t=1672
+yt-lTvjC7hd6yE-009:
+  source: yt-lTvjC7hd6yE
+  speaker: anton-gladkov
+  ref: t=1830
+yt-lTvjC7hd6yE-012:
+  source: yt-lTvjC7hd6yE
+  speaker: anton-gladkov
+  ref: t=2347
+yt-lTvjC7hd6yE-014:
+  source: yt-lTvjC7hd6yE
+  speaker: anton-gladkov
+  ref: t=2545
+yt-lTvjC7hd6yE-016:
+  source: yt-lTvjC7hd6yE
+  speaker: anton-gladkov
+  ref: t=2668
+yt-lTvjC7hd6yE-017:
+  source: yt-lTvjC7hd6yE
+  speaker: anton-gladkov
+  ref: t=2959
+yt-m-U7mbnDiTM-003:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=124
+yt-m-U7mbnDiTM-009:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=429
+yt-m-U7mbnDiTM-010:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=399
+yt-m-U7mbnDiTM-013:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=553
+yt-m-U7mbnDiTM-021:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=980
+yt-m-U7mbnDiTM-023:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1042
+yt-m-U7mbnDiTM-024:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1073
+yt-m-U7mbnDiTM-025:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1105
+yt-m-U7mbnDiTM-030:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1289
+yt-m-U7mbnDiTM-032:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1502
+yt-m-U7mbnDiTM-033:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1472
+yt-m-U7mbnDiTM-034:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1562
+yt-m-U7mbnDiTM-035:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1662
+yt-m-U7mbnDiTM-036:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1692
+yt-m-U7mbnDiTM-037:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=1784
+yt-m-U7mbnDiTM-041:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=2095
+yt-m-U7mbnDiTM-049:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=2431
+yt-m-U7mbnDiTM-054:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=2614
+yt-nZ0HUB4XMjA-001:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=7700
+yt-nZ0HUB4XMjA-002:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=7760
+yt-nZ0HUB4XMjA-003:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=7790
+yt-nZ0HUB4XMjA-004:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=4507
+yt-nZ0HUB4XMjA-005:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=4447
+yt-nZ0HUB4XMjA-006:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=4477
+yt-nZ0HUB4XMjA-007:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=2632
+yt-nZ0HUB4XMjA-008:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=2692
+yt-nZ0HUB4XMjA-009:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=2722
+yt-nZ0HUB4XMjA-010:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=1860
+yt-nZ0HUB4XMjA-011:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=1958
+yt-nZ0HUB4XMjA-012:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=2572
+yt-nZ0HUB4XMjA-013:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=3506
+yt-nZ0HUB4XMjA-014:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=3446
+yt-nZ0HUB4XMjA-015:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=4174
+yt-nZ0HUB4XMjA-016:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=3716
+yt-nZ0HUB4XMjA-017:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=7309
+yt-nZ0HUB4XMjA-018:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=7399
+yt-nZ0HUB4XMjA-019:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=7098
+yt-nZ0HUB4XMjA-020:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=4906
+yt-nZ0HUB4XMjA-022:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=1567
+yt-nZ0HUB4XMjA-023:
+  source: yt-nZ0HUB4XMjA
+  speaker: гость:Рома
+  ref: t=6478
+yt-nZ0HUB4XMjA-025:
+  source: yt-nZ0HUB4XMjA
+  speaker: гость:Рома
+  ref: t=5633
+yt-nZ0HUB4XMjA-026:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=5663
+yt-nZ0HUB4XMjA-027:
+  source: yt-nZ0HUB4XMjA
+  speaker: гость:Рома
+  ref: t=5754
+yt-nZ0HUB4XMjA-028:
+  source: yt-nZ0HUB4XMjA
+  speaker: гость:Рома
+  ref: t=5966
+yt-nZ0HUB4XMjA-030:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=9464
+yt-nZ0HUB4XMjA-031:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=9494
+yt-nZ0HUB4XMjA-033:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=8470
+yt-nZ0HUB4XMjA-036:
+  source: yt-nZ0HUB4XMjA
+  speaker: anton-gladkov
+  ref: t=9011
+yt-nhy6hOyxSF0-004:
+  source: yt-nhy6hOyxSF0
+  speaker: pet-project-hosts
+  ref: t=755
+yt-nhy6hOyxSF0-005:
+  source: yt-nhy6hOyxSF0
+  speaker: pet-project-hosts
+  ref: t=943
+yt-nhy6hOyxSF0-009:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=1312
+yt-nhy6hOyxSF0-010:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=1343
+yt-nhy6hOyxSF0-011:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=1373
+yt-nhy6hOyxSF0-012:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=3806
+yt-nhy6hOyxSF0-016:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=4672
+yt-nhy6hOyxSF0-017:
+  source: yt-nhy6hOyxSF0
+  speaker: pet-project-hosts
+  ref: t=4702
+yt-nhy6hOyxSF0-019:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=4497
+yt-nhy6hOyxSF0-028:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=2737
+yt-nhy6hOyxSF0-029:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=2768
+yt-nhy6hOyxSF0-031:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=3209
+yt-nhy6hOyxSF0-037:
+  source: yt-nhy6hOyxSF0
+  speaker: pet-project-hosts
+  ref: t=4338
+yt-nhy6hOyxSF0-042:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=5140
+yt-nhy6hOyxSF0-044:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=4831
+yt-nhy6hOyxSF0-045:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=1650
+yt-oZ_8h_FXrXE-009:
+  source: yt-oZ_8h_FXrXE
+  speaker: anton-gladkov
+  ref: t=6114
+yt-oZ_8h_FXrXE-016:
+  source: yt-oZ_8h_FXrXE
+  speaker: anton-gladkov
+  ref: t=8219
+yt-oZ_8h_FXrXE-032:
+  source: yt-oZ_8h_FXrXE
+  speaker: anton-gladkov
+  ref: t=7142
+yt-obRb7XyNCq0-017:
+  source: yt-obRb7XyNCq0
+  speaker: anton-gladkov
+  ref: t=5520
+yt-obRb7XyNCq0-020:
+  source: yt-obRb7XyNCq0
+  speaker: anton-gladkov
+  ref: t=6783
+yt-obRb7XyNCq0-021:
+  source: yt-obRb7XyNCq0
+  speaker: anton-gladkov
+  ref: t=6814
+yt-obRb7XyNCq0-035:
+  source: yt-obRb7XyNCq0
+  speaker: anton-gladkov
+  ref: t=10172
+yt-ryIqwXXHf9g-003:
+  source: yt-ryIqwXXHf9g
+  speaker: almas-abulkhairov
+  ref: t=368
+yt-ryIqwXXHf9g-006:
+  source: yt-ryIqwXXHf9g
+  speaker: almas-abulkhairov
+  ref: t=553
+yt-ryIqwXXHf9g-007:
+  source: yt-ryIqwXXHf9g
+  speaker: almas-abulkhairov
+  ref: t=739
+yt-t1ZwHRI9IQs-002:
+  source: yt-t1ZwHRI9IQs
+  speaker: tabunov
+  ref: t=32
+yt-t1ZwHRI9IQs-003:
+  source: yt-t1ZwHRI9IQs
+  speaker: tabunov
+  ref: t=63
+yt-t1ZwHRI9IQs-039:
+  source: yt-t1ZwHRI9IQs
+  speaker: pet-project-hosts
+  ref: t=4670
+yt-uFi5HbidQW8-004:
+  source: yt-uFi5HbidQW8
+  speaker: tabunov
+  ref: t=372
+yt-uFi5HbidQW8-008:
+  source: yt-uFi5HbidQW8
+  speaker: tabunov
+  ref: t=594
+yt-uFi5HbidQW8-012:
+  source: yt-uFi5HbidQW8
+  speaker: неизвестно
+  ref: t=991
+yt-uFi5HbidQW8-013:
+  source: yt-uFi5HbidQW8
+  speaker: неизвестно
+  ref: t=961
+yt-uFi5HbidQW8-022:
+  source: yt-uFi5HbidQW8
+  speaker: неизвестно
+  ref: t=1978
+yt-vaQ0eJBA9Hg-001:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=30
+yt-vaQ0eJBA9Hg-002:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=91
+yt-vaQ0eJBA9Hg-003:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=91
+yt-vaQ0eJBA9Hg-004:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=124
+yt-vaQ0eJBA9Hg-005:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=154
+yt-vaQ0eJBA9Hg-006:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=408
+yt-vaQ0eJBA9Hg-007:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=408
+yt-vaQ0eJBA9Hg-008:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=440
+yt-vaQ0eJBA9Hg-009:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=634
+yt-vaQ0eJBA9Hg-010:
+  source: yt-vaQ0eJBA9Hg
+  speaker: almas-abulkhairov
+  ref: t=666
+yt-xZ6tSpA5jEs-007:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=1359
+yt-xZ6tSpA5jEs-009:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=1944
+yt-xZ6tSpA5jEs-010:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2037
+yt-xZ6tSpA5jEs-012:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2286
+yt-xZ6tSpA5jEs-017:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2595
+yt-xZ6tSpA5jEs-018:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2625
+yt-xZ6tSpA5jEs-019:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2069
+yt-xZ6tSpA5jEs-020:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2378
+yt-xZ6tSpA5jEs-021:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2687
+yt-xZ6tSpA5jEs-026:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=2995
+yt-xZ6tSpA5jEs-030:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=3483
+yt-xZ6tSpA5jEs-031:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=3421
+yt-xZ6tSpA5jEs-036:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=3885
+yt-xZ6tSpA5jEs-037:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=3915
+yt-xZ6tSpA5jEs-039:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=4606
+yt-xZ6tSpA5jEs-054:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=8413
+yt-xZ6tSpA5jEs-056:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=8812
+yt-xZ6tSpA5jEs-065:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=10851
+yt-xZ6tSpA5jEs-067:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=12018
+yt-xZ6tSpA5jEs-070:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=13725
+yt-xZ6tSpA5jEs-071:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=13633
+yt-xZ6tSpA5jEs-075:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=13787
+yt-xZ6tSpA5jEs-076:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=14166
