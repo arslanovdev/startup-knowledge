@@ -526,7 +526,32 @@ body, input, .md-typeset {
 
 /* Шапка */
 .md-header__inner { height: 48px; }
-.md-search__button { height: 30px; }
+.md-search__button {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  line-height: 1;
+}
+
+/* Лупа и подсказка клавиш: по центру кнопки при любой её высоте */
+.md-search__button::before,
+.md-search__button::after {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.md-search__button::before {
+  width: 16px;
+  height: 16px;
+  background-color: var(--kb-muted);
+}
+
+.md-search__button::after {
+  padding: 4px 5px;
+  font-size: 11px;
+  line-height: 1;
+  border-radius: 4px;
+}
 
 /* Каркас и ритм текста */
 .md-content__inner { padding-top: 8px; }
@@ -596,6 +621,9 @@ body, input, .md-typeset {
   border-left: 2px solid var(--kb-accent);
   color: var(--kb-ink-strong);
 }
+
+/* Содержание из одного пункта ничего не даёт: место остаётся, блок скрыт */
+.md-sidebar--secondary:not(:has(.md-nav__item ~ .md-nav__item)) { visibility: hidden; }
 
 /* Сноски: цифра у слова, читаемая */
 .md-typeset .footnote-ref {
