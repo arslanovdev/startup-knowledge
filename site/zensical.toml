@@ -1,5 +1,6 @@
 [project]
 site_name = "База знаний"
+site_url = "https://arslanovdev.github.io/startup-knowledge/"
 site_description = "Находки о запуске своего продукта: видео, Telegram-каналы, книги"
 docs_dir = "docs"
 site_dir = "build"
