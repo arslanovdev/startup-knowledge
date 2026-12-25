@@ -1438,6 +1438,18 @@ web-20261204-pg-wealth-003:
   source: web-20261204-pg-wealth
   speaker: paul-graham
   ref: 'раздел: Millions, not Billions'
+web-20261208-ih-ai-content-34x-001:
+  source: web-20261208-ih-ai-content-34x
+  speaker: гость:автор блога о контенте
+  ref: What the setup is
+web-20261208-ih-ai-content-34x-008:
+  source: web-20261208-ih-ai-content-34x
+  speaker: гость:автор блога о контенте
+  ref: Half of this is deletion
+web-20261208-ih-ai-content-34x-009:
+  source: web-20261208-ih-ai-content-34x
+  speaker: гость:автор блога о контенте
+  ref: What my job is now
 web-20261208-ih-pivot-003:
   source: web-20261208-ih-pivot
   speaker: гость:Leonardo Sousa
@@ -1446,6 +1458,416 @@ web-20261208-ih-pivot-005:
   source: web-20261208-ih-pivot
   speaker: гость:Leonardo Sousa
   ref: Start with the Riskiest Assumption
+web-20261225-ahrefs-content-engineering-002:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: Experience matters
+web-20261225-ahrefs-content-engineering-003:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: Topic selection still matters
+web-20261225-ahrefs-content-engineering-006:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 1. Mimic human workflows by chaining editorial skills
+web-20261225-ahrefs-content-engineering-007:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 2. Output every step of the process for iteration and troubleshooting
+web-20261225-ahrefs-content-engineering-008:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 3. Create test cases for recursive self-improvement
+web-20261225-ahrefs-content-engineering-009:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 3. Create test cases for recursive self-improvement
+web-20261225-ahrefs-content-engineering-010:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 4. Give LLMs great data from great sources
+web-20261225-ahrefs-content-engineering-011:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 5. Front-load human direction
+web-20261225-ahrefs-content-engineering-012:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 6. Build interactive previews for review and editing
+web-20261225-ahrefs-content-engineering-013:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: 7. Fork and personalise
+web-20261225-ahrefs-content-engineering-014:
+  source: web-20261225-ahrefs-content-engineering
+  speaker: ryan-law
+  ref: The future
+web-20261225-alho-claude-code-002:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: Rules in CLAUDE.md
+web-20261225-alho-claude-code-003:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: Gates the agent cannot talk its way past
+web-20261225-alho-claude-code-005:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: What the runs refused to do
+web-20261225-alho-claude-code-006:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: What the runs refused to do
+web-20261225-alho-claude-code-007:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: When Claude Code is the wrong tool for SEO
+web-20261225-alho-claude-code-008:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: When Claude Code is the wrong tool for SEO
+web-20261225-alho-claude-code-009:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: When Claude Code is the wrong tool for SEO
+web-20261225-alho-claude-code-010:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: When Claude Code is the wrong tool for SEO
+web-20261225-alho-claude-code-011:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: How to start in one week
+web-20261225-alho-claude-code-012:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: How to start in one week
+web-20261225-alho-claude-code-013:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: How to start in one week
+web-20261225-alho-claude-code-014:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: How to connect Google Search Console to Claude Code
+web-20261225-alho-claude-code-017:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: How to connect DataForSEO to Claude Code
+web-20261225-alho-claude-code-019:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: What it costs
+web-20261225-alho-claude-code-021:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: What it costs
+web-20261225-alho-claude-code-022:
+  source: web-20261225-alho-claude-code
+  speaker: niko-alho
+  ref: What 8 scheduled runs actually shipped
+web-20261225-arnjen-1-001:
+  source: web-20261225-arnjen-1
+  speaker: arnjen
+  ref: I Built 225 Programmatic SEO Pages, Google Indexed 18%
+web-20261225-arnjen-1-002:
+  source: web-20261225-arnjen-1
+  speaker: arnjen
+  ref: Why Google Rejected 82%
+web-20261225-arnjen-2-001:
+  source: web-20261225-arnjen-2
+  speaker: arnjen
+  ref: 250 Programmatic SEO Pages, 100% Indexed, Zero Backlinks
+web-20261225-arnjen-2-003:
+  source: web-20261225-arnjen-2
+  speaker: arnjen
+  ref: The Numbers at 8 Weeks
+web-20261225-arnjen-2-005:
+  source: web-20261225-arnjen-2
+  speaker: arnjen
+  ref: What Changed Between 18% and 100%?
+web-20261225-arnjen-3-001:
+  source: web-20261225-arnjen-3
+  speaker: arnjen
+  ref: Indexing Collapse
+web-20261225-arnjen-3-003:
+  source: web-20261225-arnjen-3
+  speaker: arnjen
+  ref: What likely caused the drop?
+web-20261225-arnjen-3-004:
+  source: web-20261225-arnjen-3
+  speaker: arnjen
+  ref: Why this is not just a “request indexing again” problem
+web-20261225-arnjen-3-005:
+  source: web-20261225-arnjen-3
+  speaker: arnjen
+  ref: What I would do next
+web-20261225-claudelab-yandex-001:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: Что показал кейс SEO с нейросетями за два месяца?
+web-20261225-claudelab-yandex-003:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: Почему старое ядро описывало не ту нишу?
+web-20261225-claudelab-yandex-004:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: Как мы писали статьи под этот спрос?
+web-20261225-claudelab-yandex-005:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: Как мы писали статьи под этот спрос?
+web-20261225-claudelab-yandex-010:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: 'Что не сработало: накрутка поведенческих факторов'
+web-20261225-claudelab-yandex-011:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: 'Что не сработало: накрутка поведенческих факторов'
+web-20261225-claudelab-yandex-015:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: Почему трафик вырос в 80 раз, а заявки только вдвое?
+web-20261225-claudelab-yandex-017:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: Как мост из статьи на посадочную дал заявки?
+web-20261225-claudelab-yandex-018:
+  source: web-20261225-claudelab-yandex
+  speaker: maksim-samus
+  ref: Как мост из статьи на посадочную дал заявки?
+web-20261225-digitalstrategy-llm-003:
+  source: web-20261225-digitalstrategy-llm
+  speaker: vladimir-maltsev
+  ref: Этап 1. Сбор и агрегация данных
+web-20261225-digitalstrategy-llm-007:
+  source: web-20261225-digitalstrategy-llm
+  speaker: vladimir-maltsev
+  ref: Ограничение данных под каждый блок
+web-20261225-digitalstrategy-llm-008:
+  source: web-20261225-digitalstrategy-llm
+  speaker: vladimir-maltsev
+  ref: Этап 3. Глубокий анализ для извлечения фактов
+web-20261225-digitalstrategy-llm-009:
+  source: web-20261225-digitalstrategy-llm
+  speaker: vladimir-maltsev
+  ref: Юридическая безопасность и программные проверки
+web-20261225-digitalstrategy-llm-012:
+  source: web-20261225-digitalstrategy-llm
+  speaker: vladimir-maltsev
+  ref: Этап 5. Финальная сборка и форматирование
+web-20261225-digitalstrategy-llm-013:
+  source: web-20261225-digitalstrategy-llm
+  speaker: vladimir-maltsev
+  ref: Результаты
+web-20261225-digitalstrategy-llm-016:
+  source: web-20261225-digitalstrategy-llm
+  speaker: vladimir-maltsev
+  ref: Результаты
+web-20261225-garrett-929-pages-002:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: 'Where the clicks sit in a programmatic section: 42% of pages, 0.64% of clicks'
+web-20261225-garrett-929-pages-004:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: Same template, opposite prescriptions by category
+web-20261225-garrett-929-pages-006:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: The consolidation never got its read
+web-20261225-garrett-929-pages-008:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: What changed for programmatic SEO on a creator-tools SaaS after AI Overviews
+web-20261225-garrett-929-pages-009:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: Do AI Overviews reduce clicks on a SaaS site?
+web-20261225-garrett-929-pages-010:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: Do AI Overviews reduce clicks on a SaaS site?
+web-20261225-garrett-929-pages-011:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: 'What worked: tool pages with real demand, refreshed'
+web-20261225-garrett-929-pages-012:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: 'What worked: tool pages with real demand, refreshed'
+web-20261225-garrett-929-pages-013:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: 'What worked: LLM referrals landed on pricing and product pages'
+web-20261225-garrett-929-pages-014:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: 'What worked: LLM referrals landed on pricing and product pages'
+web-20261225-garrett-929-pages-015:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: 'What worked: LLM referrals landed on pricing and product pages'
+web-20261225-garrett-929-pages-020:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: The tool template was too thin to compete
+web-20261225-garrett-929-pages-023:
+  source: web-20261225-garrett-929-pages
+  speaker: drew-garrett
+  ref: 'Programmatic SEO for SaaS: what I would do now'
+web-20261225-habr-claude-84-002:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Промпт, который реально работает
+web-20261225-habr-claude-84-003:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Промпт, который реально работает
+web-20261225-habr-claude-84-004:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Как устроена локализация на 3 языках
+web-20261225-habr-claude-84-007:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Результаты и честные минусы
+web-20261225-habr-claude-84-008:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Результаты и честные минусы
+web-20261225-habr-claude-84-009:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Результаты и честные минусы
+web-20261225-habr-claude-84-010:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Результаты и честные минусы
+web-20261225-habr-claude-84-011:
+  source: web-20261225-habr-claude-84
+  speaker: гость:Лев Авдошин
+  ref: Результаты и честные минусы
+web-20261225-hn-pseo-5-years-003:
+  source: web-20261225-hn-pseo-5-years
+  speaker: гость:milanspeaks
+  ref: Пост без заголовков, абзац про успех с точки зрения SEO
+web-20261225-hn-pseo-5-years-004:
+  source: web-20261225-hn-pseo-5-years
+  speaker: гость:milanspeaks
+  ref: Пост без заголовков, абзац про верх и середину воронки
+web-20261225-hn-pseo-5-years-005:
+  source: web-20261225-hn-pseo-5-years
+  speaker: гость:milanspeaks
+  ref: Пост без заголовков, примерный расчёт по регистрациям
+web-20261225-seranking-ai-content-001:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: AI-generated articles got 555K impressions and 2,300+ clicks in a year
+web-20261225-seranking-ai-content-007:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: 4 generated articles made it to the sources section in AI Overviews
+web-20261225-seranking-ai-content-008:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: 70.95% of all generated pages were indexed in the first 36 days
+web-20261225-seranking-ai-content-010:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: Five sites had up to 30% of their keywords ranking in the top 30 on desktop
+    and up to 37% on mobile from November to December 2024
+web-20261225-seranking-ai-content-011:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: Five sites had up to 30% of their keywords ranking in the top 30 on desktop
+    and up to 37% on mobile from November to December 2024
+web-20261225-seranking-ai-content-012:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: Five sites had up to 30% of their keywords ranking in the top 30 on desktop
+    and up to 37% on mobile from November to December 2024
+web-20261225-seranking-ai-content-013:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: Five sites had up to 30% of their keywords ranking in the top 30 on desktop
+    and up to 37% on mobile from November to December 2024
+web-20261225-seranking-ai-content-016:
+  source: web-20261225-seranking-ai-content
+  speaker: se-ranking
+  ref: Conclusion
+web-20261225-stox-pseo-001:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: What it actually is
+web-20261225-stox-pseo-002:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: How to build it
+web-20261225-stox-pseo-003:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: How to build it
+web-20261225-stox-pseo-004:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: How to build it
+web-20261225-stox-pseo-005:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: How to build it
+web-20261225-stox-pseo-006:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: How to build it
+web-20261225-stox-pseo-007:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: 'My central thesis: thin content at scale is a data problem, not a template
+    problem'
+web-20261225-stox-pseo-008:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: 'My central thesis: thin content at scale is a data problem, not a template
+    problem'
+web-20261225-stox-pseo-009:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: When it works vs. when it’s spam
+web-20261225-stox-pseo-012:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: The accuracy spine — get these right
+web-20261225-stox-pseo-013:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: The accuracy spine — get these right
+web-20261225-stox-pseo-015:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: Indexing is the first thing that matters
+web-20261225-stox-pseo-016:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: Indexing is the first thing that matters
+web-20261225-stox-pseo-017:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: Indexing is the first thing that matters
+web-20261225-stox-pseo-019:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: Internal linking — no orphans
+web-20261225-stox-pseo-020:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: Index bloat and thin variants
+web-20261225-stox-pseo-021:
+  source: web-20261225-stox-pseo
+  speaker: patrick-stox
+  ref: Sitemaps and schema
 yt--2l4lLszWL0-008:
   source: yt--2l4lLszWL0
   speaker: anton-gladkov
@@ -2558,10 +2980,6 @@ yt-m-U7mbnDiTM-041:
   source: yt-m-U7mbnDiTM
   speaker: tabunov
   ref: t=2095
-yt-m-U7mbnDiTM-049:
-  source: yt-m-U7mbnDiTM
-  speaker: tabunov
-  ref: t=2431
 yt-m-U7mbnDiTM-054:
   source: yt-m-U7mbnDiTM
   speaker: tabunov
@@ -2822,6 +3240,38 @@ yt-uFi5HbidQW8-022:
   source: yt-uFi5HbidQW8
   speaker: неизвестно
   ref: t=1978
+yt-uVWJbEJ2hG8-002:
+  source: yt-uVWJbEJ2hG8
+  speaker: matt-bowers
+  ref: t=160
+yt-uVWJbEJ2hG8-003:
+  source: yt-uVWJbEJ2hG8
+  speaker: matt-bowers
+  ref: t=191
+yt-uVWJbEJ2hG8-004:
+  source: yt-uVWJbEJ2hG8
+  speaker: matt-bowers
+  ref: t=313
+yt-uVWJbEJ2hG8-012:
+  source: yt-uVWJbEJ2hG8
+  speaker: matt-bowers
+  ref: t=1080
+yt-uVWJbEJ2hG8-014:
+  source: yt-uVWJbEJ2hG8
+  speaker: matt-bowers
+  ref: t=1267
+yt-uVWJbEJ2hG8-018:
+  source: yt-uVWJbEJ2hG8
+  speaker: matt-bowers
+  ref: t=1732
+yt-uVWJbEJ2hG8-019:
+  source: yt-uVWJbEJ2hG8
+  speaker: гость:Росс Хаджинс
+  ref: t=1792
+yt-uVWJbEJ2hG8-022:
+  source: yt-uVWJbEJ2hG8
+  speaker: matt-bowers
+  ref: t=2718
 yt-vaQ0eJBA9Hg-001:
   source: yt-vaQ0eJBA9Hg
   speaker: almas-abulkhairov
