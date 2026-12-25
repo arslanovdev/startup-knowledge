@@ -604,3 +604,87 @@ yt-vuOcBjmBi7I:
   title: Твой пет проект, «Не повторяй за силиконовой долиной, если хочешь накопить на квартиру»
   date: '2026-12-22'
   raw_path: raw/youtube/Твой_пет_проект/20261222_vuOcBjmBi7I.md
+yt-uVWJbEJ2hG8:
+  type: youtube
+  url: https://youtu.be/uVWJbEJ2hG8
+  title: 'Content and Conversation, «Programmatic SEO in the Age of AI w/ Ex-Zapier Head of SEO»'
+  date: 2025-10-16
+  raw_path: raw/youtube/Content_and_Conversation/20251016_uVWJbEJ2hG8.md
+web-20261225-ahrefs-content-engineering:
+  type: web
+  url: https://ahrefs.com/blog/how-i-do-content-engineering-with-claude-code/
+  title: 'Райан Лоу (Ahrefs), «How I Do Content Engineering with Claude Code»'
+  date: 2026-04-28
+  raw_path: raw/web/20261225_ahrefs-com-blog-how-i-do-content-engineering-with-claude-code.md
+web-20261225-garrett-929-pages:
+  type: web
+  url: https://drewgarrett.org/blog/seo-strategy/programmatic-seo-case-study
+  title: 'Дрю Гарретт, «Programmatic SEO Case Study: 929 Pages After AI Overviews»'
+  date: 2026-12-12
+  raw_path: raw/web/20261225_drewgarrett-org-blog-seo-strategy-programmatic-seo-case-study.md
+web-20261225-digitalstrategy-llm:
+  type: web
+  url: https://digitalstrategy.ru/blog/keys-avtomatizatsii-napisaniya-seo-statey-s-pomoschyu-llm/
+  title: 'Владимир Мальцев (Digital Strategy), «Автоматизация написания SEO-статей с помощью LLM для юридического сайта»'
+  date: 2026-10-09
+  raw_path: raw/web/20261225_digitalstrategy-ru-blog-keys-avtomatizatsii-napisaniya-seo-statey-s-pomoschyu-ll.md
+web-20261225-stox-pseo:
+  type: web
+  url: https://patrickstox.com/programmatic-seo/
+  title: 'Патрик Стокс, «Programmatic SEO»'
+  date: 2026-06-24
+  raw_path: raw/web/20261225_patrickstox-com-programmatic-seo.md
+web-20261225-arnjen-0:
+  type: web
+  url: https://arnjen.com/blog/rebooting-arnjen
+  title: 'Arnjen, «Rebooting Arnjen.com With a Programmatic SEO Indexation Pace Experiment»'
+  date: 2026-02-22
+  raw_path: raw/web/20261225_arnjen-com-blog-rebooting-arnjen.md
+web-20261225-arnjen-1:
+  type: web
+  url: https://arnjen.com/blog/programmatic-seo-225-pages-google-indexed-18-percent
+  title: 'Arnjen, «I Built 225 Programmatic SEO Pages, Google Indexed 18%»'
+  date: 2026-03-06
+  raw_path: raw/web/20261225_arnjen-com-blog-programmatic-seo-225-pages-google-indexed-18-percent.md
+web-20261225-arnjen-2:
+  type: web
+  url: https://arnjen.com/blog/250-programmatic-seo-pages-100-percent-indexed-zero-backlinks
+  title: 'Arnjen, «250 Programmatic SEO Pages, 100% Indexed, Zero Backlinks»'
+  date: 2026-04-10
+  raw_path: raw/web/20261225_arnjen-com-blog-250-programmatic-seo-pages-100-percent-indexed-zero-backlinks.md
+web-20261225-arnjen-3:
+  type: web
+  url: https://arnjen.com/blog/arnjen-indexing-collapse-from-250-pages-to-one
+  title: 'Arnjen, «Indexing Collapse: From 250 Indexed Pages to 1»'
+  date: 2026-05-19
+  raw_path: raw/web/20261225_arnjen-com-blog-arnjen-indexing-collapse-from-250-pages-to-one.md
+web-20261225-claudelab-yandex:
+  type: web
+  url: https://claudelab.ru/journal/guides/kak-my-podnyali-trafik-v-80-raz
+  title: 'Максим Самусь (ClaudeLab), «Кейс SEO с нейросетями: с 500 до 12 000 показов в день за месяц»'
+  date: 2026-09-28
+  raw_path: raw/web/20261225_claudelab-ru-journal-guides-kak-my-podnyali-trafik-v-80-raz.md
+web-20261225-alho-claude-code:
+  type: web
+  url: https://nikoalho.fi/writing/claude-code-seo/
+  title: 'Нико Алхо, «Claude Code for SEO: Setup, MCP Tools, and a Real Run Log»'
+  date: 2026-12-09
+  raw_path: raw/web/20261225_nikoalho-fi-writing-claude-code-seo.md
+web-20261225-seranking-ai-content:
+  type: web
+  url: https://seranking.com/blog/ai-content-experiment/
+  title: 'SE Ranking, «How AI-generated content performs in search»'
+  date: 2026-03-19
+  raw_path: raw/web/20261225_seranking-com-blog-ai-content-experiment.md
+web-20261225-hn-pseo-5-years:
+  type: web
+  url: https://news.ycombinator.com/item?id=47551534
+  title: 'milanspeaks (Hacker News), «Programmatic SEO is just noise based on my last 5 years experience»'
+  date: 2026-03-28
+  raw_path: raw/web/20261225_news-ycombinator-com-item.md
+web-20261225-habr-claude-84:
+  type: web
+  url: https://habr.com/ru/articles/1031082/
+  title: 'Хабр, «Как мы сделали SEO-блог из 84 страниц на трёх языках через Claude API»'
+  date: 2026-05-04
+  raw_path: raw/web/20261225_habr-com-ru-articles-1031082.md
