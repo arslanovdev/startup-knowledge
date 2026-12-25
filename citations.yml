@@ -754,6 +754,10 @@ tg-your_pet_project-226:
   source: tg-your_pet_project
   speaker: tabunov
   ref: '830'
+tg-your_pet_project-230:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '834'
 tg-your_pet_project-232:
   source: tg-your_pet_project
   speaker: tabunov
@@ -818,6 +822,30 @@ tg-your_pet_project-271:
   source: tg-your_pet_project
   speaker: tabunov
   ref: '831'
+tg-your_pet_project-273:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '880'
+tg-your_pet_project-279:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '880'
+tg-your_pet_project-280:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '881'
+tg-your_pet_project-283:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '881'
+tg-your_pet_project-284:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '881'
+tg-your_pet_project-285:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '881'
 web-20261204-pg-13sentences-010:
   source: web-20261204-pg-13sentences
   speaker: paul-graham
@@ -858,6 +886,10 @@ web-20261204-pg-aord-010:
   source: web-20261204-pg-aord
   speaker: paul-graham
   ref: Intro
+web-20261204-pg-aord-011:
+  source: web-20261204-pg-aord
+  speaker: paul-graham
+  ref: Intro
 web-20261204-pg-aord-012:
   source: web-20261204-pg-aord
   speaker: paul-graham
@@ -870,6 +902,10 @@ web-20261204-pg-badeconomy-003:
   source: web-20261204-pg-badeconomy
   speaker: paul-graham
   ref: абзац 14
+web-20261204-pg-before-009:
+  source: web-20261204-pg-before
+  speaker: paul-graham
+  ref: Game
 web-20261204-pg-before-011:
   source: web-20261204-pg-before
   speaker: paul-graham
@@ -1126,6 +1162,10 @@ web-20261204-pg-persistence-001:
   source: web-20261204-pg-persistence
   speaker: paul-graham
   ref: абз. 12
+web-20261204-pg-pinch-002:
+  source: web-20261204-pg-pinch
+  speaker: paul-graham
+  ref: абз. 11
 web-20261204-pg-pinch-003:
   source: web-20261204-pg-pinch
   speaker: paul-graham
@@ -1182,6 +1222,10 @@ web-20261204-pg-ramenprofitable-003:
   source: web-20261204-pg-ramenprofitable
   speaker: paul-graham
   ref: Intro
+web-20261204-pg-ramenprofitable-005:
+  source: web-20261204-pg-ramenprofitable
+  speaker: paul-graham
+  ref: Advantages
 web-20261204-pg-ramenprofitable-007:
   source: web-20261204-pg-ramenprofitable
   speaker: paul-graham
@@ -1334,6 +1378,10 @@ web-20261204-pg-startuplessons-017:
   source: web-20261204-pg-startuplessons
   speaker: paul-graham
   ref: 5. Commitment Is a Self-Fulfilling Prophecy.
+web-20261204-pg-startuplessons-020:
+  source: web-20261204-pg-startuplessons
+  speaker: paul-graham
+  ref: 7. Don't Get Your Hopes Up.
 web-20261204-pg-startupmistakes-008:
   source: web-20261204-pg-startupmistakes
   speaker: paul-graham
@@ -1342,6 +1390,10 @@ web-20261204-pg-startupmistakes-012:
   source: web-20261204-pg-startupmistakes
   speaker: paul-graham
   ref: абз. 54
+web-20261204-pg-startupmistakes-013:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 108
 web-20261204-pg-startupmistakes-015:
   source: web-20261204-pg-startupmistakes
   speaker: paul-graham
@@ -1350,6 +1402,14 @@ web-20261204-pg-startupmistakes-016:
   source: web-20261204-pg-startupmistakes
   speaker: paul-graham
   ref: абз. 33
+web-20261204-pg-startupmistakes-017:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 72
+web-20261204-pg-startupmistakes-019:
+  source: web-20261204-pg-startupmistakes
+  speaker: paul-graham
+  ref: абз. 74
 web-20261204-pg-startupmistakes-020:
   source: web-20261204-pg-startupmistakes
   speaker: paul-graham
@@ -1378,6 +1438,14 @@ web-20261204-pg-wealth-003:
   source: web-20261204-pg-wealth
   speaker: paul-graham
   ref: 'раздел: Millions, not Billions'
+web-20261208-ih-pivot-003:
+  source: web-20261208-ih-pivot
+  speaker: гость:Leonardo Sousa
+  ref: It's not about the Product, it's not about Distribution - it's about Validation
+web-20261208-ih-pivot-005:
+  source: web-20261208-ih-pivot
+  speaker: гость:Leonardo Sousa
+  ref: Start with the Riskiest Assumption
 yt--2l4lLszWL0-008:
   source: yt--2l4lLszWL0
   speaker: anton-gladkov
@@ -1546,10 +1614,6 @@ yt-ATXLcRj0r1o-038:
   source: yt-ATXLcRj0r1o
   speaker: tabunov
   ref: t=2450
-yt-ATXLcRj0r1o-039:
-  source: yt-ATXLcRj0r1o
-  speaker: tabunov
-  ref: t=2511
 yt-ATXLcRj0r1o-045:
   source: yt-ATXLcRj0r1o
   speaker: tabunov
@@ -1562,14 +1626,6 @@ yt-ATXLcRj0r1o-052:
   source: yt-ATXLcRj0r1o
   speaker: tabunov
   ref: t=3221
-yt-ATXLcRj0r1o-058:
-  source: yt-ATXLcRj0r1o
-  speaker: tabunov
-  ref: t=3624
-yt-BCxTrwav1rU-001:
-  source: yt-BCxTrwav1rU
-  speaker: almas-abulkhairov
-  ref: t=63
 yt-BCxTrwav1rU-002:
   source: yt-BCxTrwav1rU
   speaker: almas-abulkhairov
@@ -1670,10 +1726,6 @@ yt-BCxTrwav1rU-026:
   source: yt-BCxTrwav1rU
   speaker: almas-abulkhairov
   ref: t=1418
-yt-BCxTrwav1rU-027:
-  source: yt-BCxTrwav1rU
-  speaker: almas-abulkhairov
-  ref: t=1512
 yt-BCxTrwav1rU-028:
   source: yt-BCxTrwav1rU
   speaker: almas-abulkhairov
@@ -1710,18 +1762,10 @@ yt-DPg3vfCKTXg-007:
   source: yt-DPg3vfCKTXg
   speaker: almas-abulkhairov
   ref: t=620
-yt-DPg3vfCKTXg-008:
-  source: yt-DPg3vfCKTXg
-  speaker: almas-abulkhairov
-  ref: t=650
 yt-DPg3vfCKTXg-009:
   source: yt-DPg3vfCKTXg
   speaker: almas-abulkhairov
   ref: t=774
-yt-DPg3vfCKTXg-010:
-  source: yt-DPg3vfCKTXg
-  speaker: almas-abulkhairov
-  ref: t=804
 yt-DPg3vfCKTXg-011:
   source: yt-DPg3vfCKTXg
   speaker: almas-abulkhairov
@@ -1746,14 +1790,6 @@ yt-DPg3vfCKTXg-016:
   source: yt-DPg3vfCKTXg
   speaker: almas-abulkhairov
   ref: t=956
-yt-DPg3vfCKTXg-017:
-  source: yt-DPg3vfCKTXg
-  speaker: almas-abulkhairov
-  ref: t=1051
-yt-DPg3vfCKTXg-019:
-  source: yt-DPg3vfCKTXg
-  speaker: almas-abulkhairov
-  ref: t=1142
 yt-DekFVlhcMHk-005:
   source: yt-DekFVlhcMHk
   speaker: tabunov
@@ -1878,10 +1914,6 @@ yt-HGn965lVvMk-026:
   source: yt-HGn965lVvMk
   speaker: гость:Игорь
   ref: t=3180
-yt-HGn965lVvMk-027:
-  source: yt-HGn965lVvMk
-  speaker: гость:Игорь
-  ref: t=3241
 yt-Ig1KGo0HkvY-001:
   source: yt-Ig1KGo0HkvY
   speaker: tabunov
@@ -2262,6 +2294,18 @@ yt-RO5-fZpm-vU-025:
   source: yt-RO5-fZpm-vU
   speaker: anton-gladkov
   ref: t=6003
+yt-RipFXmc3_R8-003:
+  source: yt-RipFXmc3_R8
+  speaker: tabunov
+  ref: t=151
+yt-RipFXmc3_R8-004:
+  source: yt-RipFXmc3_R8
+  speaker: tabunov
+  ref: t=151
+yt-RipFXmc3_R8-007:
+  source: yt-RipFXmc3_R8
+  speaker: tabunov
+  ref: t=273
 yt-VPCJCSINoMM-001:
   source: yt-VPCJCSINoMM
   speaker: tabunov
@@ -2278,10 +2322,6 @@ yt-VPCJCSINoMM-015:
   source: yt-VPCJCSINoMM
   speaker: tabunov
   ref: t=2542
-yt-VPCJCSINoMM-020:
-  source: yt-VPCJCSINoMM
-  speaker: tabunov
-  ref: t=5275
 yt-VPCJCSINoMM-023:
   source: yt-VPCJCSINoMM
   speaker: tabunov
@@ -2362,6 +2402,42 @@ yt-YBynzASJjNo-027:
   source: yt-YBynzASJjNo
   speaker: неизвестно
   ref: t=3078
+yt-Z6HO_CwUfW0-003:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=216
+yt-Z6HO_CwUfW0-004:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=216
+yt-Z6HO_CwUfW0-005:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=766
+yt-Z6HO_CwUfW0-006:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=337
+yt-Z6HO_CwUfW0-012:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=490
+yt-Z6HO_CwUfW0-013:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=490
+yt-Z6HO_CwUfW0-014:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=521
+yt-Z6HO_CwUfW0-016:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=581
+yt-Z6HO_CwUfW0-018:
+  source: yt-Z6HO_CwUfW0
+  speaker: almas-abulkhairov
+  ref: t=642
 yt-bkSMfRhG2MM-002:
   source: yt-bkSMfRhG2MM
   speaker: tabunov
@@ -2370,10 +2446,6 @@ yt-bkSMfRhG2MM-031:
   source: yt-bkSMfRhG2MM
   speaker: arman
   ref: t=4144
-yt-ku3fSR0tSGY-001:
-  source: yt-ku3fSR0tSGY
-  speaker: almas-abulkhairov
-  ref: t=1
 yt-ku3fSR0tSGY-002:
   source: yt-ku3fSR0tSGY
   speaker: almas-abulkhairov
@@ -2686,6 +2758,10 @@ yt-oZ_8h_FXrXE-016:
   source: yt-oZ_8h_FXrXE
   speaker: anton-gladkov
   ref: t=8219
+yt-oZ_8h_FXrXE-029:
+  source: yt-oZ_8h_FXrXE
+  speaker: anton-gladkov
+  ref: t=9807
 yt-oZ_8h_FXrXE-032:
   source: yt-oZ_8h_FXrXE
   speaker: anton-gladkov
@@ -2706,10 +2782,6 @@ yt-obRb7XyNCq0-035:
   source: yt-obRb7XyNCq0
   speaker: anton-gladkov
   ref: t=10172
-yt-ryIqwXXHf9g-003:
-  source: yt-ryIqwXXHf9g
-  speaker: almas-abulkhairov
-  ref: t=368
 yt-ryIqwXXHf9g-006:
   source: yt-ryIqwXXHf9g
   speaker: almas-abulkhairov
@@ -2790,6 +2862,62 @@ yt-vaQ0eJBA9Hg-010:
   source: yt-vaQ0eJBA9Hg
   speaker: almas-abulkhairov
   ref: t=666
+yt-vuOcBjmBi7I-001:
+  source: yt-vuOcBjmBi7I
+  speaker: tabunov
+  ref: t=0
+yt-vuOcBjmBi7I-002:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=62
+yt-vuOcBjmBi7I-003:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=124
+yt-vuOcBjmBi7I-006:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=492
+yt-vuOcBjmBi7I-007:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=462
+yt-vuOcBjmBi7I-008:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=341
+yt-vuOcBjmBi7I-009:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=492
+yt-vuOcBjmBi7I-010:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=492
+yt-vuOcBjmBi7I-011:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=492
+yt-vuOcBjmBi7I-012:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=555
+yt-vuOcBjmBi7I-013:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=555
+yt-vuOcBjmBi7I-017:
+  source: yt-vuOcBjmBi7I
+  speaker: arman
+  ref: t=616
+yt-vuOcBjmBi7I-018:
+  source: yt-vuOcBjmBi7I
+  speaker: гость:Дэвид Хейнемейер Ханссон
+  ref: t=402
+yt-vuOcBjmBi7I-020:
+  source: yt-vuOcBjmBi7I
+  speaker: гость:Дэвид Хейнемейер Ханссон
+  ref: t=432
 yt-xZ6tSpA5jEs-007:
   source: yt-xZ6tSpA5jEs
   speaker: anton-gladkov
@@ -2850,6 +2978,10 @@ yt-xZ6tSpA5jEs-039:
   source: yt-xZ6tSpA5jEs
   speaker: anton-gladkov
   ref: t=4606
+yt-xZ6tSpA5jEs-052:
+  source: yt-xZ6tSpA5jEs
+  speaker: anton-gladkov
+  ref: t=8166
 yt-xZ6tSpA5jEs-054:
   source: yt-xZ6tSpA5jEs
   speaker: anton-gladkov
@@ -2866,10 +2998,6 @@ yt-xZ6tSpA5jEs-067:
   source: yt-xZ6tSpA5jEs
   speaker: anton-gladkov
   ref: t=12018
-yt-xZ6tSpA5jEs-070:
-  source: yt-xZ6tSpA5jEs
-  speaker: anton-gladkov
-  ref: t=13725
 yt-xZ6tSpA5jEs-071:
   source: yt-xZ6tSpA5jEs
   speaker: anton-gladkov
