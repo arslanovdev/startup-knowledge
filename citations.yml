@@ -48,6 +48,22 @@ book-saas-playbook-023:
   source: book-saas-playbook
   speaker: walling
   ref: глава Market, Strengthening Product-Market Fit
+book-saas-playbook-024:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Strengthening Product-Market Fit
+book-saas-playbook-025:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Strengthening Product-Market Fit
+book-saas-playbook-026:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Strengthening Product-Market Fit
+book-saas-playbook-027:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Market, Strengthening Product-Market Fit
 book-saas-playbook-031:
   source: book-saas-playbook
   speaker: walling
@@ -1526,6 +1542,14 @@ tg-your_pet_project-280:
   source: tg-your_pet_project
   speaker: tabunov
   ref: '881'
+tg-your_pet_project-281:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '881'
+tg-your_pet_project-282:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '881'
 tg-your_pet_project-283:
   source: tg-your_pet_project
   speaker: tabunov
@@ -2130,6 +2154,34 @@ web-20261204-pg-wealth-003:
   source: web-20261204-pg-wealth
   speaker: paul-graham
   ref: 'раздел: Millions, not Billions'
+web-20261208-ih-0-1k-redo-005:
+  source: web-20261208-ih-0-1k-redo
+  speaker: гость:автор статьи о $1k MRR
+  ref: 4) Talk to users 1:1 and collect feedback constantly
+web-20261208-ih-15-interviews-001:
+  source: web-20261208-ih-15-interviews
+  speaker: гость:James Paden
+  ref: Have a template; update it after each interview
+web-20261208-ih-15-interviews-002:
+  source: web-20261208-ih-15-interviews
+  speaker: гость:James Paden
+  ref: Don't ask for advice
+web-20261208-ih-15-interviews-003:
+  source: web-20261208-ih-15-interviews
+  speaker: гость:James Paden
+  ref: Don't ask for advice
+web-20261208-ih-15-interviews-004:
+  source: web-20261208-ih-15-interviews
+  speaker: гость:James Paden
+  ref: Ask what they like and don’t like
+web-20261208-ih-15-interviews-005:
+  source: web-20261208-ih-15-interviews
+  speaker: гость:James Paden
+  ref: Ask if they’re the decision-maker
+web-20261208-ih-15-interviews-006:
+  source: web-20261208-ih-15-interviews
+  speaker: гость:James Paden
+  ref: Frequently share internally
 web-20261208-ih-ai-content-34x-001:
   source: web-20261208-ih-ai-content-34x
   speaker: гость:автор блога о контенте
@@ -2167,6 +2219,10 @@ web-20261208-ih-pivot-005:
   source: web-20261208-ih-pivot
   speaker: гость:Leonardo Sousa
   ref: Start with the Riskiest Assumption
+web-20261208-ih-pivot-006:
+  source: web-20261208-ih-pivot
+  speaker: гость:Leonardo Sousa
+  ref: Continuous learning
 web-20261208-ih-productized-10k-003:
   source: web-20261208-ih-productized-10k
   speaker: гость:Andrew
@@ -2175,6 +2231,22 @@ web-20261208-ih-productized-10k-004:
   source: web-20261208-ih-productized-10k
   speaker: гость:Andrew
   ref: The Idea
+web-20261208-ih-software-ideas-4k-003:
+  source: web-20261208-ih-software-ideas-4k
+  speaker: гость:Kevin Conti
+  ref: 2. Pre-sales, pre-sales, pre-sales
+web-20261208-ih-spoke-to-users-001:
+  source: web-20261208-ih-spoke-to-users
+  speaker: гость:редакция Indie Hackers
+  ref: Spencer Fry | Podia
+web-20261208-ih-spoke-to-users-002:
+  source: web-20261208-ih-spoke-to-users
+  speaker: гость:редакция Indie Hackers
+  ref: Spencer Fry | Podia
+web-20261208-ih-spoke-to-users-004:
+  source: web-20261208-ih-spoke-to-users
+  speaker: гость:редакция Indie Hackers
+  ref: Marie Martens | Tally
 web-20261225-ahrefs-content-engineering-006:
   source: web-20261225-ahrefs-content-engineering
   speaker: ryan-law
@@ -2539,6 +2611,10 @@ yt-6dXKKdeSsx0-008:
   source: yt-6dXKKdeSsx0
   speaker: неизвестно
   ref: t=647
+yt-6dXKKdeSsx0-022:
+  source: yt-6dXKKdeSsx0
+  speaker: неизвестно
+  ref: t=2094
 yt-6dXKKdeSsx0-030:
   source: yt-6dXKKdeSsx0
   speaker: зритель
@@ -2891,6 +2967,10 @@ yt-Ig1KGo0HkvY-006:
   source: yt-Ig1KGo0HkvY
   speaker: arman
   ref: t=339
+yt-Ig1KGo0HkvY-048:
+  source: yt-Ig1KGo0HkvY
+  speaker: неизвестно
+  ref: t=2674
 yt-MWMmTpT6tMY-001:
   source: yt-MWMmTpT6tMY
   speaker: anton-gladkov
