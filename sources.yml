@@ -688,3 +688,9 @@ web-20261225-habr-claude-84:
   title: 'Хабр, «Как мы сделали SEO-блог из 84 страниц на трёх языках через Claude API»'
   date: 2026-05-04
   raw_path: raw/web/20261225_habr-com-ru-articles-1031082.md
+tg-MikeBlazerX:
+  type: telegram
+  url: https://t.me/MikeBlazerX
+  title: 'Mike Blazer'
+  date: null
+  raw_path: raw/telegram/MikeBlazerX
