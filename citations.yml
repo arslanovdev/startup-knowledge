@@ -206,6 +206,10 @@ book-saas-playbook-229:
   source: book-saas-playbook
   speaker: walling
   ref: 'глава Marketing, SaaS Cheat Code: Dual Funnels'
+book-saas-playbook-231:
+  source: book-saas-playbook
+  speaker: walling
+  ref: глава Marketing, What If My Funnel Isn’t Working?
 book-saas-playbook-232:
   source: book-saas-playbook
   speaker: walling
@@ -542,6 +546,10 @@ tg-MikeBlazerX-033:
   source: tg-MikeBlazerX
   speaker: неизвестно
   ref: '5145'
+tg-MikeBlazerX-034:
+  source: tg-MikeBlazerX
+  speaker: гость:Гарри Робертс
+  ref: '5149'
 tg-MikeBlazerX-035:
   source: tg-MikeBlazerX
   speaker: гость:Фимбер
@@ -706,6 +714,10 @@ tg-MikeBlazerX-242:
   source: tg-MikeBlazerX
   speaker: гость:Surfer
   ref: '6070'
+tg-MikeBlazerX-243:
+  source: tg-MikeBlazerX
+  speaker: неизвестно
+  ref: '6090'
 tg-MikeBlazerX-244:
   source: tg-MikeBlazerX
   speaker: неизвестно
@@ -750,6 +762,10 @@ tg-MikeBlazerX-413:
   source: tg-MikeBlazerX
   speaker: неизвестно
   ref: '6241'
+tg-MikeBlazerX-415:
+  source: tg-MikeBlazerX
+  speaker: гость:Коди Шнайдер
+  ref: '6242'
 tg-MikeBlazerX-419:
   source: tg-MikeBlazerX
   speaker: гость:Ноэль Сета
@@ -810,6 +826,18 @@ tg-MikeBlazerX-452:
   source: tg-MikeBlazerX
   speaker: неизвестно
   ref: '6382'
+tg-MikeBlazerX-453:
+  source: tg-MikeBlazerX
+  speaker: гость:Сахил Патель
+  ref: '6395'
+tg-MikeBlazerX-454:
+  source: tg-MikeBlazerX
+  speaker: неизвестно
+  ref: '6395'
+tg-MikeBlazerX-455:
+  source: tg-MikeBlazerX
+  speaker: гость:Сахил Патель
+  ref: '6395'
 tg-MikeBlazerX-457:
   source: tg-MikeBlazerX
   speaker: гость:AirOps
@@ -1206,6 +1234,10 @@ tg-your_pet_project-001:
   source: tg-your_pet_project
   speaker: tabunov
   ref: '759'
+tg-your_pet_project-002:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '759'
 tg-your_pet_project-003:
   source: tg-your_pet_project
   speaker: tabunov
@@ -1250,6 +1282,18 @@ tg-your_pet_project-015:
   source: tg-your_pet_project
   speaker: tabunov
   ref: '751'
+tg-your_pet_project-016:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '749'
+tg-your_pet_project-017:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '749'
+tg-your_pet_project-019:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '749'
 tg-your_pet_project-024:
   source: tg-your_pet_project
   speaker: tabunov
@@ -1450,6 +1494,10 @@ tg-your_pet_project-252:
   source: tg-your_pet_project
   speaker: tabunov
   ref: '840'
+tg-your_pet_project-255:
+  source: tg-your_pet_project
+  speaker: tabunov
+  ref: '823'
 tg-your_pet_project-256:
   source: tg-your_pet_project
   speaker: зритель
@@ -2090,6 +2138,27 @@ web-20261208-ih-ai-content-34x-008:
   source: web-20261208-ih-ai-content-34x
   speaker: гость:автор блога о контенте
   ref: Half of this is deletion
+web-20261208-ih-landing-rewrites-001:
+  source: web-20261208-ih-landing-rewrites
+  speaker: гость:Valerio
+  ref: After 4 landing page rewrites, I finally figured out why my analytics SaaS
+    wasn't converting
+web-20261208-ih-landing-rewrites-002:
+  source: web-20261208-ih-landing-rewrites
+  speaker: гость:Valerio
+  ref: 'Lesson 1: Your homepage is not your feature list'
+web-20261208-ih-landing-rewrites-003:
+  source: web-20261208-ih-landing-rewrites
+  speaker: гость:Valerio
+  ref: 'Lesson 3: Pricing above the fold doubles intent'
+web-20261208-ih-landing-rewrites-004:
+  source: web-20261208-ih-landing-rewrites
+  speaker: гость:Valerio
+  ref: 'Lesson 4: Kill social proof you do not have'
+web-20261208-ih-landing-rewrites-005:
+  source: web-20261208-ih-landing-rewrites
+  speaker: гость:Valerio
+  ref: 'Lesson 5: Copy is 5x more important than design'
 web-20261208-ih-pivot-003:
   source: web-20261208-ih-pivot
   speaker: гость:Leonardo Sousa
@@ -2098,6 +2167,14 @@ web-20261208-ih-pivot-005:
   source: web-20261208-ih-pivot
   speaker: гость:Leonardo Sousa
   ref: Start with the Riskiest Assumption
+web-20261208-ih-productized-10k-003:
+  source: web-20261208-ih-productized-10k
+  speaker: гость:Andrew
+  ref: The Idea
+web-20261208-ih-productized-10k-004:
+  source: web-20261208-ih-productized-10k
+  speaker: гость:Andrew
+  ref: The Idea
 web-20261225-ahrefs-content-engineering-006:
   source: web-20261225-ahrefs-content-engineering
   speaker: ryan-law
@@ -2498,6 +2575,10 @@ yt-ATXLcRj0r1o-033:
   source: yt-ATXLcRj0r1o
   speaker: tabunov
   ref: t=2112
+yt-ATXLcRj0r1o-036:
+  source: yt-ATXLcRj0r1o
+  speaker: tabunov
+  ref: t=2325
 yt-ATXLcRj0r1o-038:
   source: yt-ATXLcRj0r1o
   speaker: tabunov
@@ -3386,6 +3467,10 @@ yt-m-U7mbnDiTM-010:
   source: yt-m-U7mbnDiTM
   speaker: tabunov
   ref: t=399
+yt-m-U7mbnDiTM-011:
+  source: yt-m-U7mbnDiTM
+  speaker: tabunov
+  ref: t=491
 yt-m-U7mbnDiTM-013:
   source: yt-m-U7mbnDiTM
   speaker: tabunov
@@ -3598,6 +3683,14 @@ yt-nhy6hOyxSF0-019:
   source: yt-nhy6hOyxSF0
   speaker: tabunov
   ref: t=4497
+yt-nhy6hOyxSF0-026:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=2547
+yt-nhy6hOyxSF0-027:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=2577
 yt-nhy6hOyxSF0-028:
   source: yt-nhy6hOyxSF0
   speaker: tabunov
@@ -3610,6 +3703,10 @@ yt-nhy6hOyxSF0-031:
   source: yt-nhy6hOyxSF0
   speaker: tabunov
   ref: t=3209
+yt-nhy6hOyxSF0-035:
+  source: yt-nhy6hOyxSF0
+  speaker: tabunov
+  ref: t=4277
 yt-nhy6hOyxSF0-037:
   source: yt-nhy6hOyxSF0
   speaker: pet-project-hosts
